@@ -174,6 +174,7 @@ def main():
     out_dir.mkdir(parents=True, exist_ok=True)
     archive, stats = {}, []
     done = 0
+    failed_codes = set()  # 接口失败的餐品：清理存量图鉴时保留其页面，避免误删
     archived_names, archived_slugs = set(), set()
     for code in order:
         if done >= args.limit:
@@ -187,6 +188,7 @@ def main():
             detail = c.meal_detail(store, code)
         except Exception as e:  # 单品失败不阻塞考古
             print(f"  skip {name}: {e}")
+            failed_codes.add(code)
             continue
         if not detail.get("rounds"):
             continue
@@ -199,6 +201,19 @@ def main():
         (out_dir / f"{slug(name)}.md").write_text(page, encoding="utf-8")
         done += 1
         time.sleep(0.4)
+    # 原始数据与图鉴页保持一致：仍在菜单里、但本次未重新考古成功的餐品
+    # （--limit 截断 / 接口瞬断），沿用上一份 archive 里的条目，
+    # 否则 data/archaeology.json 会静默丢失这些餐品的组合树。
+    prev_archive = {}
+    prev_file = ROOT / "data" / "archaeology.json"
+    if prev_file.exists():
+        try:
+            prev_archive = json.loads(prev_file.read_text(encoding="utf-8"))
+        except (json.JSONDecodeError, OSError):
+            prev_archive = {}
+    for code, m in meals.items():
+        if code not in archive and code in prev_archive:
+            archive[code] = prev_archive[code]
     (ROOT / "data" / "archaeology.json").write_text(
         json.dumps(archive, ensure_ascii=False, indent=1), encoding="utf-8")
 
@@ -207,6 +222,7 @@ def main():
     # 否则 --limit 80 会把限额外的存量图鉴误删。
     # 另外：本次快照若比上一份明显缩水（夜间/早餐菜单残缺），「不在菜单里」
     # 不等于「已下架」，此时不清理，避免把存量图鉴误删。
+    # 本次接口失败的餐品视同仍在菜单（保留页面），避免瞬断导致图鉴误删。
     prev_meals = 0
     if len(snap_files) >= 2:
         prev_meals = len(json.loads(snap_files[-2].read_text(encoding="utf-8")).get("meals") or {})

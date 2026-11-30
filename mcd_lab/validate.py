@@ -1,12 +1,16 @@
-"""数据完整性校验：对比最近两份快照，四类采集量分别判断「采集不全 / 真实变动」。
+"""数据完整性校验：对比「最近一次成功发布的快照」与本次采集，四类采集量分别判断。
 
 判定口径（每类独立阈值）：
 - 时段异常（营业时段外采集，北京 10:30–22:00 之外）→ 采集不全，中止；
-- 分类整体缺失（昨日有的菜单分类今日一个都没有）→ 采集不全，中止；
+- 分类整体缺失 ≥2 个 → 采集不全，中止；仅 1 个 → 打告警按真实变动放行
+  （单个分类消失多为官方菜单调整：2026-11-15「蘸酱炸鸡」下架曾导致连续 15 天跳过发布）；
 - 某一类整类归零 → 采集不全，中止；
 - 单类跌幅超过该类阈值：时段异常时判采集不全中止，营业时段内判真实变动放行（打告警）。
 
-采集不全时退出码 2：workflow 视为「本次跳过发布」，不当作流程失败（不发失败告警）。
+基准取「最后一份已提交快照」（git HEAD）：跳过发布的日子快照不入库，
+若按磁盘倒数第二份对比，会把累积多日的正常菜单变动误判成「采集不全」。
+
+采集不全时退出码 2：workflow 视为「本次跳过发布」；连续跳过 ≥3 天由 workflow 开告警 issue。
 真异常（读文件/解析失败等）退出码 1，workflow 照常失败。
 人工放行（仅限确认过的真实缩减，如门店调整菜单）：--allow-shrink。时段异常不可放行。
 
@@ -14,6 +18,7 @@
 """
 import argparse
 import json
+import subprocess
 import sys
 from pathlib import Path
 
@@ -40,6 +45,26 @@ def minute_of(ts):
     return None if ts is None else ts.hour * 60 + ts.minute
 
 
+def last_published_snapshot():
+    """git HEAD 中最后一份已发布快照（= 最近一次成功出刊的日期）。
+
+    跳过发布时当日快照不会提交；若按磁盘上的倒数第二份对比，基准会停在
+    很久以前，累积的真实菜单变动会被误判成「采集不全」。取不到时返回 None。
+    """
+    try:
+        out = subprocess.run(
+            ["git", "ls-tree", "-r", "--name-only", "HEAD", "data/snapshots/"],
+            cwd=ROOT, capture_output=True, text=True, timeout=30)
+        if out.returncode != 0:
+            return None
+        names = sorted(n for n in out.stdout.splitlines() if n.endswith(".json"))
+        # 必须拼回 ROOT 绝对路径：相对路径会按进程 CWD 解析，
+        # 从其他目录运行（测试/本地调用）时会读错仓库的文件。
+        return (ROOT / names[-1]) if names else None
+    except (OSError, subprocess.SubprocessError):
+        return None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--allow-shrink", action="store_true",
@@ -52,10 +77,19 @@ def main():
         prev_path, cur_path = Path(args.prev), Path(args.cur)
     else:
         files = sorted((ROOT / "data" / "snapshots").glob("*.json"))
-        if len(files) < 2:
-            print("只有一份快照，跳过校验")
+        if not files:
+            print("未找到任何快照，跳过校验")
             return 0
-        prev_path, cur_path = files[-2], files[-1]
+        cur_path = files[-1]
+        prev_path = last_published_snapshot()
+        if prev_path is None:
+            if len(files) < 2:
+                print("只有一份快照，跳过校验")
+                return 0
+            prev_path = files[-2]
+        elif prev_path.resolve() == cur_path.resolve():
+            print("本次快照与最近发布快照为同一份（无新采集），跳过校验")
+            return 0
 
     prev = json.loads(prev_path.read_text(encoding="utf-8"))
     cur = json.loads(cur_path.read_text(encoding="utf-8"))
@@ -66,16 +100,20 @@ def main():
     missing_cats = [c for c in cat_names(prev) if c not in cat_names(cur)]
 
     incomplete = []  # 必须中止
+    warnings = []
     if off_hours:
         incomplete.append(f"采集时段 {ts:%H:%M} 不在营业时段 "
                           f"{OPEN_MIN // 60:02d}:{OPEN_MIN % 60:02d}–{CLOSE_MIN // 60:02d}:00 内")
-    if missing_cats:
+    if len(missing_cats) >= 2:
         incomplete.append(f"分类整体缺失 {len(missing_cats)} 个："
                           + "、".join(c.replace("\n", "") for c in missing_cats))
+    elif missing_cats:
+        # 单个分类消失多为官方真实下架；多类同时缺失才视为采集事故
+        warnings.append("分类缺失 1 个（按真实变动放行，请人工确认）："
+                        + missing_cats[0].replace("\n", ""))
 
     print(f"对比：{prev_path.name} → {cur_path.name}（serverTime={ts or '缺失'}）")
     print(f"{'类别':<6}{'上一份':>6}{'本次':>6}{'变化':>9}  判定")
-    warnings = []
     for _, key, threshold, cn in CATS:
         p = len(prev.get(key) or [])
         c = len(cur.get(key) or [])

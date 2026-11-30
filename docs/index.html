@@ -182,6 +182,7 @@
 
   footer{text-align:center;color:var(--ink-faint);font-size:.86rem;line-height:1.8;padding:32px 24px 48px}
   .empty{color:var(--ink-faint);font-style:italic}
+  .stale{color:var(--red-ink);font-weight:800;font-style:normal}
   .fade{opacity:0;transform:translateY(14px);animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards}
   @keyframes rise{to{opacity:1;transform:none}}
   @media (prefers-reduced-motion:reduce){.fade{animation:none;opacity:1;transform:none}.ticker-track{animation:none}.card,.card:hover{transition:none;transform:none}}
@@ -341,14 +342,19 @@ function esc(s){ const d=document.createElement("div"); d.textContent=s??""; ret
 })();
 
 (async () => {
-  const today = new Date(Date.now() - new Date().getTimezoneOffset() * 60000)
-    .toISOString().slice(0, 10);
+  // 统一按北京时间算「今天」：读者在任何时区看到的期号口径一致
+  const today = new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10);
+  const ageDays = d => Math.round((Date.parse(today) - Date.parse(d)) / 86400000);
+  const staleNote = d => {
+    const n = ageDays(d);
+    return n >= 2 ? ` · <span class="stale">⚠️ 数据已 ${n} 天未更新（自动采集可能中断）</span>` : "";
+  };
 
   // ── 行情：看板 + 变动 + 券池 + 跑马灯 ──
   let market = null;
   try {
     market = await load("data/market-latest.json");
-    document.getElementById("market-date").textContent = `${market.date} · 门店快照自动对比`;
+    document.getElementById("market-date").innerHTML = `${market.date} · 门店快照自动对比${staleNote(market.date)}`;
     document.getElementById("issue-line").innerHTML = `第 <b>${market.date.replaceAll("-",".")}</b> 期 · 已自动开盘`;
     const stamp = document.getElementById("rail-stamp");
     if (stamp) stamp.textContent = `${market.date} 收盘`;
@@ -391,7 +397,7 @@ function esc(s){ const d=document.createElement("div"); d.textContent=s??""; ret
   // ── 积分 ──
   try {
     const p = await load("data/points-rank.json");
-    document.getElementById("points-date").textContent = `更新于 ${p.date || today} · 每万积分省钱排序`;
+    document.getElementById("points-date").innerHTML = `更新于 ${p.date || today} · 每万积分省钱排序${p.date ? staleNote(p.date) : ""}`;
     const box = document.getElementById("points");
     if (!p.rank.length) box.innerHTML = `<div class="empty">本期暂无可核价的兑换券（商城在售组合随餐段变动）。</div>`;
     p.rank.slice(0,5).forEach((r,i) => {
