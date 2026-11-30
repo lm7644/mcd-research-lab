@@ -105,11 +105,7 @@ class ValidateTest(unittest.TestCase):
         self.assertIn("不在营业时段", out)
 
     def test_naive_server_time_is_beijing_wall_clock(self):
-        """无时区 serverTime 按北京墙钟解释：18:47 仍在营业时段内。
-
-        旧实现 replace(tzinfo=北京) 在 UTC runner 上会把 18:47 当成 UTC，
-        换算成北京 02:47 → 误判时段外。
-        """
+        """无时区 serverTime 按北京墙钟解释：18:47 仍在营业时段内。"""
         t = clock.parse_server_time("2026-11-28T18:47:00.000")
         self.assertEqual((t.hour, t.minute), (18, 47))
         self.assertEqual(t.utcoffset().total_seconds(), 8 * 3600)
@@ -118,6 +114,36 @@ class ValidateTest(unittest.TestCase):
                                                 server_time="2026-11-28T18:47:00.000"))
         code, _ = self.run_validate()
         self.assertEqual(code, 0)
+
+    def test_naive_server_time_tz_matrix(self):
+        """进程时区矩阵：UTC/北京/纽约下，naive serverTime 都必须按北京墙钟解释。
+
+        回归背景：astimezone() 会把 naive 时间当「进程系统时区」，
+        在 UTC runner 上 18:47 → 北京 02:47 误判时段外；
+        仅在本机（北京时区）跑测试会假绿，必须强制切换进程时区验证。
+        """
+        import os
+        import time as _time
+        old = os.environ.get("TZ")
+        try:
+            for tz in ("UTC", "Asia/Shanghai", "America/New_York"):
+                os.environ["TZ"] = tz
+                _time.tzset()
+                t = clock.parse_server_time("2026-11-28T18:47:00.000")
+                self.assertEqual((t.hour, t.minute), (18, 47), f"TZ={tz}")
+                self.assertEqual(t.utcoffset().total_seconds(), 8 * 3600, f"TZ={tz}")
+                # 带时区后缀的按真实时刻换算：18:47Z = 北京次日 02:47
+                z = clock.parse_server_time("2026-11-28T18:47:00Z")
+                self.assertEqual((z.day, z.hour, z.minute), (29, 2, 47), f"TZ={tz}")
+                # 显式 +08:00 原样保留
+                b = clock.parse_server_time("2026-11-28T18:47:00+08:00")
+                self.assertEqual((b.hour, b.minute), (18, 47), f"TZ={tz}")
+        finally:
+            if old is None:
+                os.environ.pop("TZ", None)
+            else:
+                os.environ["TZ"] = old
+            _time.tzset()
 
     def test_allow_shrink_cannot_override_off_hours(self):
         """人工放行不能豁免时段异常。"""

@@ -13,8 +13,11 @@ def parse_server_time(value):
     """serverTime（如 ``2026-11-05T10:42:06.771``，无时区）→ 北京时间 datetime。
 
     无时区后缀的一律视为北京时间字面量（官方接口即北京墙钟时间）：
-    不能用 replace(tzinfo=...)——那会保留 runner 系统时区（UTC）的钟点，
-    定时任务延迟到北京时间 18:00 后运行时，校验会误判「营业时段外」而跳过发布。
+    用 replace(tzinfo=北京) 原样保留钟点、只附加时区标签。
+    不能用 astimezone()——naive datetime 会被当作「进程系统时区」的时间，
+    CI runner 为 UTC 时 18:47 会被换算成北京 02:47，
+    定时任务延迟到北京时间 18:00 后运行时被误判「营业时段外」而跳过发布。
+    带时区后缀（Z/+08:00）的则正常换算到北京。
     """
     if not value:
         return None
@@ -22,7 +25,7 @@ def parse_server_time(value):
         t = dt.datetime.fromisoformat(str(value).replace("Z", "+00:00"))
     except ValueError:
         return None
-    return t.astimezone(BEIJING)
+    return t.replace(tzinfo=BEIJING) if t.tzinfo is None else t.astimezone(BEIJING)
 
 
 def now():
