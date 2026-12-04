@@ -39,7 +39,7 @@ def analyze_product(p, meals):
     spu = p.get("spuName", "")
     try:
         pts = float(p.get("point") or 0)
-    except ValueError:
+    except (TypeError, ValueError):
         return None
     m = re.match(r"^(\d+(?:\.\d+)?)元(.+)$", spu)
     if not m or pts <= 0:

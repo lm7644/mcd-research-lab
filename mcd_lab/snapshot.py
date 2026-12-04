@@ -103,6 +103,7 @@ def main():
 
     server_time = time_info.get("datetime", "")
     snap = {
+        "schemaVersion": 1,
         "storeCode": args.store,
         "serverTime": server_time,
         "capturedAt": clock.stamp(server_time),

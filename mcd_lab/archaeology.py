@@ -27,7 +27,7 @@ def walk_modification(mod):
                 "price": round(int(v.get("price") or 0) / 100, 2),
                 "max": v.get("maxQuantity", 1),
             })
-    # 同名合并（同名不同 key 的少见，保留最大价）
+    # 同名合并（同名不同 key 的少见，保留先见值；tests/test_price_units 锁定该行为）
     merged = {}
     for m in out:
         k = m["name"]

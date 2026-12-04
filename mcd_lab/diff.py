@@ -91,7 +91,21 @@ def key_of_calendar(e):
     return (e.get("title") or "").strip()
 
 
-def render_report(today_snap, yesterday_snap, changes, coupons_diff, cal_diff, points_diff):
+def diff_coupon_status(old_list, new_list):
+    """同名券的状态变化（如 可领→已领完）：券池增删之外的第三类变动。"""
+    old = {c.get("title", ""): c.get("status", "") for c in old_list}
+    out, seen = [], set()
+    for c in new_list:
+        t = c.get("title", "")
+        s = c.get("status", "")
+        if t in old and old[t] != s and t not in seen:
+            seen.add(t)
+            out.append({"title": t, "from": old[t], "to": s})
+    return out
+
+
+def render_report(today_snap, yesterday_snap, changes, coupons_diff, cal_diff, points_diff,
+                  coupon_status=()):
     date = today_snap.get("capturedAt", "")[:10]
     lines = [f"# 麦麦行情日报 · {date}", ""]
     meals = today_snap["meals"]
@@ -134,11 +148,13 @@ def render_report(today_snap, yesterday_snap, changes, coupons_diff, cal_diff, p
             for e in ca_rm:
                 lines.append(f"- 🔚 {e.get('date','')} {e.get('title','')}")
     cp_add, cp_rm = coupons_diff
-    if cp_add or cp_rm or yesterday_snap is None:
+    if cp_add or cp_rm or coupon_status or yesterday_snap is None:
         lines.append("")
         lines.append("## 🎟️ 当前可领券池（麦麦省）")
         for c in today_snap["couponPool"]:
             lines.append(f"- {c['title']}（{c['status']}）")
+        for s in coupon_status:
+            lines.append(f"- 🔄 {s['title']} 状态：{s['from']} → {s['to']}")
     pp_add, pp_rm = points_diff
     if pp_add or pp_rm:
         lines.append("")
@@ -199,14 +215,16 @@ def main():
     old, new, new_file = load_snapshots()
     if old is None:
         changes, coupons_diff, cal_diff, points_diff = [], ([], []), ([], []), ([], [])
+        coupon_status = []
     else:
         changes = merge_same_meal_new(diff_menus(old["meals"], new["meals"]))
         coupons_diff = diff_sets(old["couponPool"], new["couponPool"], key_of_coupon)
+        coupon_status = diff_coupon_status(old["couponPool"], new["couponPool"])
         cal_diff = diff_sets(old.get("campaignCalendar", []), new.get("campaignCalendar", []),
                              key_of_calendar)
         points_diff = diff_sets(old.get("pointsProducts", []), new.get("pointsProducts", []),
                                 lambda p: str(p.get("spuId")))
-    report = render_report(new, old, changes, coupons_diff, cal_diff, points_diff)
+    report = render_report(new, old, changes, coupons_diff, cal_diff, points_diff, coupon_status)
     date_str = clock.today(new.get("serverTime")).isoformat()
     out = ROOT / "docs" / "market" / f"{date_str}.md"
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -219,6 +237,7 @@ def main():
     (site_data / "market-latest.json").write_text(json.dumps({
         "date": date_str, "isBaseline": old is None,
         "changes": changes, "couponPool": new.get("couponPool", []),
+        "couponStatus": coupon_status,
     }, ensure_ascii=False, indent=1), encoding="utf-8")  # 稳定文件名，供在线 Demo 读取
     print(f"行情日报已生成: {out}")
     rewrite_readme_block(report)

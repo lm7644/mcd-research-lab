@@ -279,7 +279,7 @@
     <div class="sec-head">
       <div>
         <div class="title"><span class="no">03</span><h2>营养速查</h2></div>
-        <div class="note meta">共 160 款 · 数据来自官方接口</div>
+        <div class="note meta" id="nut-count">数据来自官方接口</div>
       </div>
       <span class="more">热量两端对照</span>
     </div>
@@ -418,6 +418,7 @@ function esc(s){ const d=document.createElement("div"); d.textContent=s??""; ret
   // ── 营养 ──
   try {
     const n = await load("data/nutrition.json");
+    document.getElementById("nut-count").textContent = `共 ${n.length} 款 · 数据来自官方接口`;
     const foods = n.filter(x => x.energyKcal && +x.energyKcal > 0);
     const high = [...foods].sort((a,b) => +b.energyKcal - +a.energyKcal).slice(0,5);
     const low  = [...foods].sort((a,b) => +a.energyKcal - +b.energyKcal).slice(0,5);
