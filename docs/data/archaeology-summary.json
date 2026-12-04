@@ -3,92 +3,36 @@
   "name": "全明星双人分享餐八件套",
   "file": "archaeology/全明星双人分享餐八件套.md",
   "freeMods": 25,
-  "swaps": 25,
-  "nodes": 62
+  "swaps": 19,
+  "nodes": 55
  },
  {
   "name": "鱼牛汉堡四件套随心选",
   "file": "archaeology/鱼牛汉堡四件套随心选.md",
   "freeMods": 19,
-  "swaps": 22,
-  "nodes": 46
+  "swaps": 19,
+  "nodes": 44
  },
  {
   "name": "安格斯厚牛堡四件套随心选",
   "file": "archaeology/安格斯厚牛堡四件套随心选.md",
   "freeMods": 15,
-  "swaps": 22,
-  "nodes": 43
+  "swaps": 19,
+  "nodes": 41
  },
  {
   "name": "海陆双全堡四件套",
   "file": "archaeology/海陆双全堡四件套.md",
   "freeMods": 13,
-  "swaps": 22,
-  "nodes": 43
+  "swaps": 19,
+  "nodes": 41
  },
  {
-  "name": "蘸酱炸鸡五件套",
-  "file": "archaeology/蘸酱炸鸡五件套.md",
-  "freeMods": 7,
-  "swaps": 27,
-  "nodes": 48
- },
- {
-  "name": "培根安格斯厚牛堡四件套",
-  "file": "archaeology/培根安格斯厚牛堡四件套.md",
-  "freeMods": 12,
-  "swaps": 22,
-  "nodes": 42
- },
- {
-  "name": "培根蔬萃双层牛堡四件套",
-  "file": "archaeology/培根蔬萃双层牛堡四件套.md",
-  "freeMods": 12,
-  "swaps": 22,
-  "nodes": 42
- },
- {
-  "name": "巨无霸四件套",
-  "file": "archaeology/巨无霸四件套.md",
-  "freeMods": 12,
-  "swaps": 22,
-  "nodes": 42
- },
- {
-  "name": "人气超值四件套随心选",
-  "file": "archaeology/人气超值四件套随心选.md",
-  "freeMods": 11,
-  "swaps": 22,
-  "nodes": 45
- },
- {
-  "name": "芝士安格斯厚牛堡四件套",
-  "file": "archaeology/芝士安格斯厚牛堡四件套.md",
-  "freeMods": 11,
-  "swaps": 22,
-  "nodes": 42
- },
- {
-  "name": "双层深海鳕鱼堡四件套",
-  "file": "archaeology/双层深海鳕鱼堡四件套.md",
-  "freeMods": 10,
-  "swaps": 22,
-  "nodes": 43
- },
- {
-  "name": "酥酥多笋卷四件套",
-  "file": "archaeology/酥酥多笋卷四件套.md",
-  "freeMods": 10,
-  "swaps": 22,
-  "nodes": 42
- },
- {
-  "name": "板烧鸡腿堡四件套",
-  "file": "archaeology/板烧鸡腿堡四件套.md",
-  "freeMods": 9,
-  "swaps": 22,
-  "nodes": 42
+  "name": "好好吃饭一人食",
+  "file": "archaeology/好好吃饭一人食.md",
+  "freeMods": 23,
+  "swaps": 9,
+  "nodes": 38
  },
  {
   "name": "麦辣鸡腿堡四件套",
@@ -98,18 +42,74 @@
   "nodes": 42
  },
  {
-  "name": "不素之霸双层牛堡四件套",
-  "file": "archaeology/不素之霸双层牛堡四件套.md",
-  "freeMods": 8,
-  "swaps": 22,
+  "name": "培根安格斯厚牛堡四件套",
+  "file": "archaeology/培根安格斯厚牛堡四件套.md",
+  "freeMods": 12,
+  "swaps": 19,
+  "nodes": 40
+ },
+ {
+  "name": "培根蔬萃双层牛堡四件套",
+  "file": "archaeology/培根蔬萃双层牛堡四件套.md",
+  "freeMods": 12,
+  "swaps": 19,
+  "nodes": 40
+ },
+ {
+  "name": "巨无霸四件套",
+  "file": "archaeology/巨无霸四件套.md",
+  "freeMods": 12,
+  "swaps": 19,
+  "nodes": 40
+ },
+ {
+  "name": "人气超值四件套随心选",
+  "file": "archaeology/人气超值四件套随心选.md",
+  "freeMods": 11,
+  "swaps": 19,
   "nodes": 42
  },
  {
-  "name": "堡堡随心拼（7件任选）",
-  "file": "archaeology/堡堡随心拼-7件任选.md",
-  "freeMods": 18,
-  "swaps": 8,
-  "nodes": 23
+  "name": "芝士安格斯厚牛堡四件套",
+  "file": "archaeology/芝士安格斯厚牛堡四件套.md",
+  "freeMods": 11,
+  "swaps": 19,
+  "nodes": 40
+ },
+ {
+  "name": "双层深海鳕鱼堡四件套",
+  "file": "archaeology/双层深海鳕鱼堡四件套.md",
+  "freeMods": 10,
+  "swaps": 19,
+  "nodes": 41
+ },
+ {
+  "name": "酥酥多笋卷四件套",
+  "file": "archaeology/酥酥多笋卷四件套.md",
+  "freeMods": 10,
+  "swaps": 19,
+  "nodes": 40
+ },
+ {
+  "name": "蘸酱炸鸡五件套",
+  "file": "archaeology/蘸酱炸鸡五件套.md",
+  "freeMods": 7,
+  "swaps": 21,
+  "nodes": 43
+ },
+ {
+  "name": "板烧鸡腿堡四件套",
+  "file": "archaeology/板烧鸡腿堡四件套.md",
+  "freeMods": 9,
+  "swaps": 19,
+  "nodes": 40
+ },
+ {
+  "name": "不素之霸双层牛堡四件套",
+  "file": "archaeology/不素之霸双层牛堡四件套.md",
+  "freeMods": 8,
+  "swaps": 19,
+  "nodes": 40
  },
  {
   "name": "双吉随心配1+1",
@@ -126,39 +126,46 @@
   "nodes": 22
  },
  {
+  "name": "堡堡随心拼（7件任选）",
+  "file": "archaeology/堡堡随心拼-7件任选.md",
+  "freeMods": 17,
+  "swaps": 7,
+  "nodes": 21
+ },
+ {
   "name": "双层吉士汉堡套餐",
   "file": "archaeology/双层吉士汉堡套餐.md",
   "freeMods": 12,
   "swaps": 11,
-  "nodes": 30
+  "nodes": 31
  },
  {
   "name": "培根安格斯厚牛堡三件套",
   "file": "archaeology/培根安格斯厚牛堡三件套.md",
   "freeMods": 12,
   "swaps": 11,
-  "nodes": 30
+  "nodes": 31
  },
  {
   "name": "培根蔬萃双层牛堡三件套",
   "file": "archaeology/培根蔬萃双层牛堡三件套.md",
   "freeMods": 12,
   "swaps": 11,
-  "nodes": 30
+  "nodes": 31
  },
  {
   "name": "吉士汉堡包套餐",
   "file": "archaeology/吉士汉堡包套餐.md",
   "freeMods": 11,
   "swaps": 11,
-  "nodes": 30
+  "nodes": 31
  },
  {
   "name": "芝士安格斯厚牛堡三件套",
   "file": "archaeology/芝士安格斯厚牛堡三件套.md",
   "freeMods": 11,
   "swaps": 11,
-  "nodes": 30
+  "nodes": 31
  },
  {
   "name": "双层脆鸡大堡口福三件套",
@@ -182,13 +189,6 @@
   "nodes": 29
  },
  {
-  "name": "好好吃饭一人食",
-  "file": "archaeology/好好吃饭一人食.md",
-  "freeMods": 20,
-  "swaps": 2,
-  "nodes": 15
- },
- {
   "name": "开心亲子双人餐",
   "file": "archaeology/开心亲子双人餐.md",
   "freeMods": 9,
@@ -200,21 +200,35 @@
   "file": "archaeology/双层深海鳕鱼堡三件套.md",
   "freeMods": 10,
   "swaps": 11,
-  "nodes": 31
+  "nodes": 32
  },
  {
   "name": "酥酥多笋卷三件套",
   "file": "archaeology/酥酥多笋卷三件套.md",
   "freeMods": 10,
   "swaps": 11,
-  "nodes": 30
+  "nodes": 31
  },
  {
   "name": "板烧鸡腿堡三件套",
   "file": "archaeology/板烧鸡腿堡三件套.md",
   "freeMods": 9,
   "swaps": 11,
-  "nodes": 30
+  "nodes": 31
+ },
+ {
+  "name": "麦香鱼套餐",
+  "file": "archaeology/麦香鱼套餐.md",
+  "freeMods": 9,
+  "swaps": 11,
+  "nodes": 31
+ },
+ {
+  "name": "麦香鸡套餐",
+  "file": "archaeology/麦香鸡套餐.md",
+  "freeMods": 9,
+  "swaps": 11,
+  "nodes": 31
  },
  {
   "name": "麦辣鸡腿汉堡三件套",
@@ -224,32 +238,18 @@
   "nodes": 30
  },
  {
-  "name": "麦香鱼套餐",
-  "file": "archaeology/麦香鱼套餐.md",
-  "freeMods": 9,
-  "swaps": 11,
-  "nodes": 30
- },
- {
-  "name": "麦香鸡套餐",
-  "file": "archaeology/麦香鸡套餐.md",
-  "freeMods": 9,
-  "swaps": 11,
-  "nodes": 30
- },
- {
   "name": "不素之霸双层牛堡三件套",
   "file": "archaeology/不素之霸双层牛堡三件套.md",
   "freeMods": 8,
   "swaps": 11,
-  "nodes": 30
+  "nodes": 31
  },
  {
   "name": "麦乐鸡套餐",
   "file": "archaeology/麦乐鸡套餐.md",
   "freeMods": 7,
   "swaps": 11,
-  "nodes": 30
+  "nodes": 31
  },
  {
   "name": "麦辣鸡翅4块套餐",
@@ -280,11 +280,11 @@
   "nodes": 6
  },
  {
-  "name": "蘸酱BFF四宫格小食盘",
-  "file": "archaeology/蘸酱BFF四宫格小食盘.md",
-  "freeMods": 0,
-  "swaps": 9,
-  "nodes": 12
+  "name": "EVA联动套餐",
+  "file": "archaeology/EVA联动套餐.md",
+  "freeMods": 8,
+  "swaps": 2,
+  "nodes": 10
  },
  {
   "name": "BFF四宫格小食盘双人餐",
@@ -308,11 +308,11 @@
   "nodes": 7
  },
  {
-  "name": "BFF四宫格小食盘",
-  "file": "archaeology/BFF四宫格小食盘.md",
+  "name": "蘸酱BFF四宫格小食盘",
+  "file": "archaeology/蘸酱BFF四宫格小食盘.md",
   "freeMods": 0,
   "swaps": 7,
-  "nodes": 9
+  "nodes": 10
  },
  {
   "name": "“辣”么快乐套餐",
@@ -362,6 +362,13 @@
   "freeMods": 2,
   "swaps": 3,
   "nodes": 8
+ },
+ {
+  "name": "BFF四宫格小食盘",
+  "file": "archaeology/BFF四宫格小食盘.md",
+  "freeMods": 0,
+  "swaps": 5,
+  "nodes": 7
  },
  {
   "name": "蘸蘸脆鸡柳多重奏",
