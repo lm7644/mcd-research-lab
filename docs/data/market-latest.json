@@ -1,211 +1,197 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "isBaseline": false,
  "changes": [
   {
-   "type": "up",
-   "code": "9900011056",
-   "name": "全明星双人分享餐八件套",
-   "from": 49.9,
-   "to": 54.9,
-   "delta": 5.0
-  },
-  {
-   "type": "up",
-   "code": "9900004236",
-   "name": "人气超值四件套随心选",
-   "from": 28.0,
-   "to": 30.9,
-   "delta": 2.9
-  },
-  {
    "type": "new",
-   "code": "507394",
-   "name": "牛奶",
-   "price": 19.0
-  },
-  {
-   "type": "new",
-   "code": "517043",
-   "name": "EVA联动套餐",
-   "price": 54.9
-  },
-  {
-   "type": "down",
-   "code": "9900015730",
-   "name": "BFF四宫格小食盘",
-   "from": 39.8,
-   "to": 38.8,
-   "delta": -1.0
-  },
-  {
-   "type": "new",
-   "code": "522084",
-   "name": "EVA联动变形玩具",
-   "price": 61.0
-  },
-  {
-   "type": "down",
-   "code": "9900015729",
-   "name": "蘸酱BFF四宫格小食盘",
-   "from": 42.8,
-   "to": 41.8,
-   "delta": -1.0
-  },
-  {
-   "type": "new",
-   "code": "522096",
-   "name": "汉堡炸鸡4选1",
-   "price": 11.9
-  },
-  {
-   "type": "new",
-   "code": "521929",
-   "name": "旋旋水手帽",
-   "price": 48.8
-  },
-  {
-   "type": "new",
-   "code": "521817",
-   "name": "【美汁源】“多汁柠柠”",
-   "price": 12.0
-  },
-  {
-   "type": "gone",
    "code": "9900005456",
    "name": "麦辣鸡腿汉堡三件套",
    "price": 33.5
   },
   {
-   "type": "gone",
-   "code": "510041",
-   "name": "牛奶",
-   "price": 19.0
+   "type": "new",
+   "code": "521741",
+   "name": "脆薯饼",
+   "price": 8.5
   },
   {
-   "type": "gone",
+   "type": "down",
+   "code": "9900011056",
+   "name": "全明星双人分享餐八件套",
+   "from": 54.9,
+   "to": 49.9,
+   "delta": -5.0
+  },
+  {
+   "type": "down",
+   "code": "9900004236",
+   "name": "人气超值四件套随心选",
+   "from": 30.9,
+   "to": 28.0,
+   "delta": -2.9
+  },
+  {
+   "type": "new",
+   "code": "9900014838",
+   "name": "枫糖风味厚松饼猪柳蛋堡三件套",
+   "price": 27.9
+  },
+  {
+   "type": "new",
    "code": "9900005451",
    "name": "麦辣鸡翅4块套餐",
    "price": 36.5
   },
   {
-   "type": "gone",
+   "type": "new",
    "code": "9900006332",
    "name": "薄皮V翅双拼十翅",
    "price": 49.9
   },
   {
-   "type": "gone",
+   "type": "new",
+   "code": "521730",
+   "name": "枫糖风味厚松饼猪柳蛋堡",
+   "price": 22.0
+  },
+  {
+   "type": "new",
+   "code": "521731",
+   "name": "枫糖风味厚松饼猪柳堡",
+   "price": 18.0
+  },
+  {
+   "type": "new",
+   "code": "9900014974",
+   "name": "枫糖风味厚松饼猪柳堡三件套",
+   "price": 23.9
+  },
+  {
+   "type": "new",
+   "code": "9900015151",
+   "name": "麦麦周末双人餐",
+   "price": 49.9
+  },
+  {
+   "type": "up",
+   "code": "9900015730",
+   "name": "BFF四宫格小食盘",
+   "from": 38.8,
+   "to": 39.8,
+   "delta": 1.0
+  },
+  {
+   "type": "new",
    "code": "9900016941",
    "name": "蘸酱麦辣鸡翅",
    "price": 11.9
   },
   {
-   "type": "gone",
+   "type": "new",
+   "code": "9900005421",
+   "name": "鱼排堡开心乐园餐",
+   "price": 24.0
+  },
+  {
+   "type": "new",
+   "code": "9900005422",
+   "name": "汉堡开心乐园餐",
+   "price": 23.5
+  },
+  {
+   "type": "new",
    "code": "517037",
    "name": "蘸蘸脆鸡柳多重奏",
    "price": 29.9
   },
   {
-   "type": "gone",
+   "type": "new",
    "code": "9900016939",
    "name": "蘸酱麦辣大四角",
    "price": 11.9
   },
   {
-   "type": "gone",
+   "type": "up",
+   "code": "9900015729",
+   "name": "蘸酱BFF四宫格小食盘",
+   "from": 41.8,
+   "to": 42.8,
+   "delta": 1.0
+  },
+  {
+   "type": "new",
    "code": "9900016938",
    "name": "蘸蘸脆鸡柳3重奏",
    "price": 11.9
   },
   {
-   "type": "gone",
+   "type": "new",
    "code": "517038",
    "name": "蘸蘸脆鸡柳12重奏",
    "price": 39.9
   },
   {
-   "type": "gone",
+   "type": "new",
    "code": "9900016936",
    "name": "汉堡炸鸡4选1",
    "price": 11.9
   },
   {
-   "type": "gone",
+   "type": "new",
    "code": "9900011123",
    "name": "“辣”么快乐套餐",
    "price": 24.0
   },
   {
-   "type": "gone",
+   "type": "new",
+   "code": "9900016301",
+   "name": "枫糖风味厚松饼猪柳蛋堡四件套",
+   "price": 28.0
+  },
+  {
+   "type": "new",
    "code": "1700",
    "name": "麦辣鸡翅",
    "price": 15.0
   },
   {
-   "type": "gone",
+   "type": "new",
    "code": "1440",
    "name": "麦辣鸡腿汉堡",
    "price": 22.5
   },
   {
-   "type": "gone",
-   "code": "9900016696",
-   "name": "开心亲子双人餐",
-   "price": 59.5
-  },
-  {
-   "type": "gone",
-   "code": "9900016694",
-   "name": "汉堡开心乐园餐",
-   "price": 23.5
-  },
-  {
-   "type": "gone",
-   "code": "9900016695",
-   "name": "麦乐鸡开心乐园餐",
-   "price": 25.0
-  },
-  {
-   "type": "gone",
-   "code": "9900016693",
-   "name": "鱼排堡开心乐园餐",
-   "price": 24.0
-  },
-  {
-   "type": "gone",
+   "type": "new",
    "code": "9900005321",
    "name": "BFF四宫格小食盘双人餐",
    "price": 62.9
   },
   {
-   "type": "gone",
+   "type": "new",
    "code": "9900000891",
    "name": "麦辣鸡腿堡四件套",
    "price": 28.0
   },
   {
-   "type": "gone",
-   "code": "9900003538",
-   "name": "学生专享饮品随心选",
-   "price": 10.0
+   "type": "new",
+   "code": "9900005423",
+   "name": "麦乐鸡开心乐园餐",
+   "price": 25.0
   },
   {
    "type": "gone",
-   "code": "9900003537",
-   "name": "学生专享汉堡小食随心选",
-   "price": 27.0
+   "code": "517043",
+   "name": "EVA联动套餐",
+   "price": 54.9
+  },
+  {
+   "type": "gone",
+   "code": "522096",
+   "name": "汉堡炸鸡4选1",
+   "price": 11.9
   }
  ],
  "couponPool": [
-  {
-   "title": "9.9元大薯条 \\",
-   "status": "可领取"
-  },
-  {
-   "title": "14元麦乐鸡买一送一 \\",
-   "status": "可领取"
-  },
   {
    "title": "免费脆薯饼 \\",
    "status": "可领取"
