@@ -104,16 +104,26 @@ class McpClient:
         return "".join(c.get("text", "") for c in result.get("content", [])
                        if c.get("type") == "text")
 
+    # 业务层瞬时限流文案（HTTP 200 但 success=false）：与传输层 429 同等退避重试。
+    # 2026-12-06 实测 query-meals 返回「太火爆了，请稍后再试」导致整条管道失败。
+    TRANSIENT_BIZ = ("太火爆", "请稍后再试", "稍后重试", "系统繁忙", "请求过于频繁")
+
     def call_json(self, name, **arguments):
-        """调用工具并提取内嵌业务 JSON。"""
-        text = self.call(name, **arguments)
-        m = re.search(r'\{"success"', text)
-        if not m:
-            raise McpError(f"{name}: 未找到 JSON 载荷: {text[:120]}")
-        obj, _ = json.JSONDecoder().raw_decode(text[m.start():])
-        if not obj.get("success", True):
-            raise McpError(f"{name}: {obj.get('message', obj)}")
-        return obj
+        """调用工具并提取内嵌业务 JSON；业务级限流按指数退避重试。"""
+        for attempt in range(3):
+            text = self.call(name, **arguments)
+            m = re.search(r'\{"success"', text)
+            if not m:
+                raise McpError(f"{name}: 未找到 JSON 载荷: {text[:120]}")
+            obj, _ = json.JSONDecoder().raw_decode(text[m.start():])
+            if obj.get("success", True):
+                return obj
+            msg = str(obj.get("message", obj))
+            if attempt < 2 and any(k in msg for k in self.TRANSIENT_BIZ):
+                time.sleep(2 ** (attempt + 1))  # 2s、4s
+                continue
+            raise McpError(f"{name}: {msg}")
+        raise McpError(f"{name}: 重试后仍失败")
 
     # ---- 常用封装 ----
 
