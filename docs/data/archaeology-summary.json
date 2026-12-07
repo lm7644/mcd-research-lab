@@ -4,7 +4,7 @@
   "file": "archaeology/全明星双人分享餐八件套.md",
   "freeMods": 25,
   "swaps": 25,
-  "nodes": 65
+  "nodes": 63
  },
  {
   "name": "鱼牛汉堡四件套随心选",
@@ -70,6 +70,13 @@
   "nodes": 43
  },
  {
+  "name": "好好吃饭一人食",
+  "file": "archaeology/好好吃饭一人食.md",
+  "freeMods": 23,
+  "swaps": 10,
+  "nodes": 40
+ },
+ {
   "name": "双层深海鳕鱼堡四件套",
   "file": "archaeology/双层深海鳕鱼堡四件套.md",
   "freeMods": 10,
@@ -82,13 +89,6 @@
   "freeMods": 10,
   "swaps": 22,
   "nodes": 43
- },
- {
-  "name": "好好吃饭一人食",
-  "file": "archaeology/好好吃饭一人食.md",
-  "freeMods": 23,
-  "swaps": 9,
-  "nodes": 39
  },
  {
   "name": "板烧鸡腿堡四件套",
@@ -107,13 +107,6 @@
  {
   "name": "不素之霸双层牛堡四件套",
   "file": "archaeology/不素之霸双层牛堡四件套.md",
-  "freeMods": 8,
-  "swaps": 22,
-  "nodes": 43
- },
- {
-  "name": "枫糖风味厚松饼猪柳蛋堡四件套",
-  "file": "archaeology/枫糖风味厚松饼猪柳蛋堡四件套.md",
   "freeMods": 8,
   "swaps": 22,
   "nodes": 43
@@ -159,13 +152,6 @@
   "freeMods": 12,
   "swaps": 11,
   "nodes": 31
- },
- {
-  "name": "麦麦周末双人餐",
-  "file": "archaeology/麦麦周末双人餐.md",
-  "freeMods": 11,
-  "swaps": 11,
-  "nodes": 34
  },
  {
   "name": "吉士汉堡包套餐",
@@ -243,20 +229,6 @@
   "freeMods": 9,
   "swaps": 11,
   "nodes": 31
- },
- {
-  "name": "枫糖风味厚松饼猪柳蛋堡三件套",
-  "file": "archaeology/枫糖风味厚松饼猪柳蛋堡三件套.md",
-  "freeMods": 8,
-  "swaps": 11,
-  "nodes": 33
- },
- {
-  "name": "枫糖风味厚松饼猪柳堡三件套",
-  "file": "archaeology/枫糖风味厚松饼猪柳堡三件套.md",
-  "freeMods": 8,
-  "swaps": 11,
-  "nodes": 32
  },
  {
   "name": "不素之霸双层牛堡三件套",
