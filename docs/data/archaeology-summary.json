@@ -70,13 +70,6 @@
   "nodes": 43
  },
  {
-  "name": "好好吃饭一人食",
-  "file": "archaeology/好好吃饭一人食.md",
-  "freeMods": 23,
-  "swaps": 10,
-  "nodes": 40
- },
- {
   "name": "双层深海鳕鱼堡四件套",
   "file": "archaeology/双层深海鳕鱼堡四件套.md",
   "freeMods": 10,
@@ -89,6 +82,13 @@
   "freeMods": 10,
   "swaps": 22,
   "nodes": 43
+ },
+ {
+  "name": "好好吃饭一人食",
+  "file": "archaeology/好好吃饭一人食.md",
+  "freeMods": 23,
+  "swaps": 9,
+  "nodes": 39
  },
  {
   "name": "板烧鸡腿堡四件套",
@@ -187,6 +187,13 @@
   "freeMods": 13,
   "swaps": 9,
   "nodes": 29
+ },
+ {
+  "name": "开心亲子双人餐",
+  "file": "archaeology/开心亲子双人餐.md",
+  "freeMods": 9,
+  "swaps": 12,
+  "nodes": 37
  },
  {
   "name": "双层深海鳕鱼堡三件套",
@@ -329,6 +336,13 @@
   "nodes": 8
  },
  {
+  "name": "学生专享汉堡小食随心选",
+  "file": "archaeology/学生专享汉堡小食随心选.md",
+  "freeMods": 4,
+  "swaps": 3,
+  "nodes": 6
+ },
+ {
   "name": "牛肉堡单品精选",
   "file": "archaeology/牛肉堡单品精选.md",
   "freeMods": 7,
@@ -359,6 +373,13 @@
  {
   "name": "可乐",
   "file": "archaeology/可乐.md",
+  "freeMods": 4,
+  "swaps": 0,
+  "nodes": 6
+ },
+ {
+  "name": "学生专享饮品随心选",
+  "file": "archaeology/学生专享饮品随心选.md",
   "freeMods": 4,
   "swaps": 0,
   "nodes": 6
