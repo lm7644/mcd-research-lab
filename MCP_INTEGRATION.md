@@ -77,7 +77,7 @@ flowchart TD
 
 ## 四、工程化细节（踩坑记录，供复用）
 
-1. 工具返回 text = 官方 prompt 指引 + 内嵌业务 JSON，需从首个 `{"success"` 起用 `JSONDecoder.raw_decode` 截取；
+1. 工具返回 text = 官方 prompt 指引 + 内嵌业务 JSON。旧版从首个 `{"success"` 起用 `JSONDecoder.raw_decode` 截取；**2026-12-10 起官方网关再次无公告改版**：响应变为「# API Response Information …」markdown 包装（JSON 入 ```json 代码块、可能美化缩进/键序变化、前置响应结构示例围栏），旧锚点失配导致 12-10~13 连续 4 天采集失败。现提取器多级兜底：代码块（跳过 JSON Schema 示例）→ 旧版紧凑锚点 → 全文扫描含 `success` 键对象 → `structuredContent`；解析失败的诊断文本加长到 400 字符；
 2. notification（`notifications/initialized`）返回 202 空 body；
 3. `calculate-price` 的 items 字段名是 `productCode`（非 `code`），否则返回 price=0；
 4. `随心配` 类特殊商品 `query-meal-detail` 返回空 data，已在考古器中跳过；

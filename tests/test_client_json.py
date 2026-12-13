@@ -156,11 +156,12 @@ class ClientJsonExtractionTest(unittest.TestCase):
         with self.assertRaisesRegex(McpError, "未找到 JSON 载荷"):
             self.client.call_json("query-meals", storeCode="1450713")
 
-    def test_marker_must_be_tightly_braced(self):
-        # 标记正则锁定 \\{"success"：花括号后带空格即不匹配（既定口径，防止误捕）
+    def test_spaced_marker_recovered_by_fallback_scan(self):
+        # 2026-12-14 口径变更：旧版紧凑锚点失配（花括号后带空格）不再直接报错，
+        # 由全文扫描兜底接住——新版网关美化缩进载荷的回归保障。
         self.http.queue(rpc_result(PROMPT + '{ "success": true, "data": {}}'))
-        with self.assertRaisesRegex(McpError, "未找到 JSON 载荷"):
-            self.client.call_json("query-meals", storeCode="1450713")
+        obj = self.client.call_json("query-meals", storeCode="1450713")
+        self.assertTrue(obj["success"])
 
     def test_success_false_raises_with_message(self):
         self.http.queue(rpc_result('{"success":false,"message":"门店编码无效"}'))
