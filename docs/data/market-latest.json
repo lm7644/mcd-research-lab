@@ -1,85 +1,67 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "isBaseline": false,
  "changes": [
   {
-   "type": "up",
+   "type": "down",
    "code": "9900016629",
    "name": "海陆双全堡四件套",
-   "from": 30.9,
-   "to": 32.0,
-   "delta": 1.1
+   "from": 32.0,
+   "to": 30.9,
+   "delta": -1.1
   },
   {
    "type": "new",
-   "code": "9900016940",
-   "name": "蘸酱麦麦脆汁鸡",
-   "price": 11.9
-  },
-  {
-   "type": "down",
-   "code": "9900016673",
-   "name": "海陆双全大堡口福三件套",
-   "from": 26.9,
-   "to": 23.9,
-   "delta": -3.0
-  },
-  {
-   "type": "new",
-   "code": "9900011126",
-   "name": "酥脆无双套餐",
-   "price": 20.0
-  },
-  {
-   "type": "new",
-   "code": "9900005432",
-   "name": "麦麦脆汁鸡1块",
-   "price": 15.0
-  },
-  {
-   "type": "gone",
    "code": "9900005460",
    "name": "麦香鱼套餐",
    "price": 33.5
   },
   {
-   "type": "gone",
+   "type": "new",
    "code": "522016",
    "name": "海陆双全堡",
    "price": 24.5
   },
   {
-   "type": "gone",
-   "code": "514850",
-   "name": "抹茶阿芙佳朵",
-   "price": 15.0
+   "type": "new",
+   "code": "9900017170",
+   "name": "鱼排堡开心乐园餐",
+   "price": 24.0
   },
   {
-   "type": "gone",
+   "type": "new",
    "code": "9900005413",
    "name": "双层深海鳕鱼堡三件套",
    "price": 35.0
   },
   {
-   "type": "gone",
+   "type": "up",
+   "code": "9900016673",
+   "name": "海陆双全大堡口福三件套",
+   "from": 23.9,
+   "to": 26.9,
+   "delta": 3.0
+  },
+  {
+   "type": "new",
    "code": "9900003586",
    "name": "双层深海鳕鱼堡",
    "price": 24.0
   },
   {
-   "type": "gone",
+   "type": "new",
    "code": "9900011121",
    "name": "“苹”水相“鱼”套餐",
    "price": 36.0
   },
   {
-   "type": "gone",
+   "type": "new",
    "code": "9900000893",
    "name": "双层深海鳕鱼堡四件套",
    "price": 32.0
   },
   {
-   "type": "gone",
+   "type": "new",
    "code": "1600",
    "name": "麦香鱼",
    "price": 22.5
@@ -92,10 +74,6 @@
   },
   {
    "title": "脆鸡排蛋沙拉叠叠卷美式 \\",
-   "status": "可领取"
-  },
-  {
-   "title": "不素之霸两件套 \\",
    "status": "可领取"
   },
   {
@@ -123,11 +101,11 @@
    "status": "可领取"
   },
   {
-   "title": "生菜蛋沙拉叠叠卷组合 \\",
+   "title": "不素之霸两件套 \\",
    "status": "可领取"
   },
   {
-   "title": "不素之霸两件套 \\",
+   "title": "生菜蛋沙拉叠叠卷组合 \\",
    "status": "可领取"
   },
   {
