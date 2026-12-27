@@ -165,6 +165,12 @@
       "modifications": []
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
       "name": "无糖可口可乐中杯",
       "isDefault": false,
       "supportModify": true,
@@ -323,6 +329,70 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "可乐大杯",
       "isDefault": false,
       "supportModify": true,
@@ -426,6 +496,23 @@
        {
         "name": "少冰",
         "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
         "max": 1
        }
       ]
@@ -540,6 +627,7 @@
     "选择套餐内小食：脆脆薯条",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：100%苹果汁"
@@ -603,6 +691,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -1074,6 +1174,12 @@
       "modifications": []
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
       "name": "无糖可口可乐中杯",
       "isDefault": false,
       "supportModify": true,
@@ -1232,6 +1338,70 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "可乐大杯",
       "isDefault": false,
       "supportModify": true,
@@ -1335,6 +1505,23 @@
        {
         "name": "少冰",
         "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
         "max": 1
        }
       ]
@@ -1452,6 +1639,7 @@
     "选择酱：北美招牌牧场酱",
     "选择套餐饮料：香草奶昔",
     "选择套餐饮料：草莓奶昔",
+    "选择套餐饮料：热浓浓黑巧中杯",
     "选择套餐饮料：纯牛奶",
     "选择套餐饮料：锡兰红茶",
     "选择套餐饮料：100%苹果汁"
@@ -1605,6 +1793,18 @@
     },
     {
      "where": "选择套餐饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -2443,6 +2643,39 @@
       ]
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "麦咖啡™冰美式中杯",
       "isDefault": false,
       "supportModify": true,
@@ -2520,6 +2753,60 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "香草风味奶昔",
       "isDefault": false,
       "supportModify": false,
@@ -2527,30 +2814,6 @@
      },
      {
       "name": "草莓风味奶昔",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "可乐麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "雪碧麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "怡泉+C麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "无糖可乐麦炫酷",
       "isDefault": false,
       "supportModify": false,
       "modifications": []
@@ -2895,13 +3158,10 @@
     "选择小食：奥利奥麦旋风",
     "选择小食：草莓麦旋风",
     "选择小食：大杯玉米杯",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：鲜萃冰咖",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
-    "选择套餐内饮料：可乐麦炫酷",
-    "选择套餐内饮料：雪碧麦炫酷",
-    "选择套餐内饮料：怡泉+C麦炫酷",
-    "选择套餐内饮料：无糖可乐麦炫酷",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：100%苹果汁"
@@ -3121,6 +3381,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -3357,6 +3629,12 @@
       "modifications": []
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
       "name": "无糖可口可乐中杯",
       "isDefault": false,
       "supportModify": true,
@@ -3515,6 +3793,70 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "可乐大杯",
       "isDefault": false,
       "supportModify": true,
@@ -3618,6 +3960,23 @@
        {
         "name": "少冰",
         "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
         "max": 1
        }
       ]
@@ -3733,6 +4092,7 @@
     "选择套餐内小食：脆脆薯条",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：100%苹果汁"
@@ -3814,6 +4174,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -5141,6 +5513,39 @@
       ]
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "麦咖啡™冰美式中杯",
       "isDefault": false,
       "supportModify": true,
@@ -5218,6 +5623,60 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "香草风味奶昔",
       "isDefault": false,
       "supportModify": false,
@@ -5225,30 +5684,6 @@
      },
      {
       "name": "草莓风味奶昔",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "可乐麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "雪碧麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "怡泉+C麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "无糖可乐麦炫酷",
       "isDefault": false,
       "supportModify": false,
       "modifications": []
@@ -5594,13 +6029,10 @@
     "小食：薄皮焦香V翅",
     "小食：麦辣鸡翅2块",
     "小食：麦麦脆汁鸡-琵琶腿",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：鲜萃冰咖",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
-    "选择套餐内饮料：可乐麦炫酷",
-    "选择套餐内饮料：雪碧麦炫酷",
-    "选择套餐内饮料：怡泉+C麦炫酷",
-    "选择套餐内饮料：无糖可乐麦炫酷",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：100%苹果汁"
@@ -5658,6 +6090,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -5937,6 +6381,12 @@
       "modifications": []
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
       "name": "无糖可口可乐中杯",
       "isDefault": false,
       "supportModify": true,
@@ -6095,6 +6545,70 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "可乐大杯",
       "isDefault": false,
       "supportModify": true,
@@ -6198,6 +6712,23 @@
        {
         "name": "少冰",
         "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
         "max": 1
        }
       ]
@@ -6312,6 +6843,7 @@
     "选择套餐内小食：脆脆薯条",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：100%苹果汁"
@@ -6375,6 +6907,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -6573,6 +7117,39 @@
       ]
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "麦咖啡™冰美式中杯",
       "isDefault": false,
       "supportModify": true,
@@ -6650,6 +7227,60 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "香草风味奶昔",
       "isDefault": false,
       "supportModify": false,
@@ -6657,30 +7288,6 @@
      },
      {
       "name": "草莓风味奶昔",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "可乐麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "雪碧麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "怡泉+C麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "无糖可乐麦炫酷",
       "isDefault": false,
       "supportModify": false,
       "modifications": []
@@ -7020,13 +7627,10 @@
     "小食：薄皮焦香V翅",
     "小食：麦辣鸡翅2块",
     "小食：麦麦脆汁鸡-琵琶腿",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：鲜萃冰咖",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
-    "选择套餐内饮料：可乐麦炫酷",
-    "选择套餐内饮料：雪碧麦炫酷",
-    "选择套餐内饮料：怡泉+C麦炫酷",
-    "选择套餐内饮料：无糖可乐麦炫酷",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：100%苹果汁"
@@ -7108,6 +7712,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -7348,6 +7964,39 @@
       ]
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "麦咖啡™冰美式中杯",
       "isDefault": false,
       "supportModify": true,
@@ -7425,6 +8074,60 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "香草风味奶昔",
       "isDefault": false,
       "supportModify": false,
@@ -7432,30 +8135,6 @@
      },
      {
       "name": "草莓风味奶昔",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "可乐麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "雪碧麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "怡泉+C麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "无糖可乐麦炫酷",
       "isDefault": false,
       "supportModify": false,
       "modifications": []
@@ -7795,13 +8474,10 @@
     "小食：薄皮焦香V翅",
     "小食：麦辣鸡翅2块",
     "小食：麦麦脆汁鸡-琵琶腿",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：鲜萃冰咖",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
-    "选择套餐内饮料：可乐麦炫酷",
-    "选择套餐内饮料：雪碧麦炫酷",
-    "选择套餐内饮料：怡泉+C麦炫酷",
-    "选择套餐内饮料：无糖可乐麦炫酷",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：100%苹果汁"
@@ -7931,6 +8607,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -8120,6 +8808,39 @@
       ]
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "麦咖啡™冰美式中杯",
       "isDefault": false,
       "supportModify": true,
@@ -8197,6 +8918,60 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "香草风味奶昔",
       "isDefault": false,
       "supportModify": false,
@@ -8204,30 +8979,6 @@
      },
      {
       "name": "草莓风味奶昔",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "可乐麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "雪碧麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "怡泉+C麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "无糖可乐麦炫酷",
       "isDefault": false,
       "supportModify": false,
       "modifications": []
@@ -8567,13 +9318,10 @@
     "小食：薄皮焦香V翅",
     "小食：麦辣鸡翅2块",
     "小食：麦麦脆汁鸡-琵琶腿",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：鲜萃冰咖",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
-    "选择套餐内饮料：可乐麦炫酷",
-    "选择套餐内饮料：雪碧麦炫酷",
-    "选择套餐内饮料：怡泉+C麦炫酷",
-    "选择套餐内饮料：无糖可乐麦炫酷",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：100%苹果汁"
@@ -8682,6 +9430,18 @@
      "name": "加",
      "price": 5.0,
      "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
     }
    ]
   }
@@ -8787,12 +9547,6 @@
       "modifications": []
      },
      {
-      "name": "怡泉+C麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
       "name": "小杯玉米杯",
       "isDefault": false,
       "supportModify": false,
@@ -8812,12 +9566,6 @@
      },
      {
       "name": "迷你朱古力新地",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "可乐麦炫酷",
       "isDefault": false,
       "supportModify": false,
       "modifications": []
@@ -8848,18 +9596,6 @@
         "max": 1
        }
       ]
-     },
-     {
-      "name": "雪碧麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "无糖可乐麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
      },
      {
       "name": "中杯怡泉+C",
@@ -8958,14 +9694,10 @@
     "白区：香芋派"
    ],
    "swaps": [
-    "白区：怡泉+C麦炫酷",
     "白区：小杯玉米杯",
     "白区：迷你草莓新地",
     "白区：菠萝派",
     "白区：迷你朱古力新地",
-    "白区：可乐麦炫酷",
-    "白区：雪碧麦炫酷",
-    "白区：无糖可乐麦炫酷",
     "白区：锡兰红茶"
    ],
    "freeMods": [
@@ -9173,18 +9905,6 @@
       "modifications": []
      },
      {
-      "name": "怡泉+C麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "可乐麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
       "name": "阳光柠檬红茶中杯",
       "isDefault": false,
       "supportModify": true,
@@ -9237,18 +9957,6 @@
         "max": 1
        }
       ]
-     },
-     {
-      "name": "雪碧麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "无糖可乐麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
      },
      {
       "name": "中杯怡泉+C",
@@ -9352,10 +10060,6 @@
     "白区：菠萝派",
     "白区：迷你草莓新地",
     "白区：迷你朱古力新地",
-    "白区：怡泉+C麦炫酷",
-    "白区：可乐麦炫酷",
-    "白区：雪碧麦炫酷",
-    "白区：无糖可乐麦炫酷",
     "白区：锡兰红茶"
    ],
    "freeMods": [
@@ -9613,6 +10317,39 @@
       ]
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "麦咖啡™冰美式中杯",
       "isDefault": false,
       "supportModify": true,
@@ -9690,6 +10427,60 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "香草风味奶昔",
       "isDefault": false,
       "supportModify": false,
@@ -9697,30 +10488,6 @@
      },
      {
       "name": "草莓风味奶昔",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "可乐麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "雪碧麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "怡泉+C麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "无糖可乐麦炫酷",
       "isDefault": false,
       "supportModify": false,
       "modifications": []
@@ -10060,13 +10827,10 @@
     "小食：薄皮焦香V翅",
     "小食：麦辣鸡翅2块",
     "小食：麦麦脆汁鸡-琵琶腿",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：鲜萃冰咖",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
-    "选择套餐内饮料：可乐麦炫酷",
-    "选择套餐内饮料：雪碧麦炫酷",
-    "选择套餐内饮料：怡泉+C麦炫酷",
-    "选择套餐内饮料：无糖可乐麦炫酷",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：100%苹果汁"
@@ -10160,6 +10924,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -10307,6 +11083,39 @@
       ]
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "麦咖啡™冰美式中杯",
       "isDefault": false,
       "supportModify": true,
@@ -10384,6 +11193,60 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "香草风味奶昔",
       "isDefault": false,
       "supportModify": false,
@@ -10391,30 +11254,6 @@
      },
      {
       "name": "草莓风味奶昔",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "可乐麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "雪碧麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "怡泉+C麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "无糖可乐麦炫酷",
       "isDefault": false,
       "supportModify": false,
       "modifications": []
@@ -10754,13 +11593,10 @@
     "小食：薄皮焦香V翅",
     "小食：麦辣鸡翅2块",
     "小食：麦麦脆汁鸡-琵琶腿",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：鲜萃冰咖",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
-    "选择套餐内饮料：可乐麦炫酷",
-    "选择套餐内饮料：雪碧麦炫酷",
-    "选择套餐内饮料：怡泉+C麦炫酷",
-    "选择套餐内饮料：无糖可乐麦炫酷",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：100%苹果汁"
@@ -10830,6 +11666,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -10977,6 +11825,39 @@
       ]
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "麦咖啡™冰美式中杯",
       "isDefault": false,
       "supportModify": true,
@@ -11054,6 +11935,60 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "香草风味奶昔",
       "isDefault": false,
       "supportModify": false,
@@ -11061,30 +11996,6 @@
      },
      {
       "name": "草莓风味奶昔",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "可乐麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "雪碧麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "怡泉+C麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "无糖可乐麦炫酷",
       "isDefault": false,
       "supportModify": false,
       "modifications": []
@@ -11424,13 +12335,10 @@
     "小食：薄皮焦香V翅",
     "小食：麦辣鸡翅2块",
     "小食：麦麦脆汁鸡-琵琶腿",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：鲜萃冰咖",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
-    "选择套餐内饮料：可乐麦炫酷",
-    "选择套餐内饮料：雪碧麦炫酷",
-    "选择套餐内饮料：怡泉+C麦炫酷",
-    "选择套餐内饮料：无糖可乐麦炫酷",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：100%苹果汁"
@@ -11500,6 +12408,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -11652,6 +12572,39 @@
       ]
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "麦咖啡™冰美式中杯",
       "isDefault": false,
       "supportModify": true,
@@ -11729,6 +12682,60 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "香草风味奶昔",
       "isDefault": false,
       "supportModify": false,
@@ -11736,30 +12743,6 @@
      },
      {
       "name": "草莓风味奶昔",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "可乐麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "雪碧麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "怡泉+C麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "无糖可乐麦炫酷",
       "isDefault": false,
       "supportModify": false,
       "modifications": []
@@ -12099,13 +13082,10 @@
     "小食：薄皮焦香V翅",
     "小食：麦辣鸡翅2块",
     "小食：麦麦脆汁鸡-琵琶腿",
+    "饮料：热浓浓黑巧中杯",
     "饮料：鲜萃冰咖",
     "饮料：香草风味奶昔",
     "饮料：草莓风味奶昔",
-    "饮料：可乐麦炫酷",
-    "饮料：雪碧麦炫酷",
-    "饮料：怡泉+C麦炫酷",
-    "饮料：无糖可乐麦炫酷",
     "饮料：锡兰红茶",
     "饮料：纯牛奶",
     "饮料：100%苹果汁"
@@ -12181,6 +13161,18 @@
     },
     {
      "where": "饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -12324,6 +13316,12 @@
       "modifications": []
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
       "name": "无糖可口可乐中杯",
       "isDefault": false,
       "supportModify": true,
@@ -12482,6 +13480,70 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "可乐大杯",
       "isDefault": false,
       "supportModify": true,
@@ -12585,6 +13647,23 @@
        {
         "name": "少冰",
         "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
         "max": 1
        }
       ]
@@ -12698,6 +13777,7 @@
     "选择套餐内小食：脆脆薯条",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：100%苹果汁"
@@ -12767,6 +13847,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -12910,6 +14002,12 @@
       "modifications": []
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
       "name": "无糖可口可乐中杯",
       "isDefault": false,
       "supportModify": true,
@@ -13068,6 +14166,70 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "可乐大杯",
       "isDefault": false,
       "supportModify": true,
@@ -13171,6 +14333,23 @@
        {
         "name": "少冰",
         "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
         "max": 1
        }
       ]
@@ -13284,6 +14463,7 @@
     "选择套餐内小食：脆脆薯条",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：100%苹果汁"
@@ -13353,6 +14533,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -13496,6 +14688,12 @@
       "modifications": []
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
       "name": "无糖可口可乐中杯",
       "isDefault": false,
       "supportModify": true,
@@ -13654,6 +14852,70 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "可乐大杯",
       "isDefault": false,
       "supportModify": true,
@@ -13757,6 +15019,23 @@
        {
         "name": "少冰",
         "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
         "max": 1
        }
       ]
@@ -13870,6 +15149,7 @@
     "选择套餐内小食：脆脆薯条",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：100%苹果汁"
@@ -13939,6 +15219,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -14087,6 +15379,12 @@
       "modifications": []
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
       "name": "无糖可口可乐中杯",
       "isDefault": false,
       "supportModify": true,
@@ -14245,6 +15543,70 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "可乐大杯",
       "isDefault": false,
       "supportModify": true,
@@ -14348,6 +15710,23 @@
        {
         "name": "少冰",
         "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
         "max": 1
        }
       ]
@@ -14461,6 +15840,7 @@
     "选择套餐内小食：脆脆薯条",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：100%苹果汁"
@@ -14539,115 +15919,20 @@
      "name": "加",
      "price": 5.0,
      "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
     }
    ]
-  }
- },
- "9900003537": {
-  "name": "学生专享汉堡小食随心选",
-  "rounds": [
-   {
-    "name": "选择主食/小食",
-    "min": 2,
-    "max": 2,
-    "choices": [
-     {
-      "name": "中薯条",
-      "isDefault": true,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "麦乐鸡5块",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "麦辣鸡翅2块",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "奥利奥麦旋风",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "麦香鱼",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "麦香鱼酱",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "吉士",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "麦辣鸡腿汉堡",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "麦香鸡酱",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "切块生菜",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "found": {
-   "defaults": [
-    "选择主食/小食：中薯条"
-   ],
-   "swaps": [
-    "选择主食/小食：麦乐鸡5块",
-    "选择主食/小食：麦辣鸡翅2块",
-    "选择主食/小食：奥利奥麦旋风"
-   ],
-   "freeMods": [
-    {
-     "where": "选择主食/小食 · 麦香鱼",
-     "name": "麦香鱼酱",
-     "price": 0.0,
-     "max": 1
-    },
-    {
-     "where": "选择主食/小食 · 麦香鱼",
-     "name": "吉士",
-     "price": 0.0,
-     "max": 1
-    },
-    {
-     "where": "选择主食/小食 · 麦辣鸡腿汉堡",
-     "name": "麦香鸡酱",
-     "price": 0.0,
-     "max": 1
-    },
-    {
-     "where": "选择主食/小食 · 麦辣鸡腿汉堡",
-     "name": "切块生菜",
-     "price": 0.0,
-     "max": 1
-    }
-   ],
-   "paidMods": []
   }
  },
  "9900008746": {
@@ -14858,6 +16143,39 @@
       ]
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "麦咖啡™冰美式中杯",
       "isDefault": false,
       "supportModify": true,
@@ -14935,6 +16253,60 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "香草风味奶昔",
       "isDefault": false,
       "supportModify": false,
@@ -14942,30 +16314,6 @@
      },
      {
       "name": "草莓风味奶昔",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "可乐麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "雪碧麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "怡泉+C麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "无糖可乐麦炫酷",
       "isDefault": false,
       "supportModify": false,
       "modifications": []
@@ -15306,13 +16654,10 @@
     "小食：薄皮焦香V翅",
     "小食：麦辣鸡翅2块",
     "小食：麦麦脆汁鸡-琵琶腿",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：鲜萃冰咖",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
-    "选择套餐内饮料：可乐麦炫酷",
-    "选择套餐内饮料：雪碧麦炫酷",
-    "选择套餐内饮料：怡泉+C麦炫酷",
-    "选择套餐内饮料：无糖可乐麦炫酷",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：100%苹果汁"
@@ -15376,6 +16721,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -15538,6 +16895,39 @@
       ]
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "麦咖啡™冰美式中杯",
       "isDefault": false,
       "supportModify": true,
@@ -15615,6 +17005,60 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "香草风味奶昔",
       "isDefault": false,
       "supportModify": false,
@@ -15622,30 +17066,6 @@
      },
      {
       "name": "草莓风味奶昔",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "可乐麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "雪碧麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "怡泉+C麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "无糖可乐麦炫酷",
       "isDefault": false,
       "supportModify": false,
       "modifications": []
@@ -15985,13 +17405,10 @@
     "小食：薄皮焦香V翅",
     "小食：麦辣鸡翅2块",
     "小食：麦麦脆汁鸡-琵琶腿",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：鲜萃冰咖",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
-    "选择套餐内饮料：可乐麦炫酷",
-    "选择套餐内饮料：雪碧麦炫酷",
-    "选择套餐内饮料：怡泉+C麦炫酷",
-    "选择套餐内饮料：无糖可乐麦炫酷",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：100%苹果汁"
@@ -16079,6 +17496,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -16221,6 +17650,39 @@
       ]
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "麦咖啡™冰美式中杯",
       "isDefault": false,
       "supportModify": true,
@@ -16298,6 +17760,60 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "香草风味奶昔",
       "isDefault": false,
       "supportModify": false,
@@ -16305,30 +17821,6 @@
      },
      {
       "name": "草莓风味奶昔",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "可乐麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "雪碧麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "怡泉+C麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "无糖可乐麦炫酷",
       "isDefault": false,
       "supportModify": false,
       "modifications": []
@@ -16668,13 +18160,10 @@
     "小食：薄皮焦香V翅",
     "小食：麦辣鸡翅2块",
     "小食：麦麦脆汁鸡-琵琶腿",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：鲜萃冰咖",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
-    "选择套餐内饮料：可乐麦炫酷",
-    "选择套餐内饮料：雪碧麦炫酷",
-    "选择套餐内饮料：怡泉+C麦炫酷",
-    "选择套餐内饮料：无糖可乐麦炫酷",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：100%苹果汁"
@@ -16738,6 +18227,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -16900,6 +18401,39 @@
       ]
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "麦咖啡™冰美式中杯",
       "isDefault": false,
       "supportModify": true,
@@ -16977,6 +18511,60 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "香草风味奶昔",
       "isDefault": false,
       "supportModify": false,
@@ -16984,30 +18572,6 @@
      },
      {
       "name": "草莓风味奶昔",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "可乐麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "雪碧麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "怡泉+C麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "无糖可乐麦炫酷",
       "isDefault": false,
       "supportModify": false,
       "modifications": []
@@ -17347,13 +18911,10 @@
     "小食：薄皮焦香V翅",
     "小食：麦辣鸡翅2块",
     "小食：麦麦脆汁鸡-琵琶腿",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：鲜萃冰咖",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
-    "选择套餐内饮料：可乐麦炫酷",
-    "选择套餐内饮料：雪碧麦炫酷",
-    "选择套餐内饮料：怡泉+C麦炫酷",
-    "选择套餐内饮料：无糖可乐麦炫酷",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：100%苹果汁"
@@ -17441,6 +19002,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -17605,6 +19178,39 @@
       ]
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "麦咖啡™冰美式中杯",
       "isDefault": false,
       "supportModify": true,
@@ -17682,6 +19288,60 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "香草风味奶昔",
       "isDefault": false,
       "supportModify": false,
@@ -17689,30 +19349,6 @@
      },
      {
       "name": "草莓风味奶昔",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "可乐麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "雪碧麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "怡泉+C麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "无糖可乐麦炫酷",
       "isDefault": false,
       "supportModify": false,
       "modifications": []
@@ -18052,13 +19688,10 @@
     "小食：薄皮焦香V翅",
     "小食：麦辣鸡翅2块",
     "小食：麦麦脆汁鸡-琵琶腿",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：鲜萃冰咖",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
-    "选择套餐内饮料：可乐麦炫酷",
-    "选择套餐内饮料：雪碧麦炫酷",
-    "选择套餐内饮料：怡泉+C麦炫酷",
-    "选择套餐内饮料：无糖可乐麦炫酷",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：100%苹果汁"
@@ -18134,6 +19767,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -18269,6 +19914,12 @@
       "name": "草莓风味奶昔",
       "isDefault": false,
       "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
       "modifications": []
      },
      {
@@ -18430,6 +20081,70 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "可乐大杯",
       "isDefault": false,
       "supportModify": true,
@@ -18533,6 +20248,23 @@
        {
         "name": "少冰",
         "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
         "max": 1
        }
       ]
@@ -18646,6 +20378,7 @@
     "选择套餐内小食：脆脆薯条",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：100%苹果汁"
@@ -18709,6 +20442,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -18867,6 +20612,12 @@
       "modifications": []
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
       "name": "无糖可口可乐中杯",
       "isDefault": false,
       "supportModify": true,
@@ -19025,6 +20776,70 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "可乐大杯",
       "isDefault": false,
       "supportModify": true,
@@ -19128,6 +20943,23 @@
        {
         "name": "少冰",
         "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
         "max": 1
        }
       ]
@@ -19241,6 +21073,7 @@
     "选择套餐内小食：脆脆薯条",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：100%苹果汁"
@@ -19328,6 +21161,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -19488,6 +21333,12 @@
       "modifications": []
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
       "name": "无糖可口可乐中杯",
       "isDefault": false,
       "supportModify": true,
@@ -19646,6 +21497,70 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "可乐大杯",
       "isDefault": false,
       "supportModify": true,
@@ -19749,6 +21664,23 @@
        {
         "name": "少冰",
         "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
         "max": 1
        }
       ]
@@ -19862,6 +21794,7 @@
     "选择套餐内小食：脆脆薯条",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：100%苹果汁"
@@ -19937,6 +21870,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -20080,6 +22025,12 @@
       "modifications": []
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
       "name": "无糖可口可乐中杯",
       "isDefault": false,
       "supportModify": true,
@@ -20238,6 +22189,70 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "可乐大杯",
       "isDefault": false,
       "supportModify": true,
@@ -20341,6 +22356,23 @@
        {
         "name": "少冰",
         "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
         "max": 1
        }
       ]
@@ -20454,6 +22486,7 @@
     "选择套餐内小食：脆脆薯条",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：100%苹果汁"
@@ -20523,6 +22556,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -20681,6 +22726,12 @@
       "modifications": []
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
       "name": "无糖可口可乐中杯",
       "isDefault": false,
       "supportModify": true,
@@ -20839,6 +22890,70 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "可乐大杯",
       "isDefault": false,
       "supportModify": true,
@@ -20942,6 +23057,23 @@
        {
         "name": "少冰",
         "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
         "max": 1
        }
       ]
@@ -21055,6 +23187,7 @@
     "选择套餐内小食：脆脆薯条",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：100%苹果汁"
@@ -21142,6 +23275,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -21295,6 +23440,12 @@
       "modifications": []
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
       "name": "无糖可口可乐中杯",
       "isDefault": false,
       "supportModify": true,
@@ -21453,6 +23604,70 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "可乐大杯",
       "isDefault": false,
       "supportModify": true,
@@ -21556,6 +23771,23 @@
        {
         "name": "少冰",
         "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
         "max": 1
        }
       ]
@@ -21669,6 +23901,7 @@
     "选择套餐内小食：脆脆薯条",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：100%苹果汁"
@@ -21750,6 +23983,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -22124,6 +24369,39 @@
       ]
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "麦咖啡™冰美式中杯",
       "isDefault": false,
       "supportModify": true,
@@ -22201,6 +24479,60 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "香草风味奶昔",
       "isDefault": false,
       "supportModify": false,
@@ -22208,30 +24540,6 @@
      },
      {
       "name": "草莓风味奶昔",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "可乐麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "雪碧麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "怡泉+C麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "无糖可乐麦炫酷",
       "isDefault": false,
       "supportModify": false,
       "modifications": []
@@ -22571,13 +24879,10 @@
     "小食：薄皮焦香V翅",
     "小食：麦辣鸡翅2块",
     "小食：麦麦脆汁鸡-琵琶腿",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：鲜萃冰咖",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
-    "选择套餐内饮料：可乐麦炫酷",
-    "选择套餐内饮料：雪碧麦炫酷",
-    "选择套餐内饮料：怡泉+C麦炫酷",
-    "选择套餐内饮料：无糖可乐麦炫酷",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：100%苹果汁"
@@ -22665,6 +24970,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -22822,6 +25139,39 @@
       ]
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "麦咖啡™冰美式中杯",
       "isDefault": false,
       "supportModify": true,
@@ -22899,6 +25249,60 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "香草风味奶昔",
       "isDefault": false,
       "supportModify": false,
@@ -22906,30 +25310,6 @@
      },
      {
       "name": "草莓风味奶昔",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "可乐麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "雪碧麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "怡泉+C麦炫酷",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "无糖可乐麦炫酷",
       "isDefault": false,
       "supportModify": false,
       "modifications": []
@@ -23269,13 +25649,10 @@
     "小食：薄皮焦香V翅",
     "小食：麦辣鸡翅2块",
     "小食：麦麦脆汁鸡-琵琶腿",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：鲜萃冰咖",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
-    "选择套餐内饮料：可乐麦炫酷",
-    "选择套餐内饮料：雪碧麦炫酷",
-    "选择套餐内饮料：怡泉+C麦炫酷",
-    "选择套餐内饮料：无糖可乐麦炫酷",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：100%苹果汁"
@@ -23357,6 +25734,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -23515,6 +25904,12 @@
       "modifications": []
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
       "name": "无糖可口可乐中杯",
       "isDefault": false,
       "supportModify": true,
@@ -23673,6 +26068,70 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "可乐大杯",
       "isDefault": false,
       "supportModify": true,
@@ -23776,6 +26235,23 @@
        {
         "name": "少冰",
         "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
         "max": 1
        }
       ]
@@ -23889,6 +26365,7 @@
     "选择套餐内小食：脆脆薯条",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：100%苹果汁"
@@ -23976,6 +26453,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -24129,6 +26618,12 @@
       "modifications": []
      },
      {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
       "name": "无糖可口可乐中杯",
       "isDefault": false,
       "supportModify": true,
@@ -24287,6 +26782,70 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "可乐大杯",
       "isDefault": false,
       "supportModify": true,
@@ -24390,6 +26949,23 @@
        {
         "name": "少冰",
         "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
         "max": 1
        }
       ]
@@ -24503,6 +27079,7 @@
     "选择套餐内小食：脆脆薯条",
     "选择套餐内饮料：香草风味奶昔",
     "选择套餐内饮料：草莓风味奶昔",
+    "选择套餐内饮料：热浓浓黑巧中杯",
     "选择套餐内饮料：纯牛奶",
     "选择套餐内饮料：锡兰红茶",
     "选择套餐内饮料：100%苹果汁"
@@ -24587,1160 +27164,20 @@
      "name": "加",
      "price": 5.0,
      "max": 1
-    }
-   ]
-  }
- },
- "9900005451": {
-  "name": "麦辣鸡翅4块套餐",
-  "rounds": [
-   {
-    "name": "麦辣鸡翅-4块",
-    "min": 1,
-    "max": 1,
-    "choices": [
-     {
-      "name": "麦辣鸡翅4块",
-      "isDefault": true,
-      "supportModify": false,
-      "modifications": []
-     }
-    ]
-   },
-   {
-    "name": "选择套餐内小食",
-    "min": 1,
-    "max": 1,
-    "choices": [
-     {
-      "name": "中薯条",
-      "isDefault": true,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "大薯条",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "小杯玉米杯",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "大杯玉米杯",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "脆脆薯条",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     }
-    ]
-   },
-   {
-    "name": "选择套餐内饮料",
-    "min": 1,
-    "max": 1,
-    "choices": [
-     {
-      "name": "可乐中杯",
-      "isDefault": true,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "【美汁源】“多汁柠柠”",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "香草风味奶昔",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "草莓风味奶昔",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "无糖可口可乐中杯",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "雪碧中杯",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "阳光柠檬红茶中杯",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "纯牛奶",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "麦咖啡™冰美式中杯",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "不加",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "加",
-        "price": 5.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "大杯鲜萃咖啡",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "奶油球",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "白砂糖",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "麦咖啡™热美式中杯",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "不加",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "加",
-        "price": 5.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "可乐大杯",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "无糖可口可乐大杯",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "大杯怡泉+C",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "雪碧大杯",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "【美汁源】“黄金橙橙”",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "锡兰红茶",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "阳光柠檬红茶大杯",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "100%苹果汁",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "中杯怡泉+C",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "found": {
-   "defaults": [
-    "麦辣鸡翅-4块：麦辣鸡翅4块",
-    "选择套餐内小食：中薯条",
-    "选择套餐内饮料：可乐中杯"
-   ],
-   "swaps": [
-    "选择套餐内小食：大薯条",
-    "选择套餐内小食：小杯玉米杯",
-    "选择套餐内小食：大杯玉米杯",
-    "选择套餐内小食：脆脆薯条",
-    "选择套餐内饮料：香草风味奶昔",
-    "选择套餐内饮料：草莓风味奶昔",
-    "选择套餐内饮料：纯牛奶",
-    "选择套餐内饮料：锡兰红茶",
-    "选择套餐内饮料：100%苹果汁"
-   ],
-   "freeMods": [
-    {
-     "where": "选择套餐内饮料 · 可乐中杯",
-     "name": "标准",
-     "price": 0.0,
-     "max": 1
     },
     {
-     "where": "选择套餐内饮料 · 可乐中杯",
-     "name": "去冰",
-     "price": 0.0,
-     "max": 1
-    },
-    {
-     "where": "选择套餐内饮料 · 可乐中杯",
-     "name": "多冰",
-     "price": 0.0,
-     "max": 1
-    },
-    {
-     "where": "选择套餐内饮料 · 可乐中杯",
-     "name": "少冰",
-     "price": 0.0,
-     "max": 1
-    },
-    {
-     "where": "选择套餐内饮料 · 麦咖啡™冰美式中杯",
-     "name": "不加",
-     "price": 0.0,
-     "max": 1
-    },
-    {
-     "where": "选择套餐内饮料 · 大杯鲜萃咖啡",
-     "name": "奶油球",
-     "price": 0.0,
-     "max": 1
-    },
-    {
-     "where": "选择套餐内饮料 · 大杯鲜萃咖啡",
-     "name": "白砂糖",
-     "price": 0.0,
-     "max": 1
-    }
-   ],
-   "paidMods": [
-    {
-     "where": "选择套餐内饮料 · 麦咖啡™冰美式中杯",
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
     },
     {
-     "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
     }
    ]
-  }
- },
- "9900004835": {
-  "name": "麦乐鸡套餐",
-  "rounds": [
-   {
-    "name": "麦乐鸡5块",
-    "min": 1,
-    "max": 1,
-    "choices": [
-     {
-      "name": "麦乐鸡5块",
-      "isDefault": true,
-      "supportModify": false,
-      "modifications": []
-     }
-    ]
-   },
-   {
-    "name": "选择套餐内小食",
-    "min": 1,
-    "max": 1,
-    "choices": [
-     {
-      "name": "中薯条",
-      "isDefault": true,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "大薯条",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "小杯玉米杯",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "大杯玉米杯",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "脆脆薯条",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     }
-    ]
-   },
-   {
-    "name": "选择套餐内饮料",
-    "min": 1,
-    "max": 1,
-    "choices": [
-     {
-      "name": "可乐中杯",
-      "isDefault": true,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "【美汁源】“多汁柠柠”",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "香草风味奶昔",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "草莓风味奶昔",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "无糖可口可乐中杯",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "雪碧中杯",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "阳光柠檬红茶中杯",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "纯牛奶",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "麦咖啡™冰美式中杯",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "不加",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "加",
-        "price": 5.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "大杯鲜萃咖啡",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "奶油球",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "白砂糖",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "麦咖啡™热美式中杯",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "不加",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "加",
-        "price": 5.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "可乐大杯",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "无糖可口可乐大杯",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "大杯怡泉+C",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "雪碧大杯",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "【美汁源】“黄金橙橙”",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "锡兰红茶",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "阳光柠檬红茶大杯",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "100%苹果汁",
-      "isDefault": false,
-      "supportModify": false,
-      "modifications": []
-     },
-     {
-      "name": "中杯怡泉+C",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "found": {
-   "defaults": [
-    "麦乐鸡5块：麦乐鸡5块",
-    "选择套餐内小食：中薯条",
-    "选择套餐内饮料：可乐中杯"
-   ],
-   "swaps": [
-    "选择套餐内小食：大薯条",
-    "选择套餐内小食：小杯玉米杯",
-    "选择套餐内小食：大杯玉米杯",
-    "选择套餐内小食：脆脆薯条",
-    "选择套餐内饮料：香草风味奶昔",
-    "选择套餐内饮料：草莓风味奶昔",
-    "选择套餐内饮料：纯牛奶",
-    "选择套餐内饮料：锡兰红茶",
-    "选择套餐内饮料：100%苹果汁"
-   ],
-   "freeMods": [
-    {
-     "where": "选择套餐内饮料 · 可乐中杯",
-     "name": "标准",
-     "price": 0.0,
-     "max": 1
-    },
-    {
-     "where": "选择套餐内饮料 · 可乐中杯",
-     "name": "去冰",
-     "price": 0.0,
-     "max": 1
-    },
-    {
-     "where": "选择套餐内饮料 · 可乐中杯",
-     "name": "多冰",
-     "price": 0.0,
-     "max": 1
-    },
-    {
-     "where": "选择套餐内饮料 · 可乐中杯",
-     "name": "少冰",
-     "price": 0.0,
-     "max": 1
-    },
-    {
-     "where": "选择套餐内饮料 · 麦咖啡™冰美式中杯",
-     "name": "不加",
-     "price": 0.0,
-     "max": 1
-    },
-    {
-     "where": "选择套餐内饮料 · 大杯鲜萃咖啡",
-     "name": "奶油球",
-     "price": 0.0,
-     "max": 1
-    },
-    {
-     "where": "选择套餐内饮料 · 大杯鲜萃咖啡",
-     "name": "白砂糖",
-     "price": 0.0,
-     "max": 1
-    }
-   ],
-   "paidMods": [
-    {
-     "where": "选择套餐内饮料 · 麦咖啡™冰美式中杯",
-     "name": "加",
-     "price": 5.0,
-     "max": 1
-    },
-    {
-     "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
-     "name": "加",
-     "price": 5.0,
-     "max": 1
-    }
-   ]
-  }
- },
- "9900005432": {
-  "name": "麦麦脆汁鸡1块",
-  "rounds": [
-   {
-    "name": "选择麦麦脆汁鸡",
-    "min": 1,
-    "max": 1,
-    "choices": [
-     {
-      "name": "麦麦脆汁鸡-琵琶腿",
-      "isDefault": true,
-      "supportModify": false,
-      "modifications": []
-     }
-    ]
-   }
-  ],
-  "found": {
-   "defaults": [
-    "选择麦麦脆汁鸡：麦麦脆汁鸡-琵琶腿"
-   ],
-   "swaps": [],
-   "freeMods": [],
-   "paidMods": []
   }
  },
  "9900016670": {
@@ -26080,6 +27517,60 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "可乐大杯",
       "isDefault": false,
       "supportModify": true,
@@ -26368,6 +27859,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -26712,6 +28215,60 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "可乐大杯",
       "isDefault": false,
       "supportModify": true,
@@ -27000,6 +28557,18 @@
     },
     {
      "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
      "name": "加",
      "price": 5.0,
      "max": 1
@@ -27344,6 +28913,60 @@
       ]
      },
      {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
       "name": "可乐大杯",
       "isDefault": false,
       "supportModify": true,
@@ -27635,8 +29258,1372 @@
      "name": "加",
      "price": 5.0,
      "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
     }
    ]
+  }
+ },
+ "9900005451": {
+  "name": "麦辣鸡翅4块套餐",
+  "rounds": [
+   {
+    "name": "麦辣鸡翅-4块",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "麦辣鸡翅4块",
+      "isDefault": true,
+      "supportModify": false,
+      "modifications": []
+     }
+    ]
+   },
+   {
+    "name": "选择套餐内小食",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "中薯条",
+      "isDefault": true,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "大薯条",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "小杯玉米杯",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "大杯玉米杯",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "脆脆薯条",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     }
+    ]
+   },
+   {
+    "name": "选择套餐内饮料",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "可乐中杯",
+      "isDefault": true,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "【美汁源】“多汁柠柠”",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "香草风味奶昔",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "草莓风味奶昔",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
+      "name": "无糖可口可乐中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "雪碧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "阳光柠檬红茶中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "纯牛奶",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "麦咖啡™冰美式中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "大杯鲜萃咖啡",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "奶油球",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "白砂糖",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热美式中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "可乐大杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "无糖可口可乐大杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "大杯怡泉+C",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "雪碧大杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "【美汁源】“黄金橙橙”",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "锡兰红茶",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "阳光柠檬红茶大杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "100%苹果汁",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "中杯怡泉+C",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "found": {
+   "defaults": [
+    "麦辣鸡翅-4块：麦辣鸡翅4块",
+    "选择套餐内小食：中薯条",
+    "选择套餐内饮料：可乐中杯"
+   ],
+   "swaps": [
+    "选择套餐内小食：大薯条",
+    "选择套餐内小食：小杯玉米杯",
+    "选择套餐内小食：大杯玉米杯",
+    "选择套餐内小食：脆脆薯条",
+    "选择套餐内饮料：香草风味奶昔",
+    "选择套餐内饮料：草莓风味奶昔",
+    "选择套餐内饮料：热浓浓黑巧中杯",
+    "选择套餐内饮料：纯牛奶",
+    "选择套餐内饮料：锡兰红茶",
+    "选择套餐内饮料：100%苹果汁"
+   ],
+   "freeMods": [
+    {
+     "where": "选择套餐内饮料 · 可乐中杯",
+     "name": "标准",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 可乐中杯",
+     "name": "去冰",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 可乐中杯",
+     "name": "多冰",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 可乐中杯",
+     "name": "少冰",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰美式中杯",
+     "name": "不加",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 大杯鲜萃咖啡",
+     "name": "奶油球",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 大杯鲜萃咖啡",
+     "name": "白砂糖",
+     "price": 0.0,
+     "max": 1
+    }
+   ],
+   "paidMods": [
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    }
+   ]
+  }
+ },
+ "9900004835": {
+  "name": "麦乐鸡套餐",
+  "rounds": [
+   {
+    "name": "麦乐鸡5块",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "麦乐鸡5块",
+      "isDefault": true,
+      "supportModify": false,
+      "modifications": []
+     }
+    ]
+   },
+   {
+    "name": "选择套餐内小食",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "中薯条",
+      "isDefault": true,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "大薯条",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "小杯玉米杯",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "大杯玉米杯",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "脆脆薯条",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     }
+    ]
+   },
+   {
+    "name": "选择套餐内饮料",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "可乐中杯",
+      "isDefault": true,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "【美汁源】“多汁柠柠”",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "香草风味奶昔",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "草莓风味奶昔",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
+      "name": "无糖可口可乐中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "雪碧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "阳光柠檬红茶中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "纯牛奶",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "麦咖啡™冰美式中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "大杯鲜萃咖啡",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "奶油球",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "白砂糖",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热美式中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "可乐大杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "无糖可口可乐大杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "大杯怡泉+C",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "雪碧大杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "【美汁源】“黄金橙橙”",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "锡兰红茶",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "阳光柠檬红茶大杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "100%苹果汁",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "中杯怡泉+C",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "found": {
+   "defaults": [
+    "麦乐鸡5块：麦乐鸡5块",
+    "选择套餐内小食：中薯条",
+    "选择套餐内饮料：可乐中杯"
+   ],
+   "swaps": [
+    "选择套餐内小食：大薯条",
+    "选择套餐内小食：小杯玉米杯",
+    "选择套餐内小食：大杯玉米杯",
+    "选择套餐内小食：脆脆薯条",
+    "选择套餐内饮料：香草风味奶昔",
+    "选择套餐内饮料：草莓风味奶昔",
+    "选择套餐内饮料：热浓浓黑巧中杯",
+    "选择套餐内饮料：纯牛奶",
+    "选择套餐内饮料：锡兰红茶",
+    "选择套餐内饮料：100%苹果汁"
+   ],
+   "freeMods": [
+    {
+     "where": "选择套餐内饮料 · 可乐中杯",
+     "name": "标准",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 可乐中杯",
+     "name": "去冰",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 可乐中杯",
+     "name": "多冰",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 可乐中杯",
+     "name": "少冰",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰美式中杯",
+     "name": "不加",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 大杯鲜萃咖啡",
+     "name": "奶油球",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 大杯鲜萃咖啡",
+     "name": "白砂糖",
+     "price": 0.0,
+     "max": 1
+    }
+   ],
+   "paidMods": [
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    }
+   ]
+  }
+ },
+ "9900005432": {
+  "name": "麦麦脆汁鸡1块",
+  "rounds": [
+   {
+    "name": "选择麦麦脆汁鸡",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "麦麦脆汁鸡-琵琶腿",
+      "isDefault": true,
+      "supportModify": false,
+      "modifications": []
+     }
+    ]
+   }
+  ],
+  "found": {
+   "defaults": [
+    "选择麦麦脆汁鸡：麦麦脆汁鸡-琵琶腿"
+   ],
+   "swaps": [],
+   "freeMods": [],
+   "paidMods": []
   }
  },
  "9900008754": {
@@ -27798,6 +30785,12 @@
     "choices": [
      {
       "name": "小杯玉米杯",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "苹果片一袋(60g)",
       "isDefault": true,
       "supportModify": false,
       "modifications": []
@@ -27847,11 +30840,12 @@
    "defaults": [
     "汉堡包：汉堡包",
     "迷你薯条：迷你薯条",
-    "选择开心乐园餐小食：小杯玉米杯",
+    "选择开心乐园餐小食：苹果片一袋(60g)",
     "选择开心乐园餐饮料：纯牛奶",
     "奇先生妙小姐2026系列玩具：奇先生妙小姐2026系列玩具"
    ],
    "swaps": [
+    "选择开心乐园餐小食：小杯玉米杯",
     "选择开心乐园餐饮料：纯悦",
     "选择开心乐园餐饮料：100%苹果汁"
    ],
@@ -27931,6 +30925,12 @@
     "choices": [
      {
       "name": "小杯玉米杯",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "苹果片一袋(60g)",
       "isDefault": true,
       "supportModify": false,
       "modifications": []
@@ -27980,11 +30980,12 @@
    "defaults": [
     "鱼排堡：鱼排堡",
     "迷你薯条：迷你薯条",
-    "选择开心乐园餐小食：小杯玉米杯",
+    "选择开心乐园餐小食：苹果片一袋(60g)",
     "选择开心乐园餐饮料：纯牛奶",
     "奇先生妙小姐2026系列玩具：奇先生妙小姐2026系列玩具"
    ],
    "swaps": [
+    "选择开心乐园餐小食：小杯玉米杯",
     "选择开心乐园餐饮料：纯悦",
     "选择开心乐园餐饮料：100%苹果汁"
    ],
@@ -28003,6 +31004,1438 @@
     }
    ],
    "paidMods": []
+  }
+ },
+ "9900017174": {
+  "name": "麦乐鸡开心乐园餐",
+  "rounds": [
+   {
+    "name": "麦乐鸡-4块",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "麦乐鸡-4块",
+      "isDefault": true,
+      "supportModify": false,
+      "modifications": []
+     }
+    ]
+   },
+   {
+    "name": "开心乐园餐苹果片",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "苹果片一袋(60g)",
+      "isDefault": true,
+      "supportModify": false,
+      "modifications": []
+     }
+    ]
+   },
+   {
+    "name": "开心乐园餐小玉米",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "小杯玉米杯",
+      "isDefault": true,
+      "supportModify": false,
+      "modifications": []
+     }
+    ]
+   },
+   {
+    "name": "选择开心乐园餐饮料",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "纯牛奶",
+      "isDefault": true,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "纯悦",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     }
+    ]
+   },
+   {
+    "name": "奇先生妙小姐2026系列玩具",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "奇先生妙小姐2026系列玩具",
+      "isDefault": true,
+      "supportModify": false,
+      "modifications": []
+     }
+    ]
+   }
+  ],
+  "found": {
+   "defaults": [
+    "麦乐鸡-4块：麦乐鸡-4块",
+    "开心乐园餐苹果片：苹果片一袋(60g)",
+    "开心乐园餐小玉米：小杯玉米杯",
+    "选择开心乐园餐饮料：纯牛奶",
+    "奇先生妙小姐2026系列玩具：奇先生妙小姐2026系列玩具"
+   ],
+   "swaps": [
+    "选择开心乐园餐饮料：纯悦"
+   ],
+   "freeMods": [],
+   "paidMods": []
+  }
+ },
+ "9900017175": {
+  "name": "开心亲子双人餐",
+  "rounds": [
+   {
+    "name": "板烧鸡腿堡",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "板烧鸡腿堡",
+      "isDefault": true,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "烤味酱",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "切块生菜",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "4麦乐鸡",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "麦乐鸡-4块",
+      "isDefault": true,
+      "supportModify": false,
+      "modifications": []
+     }
+    ]
+   },
+   {
+    "name": "开心乐园餐小玉米",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "小杯玉米杯",
+      "isDefault": true,
+      "supportModify": false,
+      "modifications": []
+     }
+    ]
+   },
+   {
+    "name": "开心乐园餐苹果片",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "苹果片一袋(60g)",
+      "isDefault": true,
+      "supportModify": false,
+      "modifications": []
+     }
+    ]
+   },
+   {
+    "name": "选择套餐内小食",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "中薯条",
+      "isDefault": true,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "大薯条",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "小杯玉米杯",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "大杯玉米杯",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "脆脆薯条",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     }
+    ]
+   },
+   {
+    "name": "选择开心乐园餐饮料",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "纯牛奶",
+      "isDefault": true,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "纯悦",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     }
+    ]
+   },
+   {
+    "name": "选择套餐内饮料",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "可乐中杯",
+      "isDefault": true,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "【美汁源】“多汁柠柠”",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "香草风味奶昔",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "草莓风味奶昔",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "热浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": []
+     },
+     {
+      "name": "无糖可口可乐中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "雪碧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "阳光柠檬红茶中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "纯牛奶",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "麦咖啡™冰美式中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "大杯鲜萃咖啡",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "奶油球",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "白砂糖",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热美式中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™冰奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "冰浓浓黑巧中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "可乐大杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "无糖可口可乐大杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "大杯怡泉+C",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "雪碧大杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™热奶铁中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "【美汁源】“黄金橙橙”",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "锡兰红茶",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "阳光柠檬红茶大杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "100%苹果汁",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "中杯怡泉+C",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "奇先生妙小姐2026系列玩具",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "奇先生妙小姐2026系列玩具",
+      "isDefault": true,
+      "supportModify": false,
+      "modifications": []
+     }
+    ]
+   }
+  ],
+  "found": {
+   "defaults": [
+    "板烧鸡腿堡：板烧鸡腿堡",
+    "4麦乐鸡：麦乐鸡-4块",
+    "开心乐园餐小玉米：小杯玉米杯",
+    "开心乐园餐苹果片：苹果片一袋(60g)",
+    "选择套餐内小食：中薯条",
+    "选择开心乐园餐饮料：纯牛奶",
+    "选择套餐内饮料：可乐中杯",
+    "奇先生妙小姐2026系列玩具：奇先生妙小姐2026系列玩具"
+   ],
+   "swaps": [
+    "选择套餐内小食：大薯条",
+    "选择套餐内小食：小杯玉米杯",
+    "选择套餐内小食：大杯玉米杯",
+    "选择套餐内小食：脆脆薯条",
+    "选择开心乐园餐饮料：纯悦",
+    "选择套餐内饮料：香草风味奶昔",
+    "选择套餐内饮料：草莓风味奶昔",
+    "选择套餐内饮料：热浓浓黑巧中杯",
+    "选择套餐内饮料：纯牛奶",
+    "选择套餐内饮料：锡兰红茶",
+    "选择套餐内饮料：100%苹果汁"
+   ],
+   "freeMods": [
+    {
+     "where": "板烧鸡腿堡 · 板烧鸡腿堡",
+     "name": "烤味酱",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "板烧鸡腿堡 · 板烧鸡腿堡",
+     "name": "切块生菜",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 可乐中杯",
+     "name": "标准",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 可乐中杯",
+     "name": "去冰",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 可乐中杯",
+     "name": "多冰",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 可乐中杯",
+     "name": "少冰",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰美式中杯",
+     "name": "不加",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 大杯鲜萃咖啡",
+     "name": "奶油球",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 大杯鲜萃咖啡",
+     "name": "白砂糖",
+     "price": 0.0,
+     "max": 1
+    }
+   ],
+   "paidMods": [
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™冰奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择套餐内饮料 · 麦咖啡™热奶铁中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    }
+   ]
+  }
+ },
+ "9900011128": {
+  "name": "“堡”你欢乐套餐",
+  "rounds": [
+   {
+    "name": "汉堡包",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "汉堡包",
+      "isDefault": true,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "酸黄瓜",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "洋葱粒",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "番茄酱",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "芥末酱",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "麦乐鸡4块",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "麦乐鸡4块",
+      "isDefault": true,
+      "supportModify": false,
+      "modifications": []
+     }
+    ]
+   },
+   {
+    "name": "苹果片一袋(60g)",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "苹果片一袋(60g)",
+      "isDefault": true,
+      "supportModify": false,
+      "modifications": []
+     }
+    ]
+   },
+   {
+    "name": "选择饮料",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "无糖可口可乐中杯",
+      "isDefault": true,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "无糖可口可乐小杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "无糖可口可乐大杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "锡兰红茶",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "纯悦",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "麦咖啡™热美式中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™冰美式中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "found": {
+   "defaults": [
+    "汉堡包：汉堡包",
+    "麦乐鸡4块：麦乐鸡4块",
+    "苹果片一袋(60g)：苹果片一袋(60g)",
+    "选择饮料：无糖可口可乐中杯"
+   ],
+   "swaps": [
+    "选择饮料：锡兰红茶",
+    "选择饮料：纯悦"
+   ],
+   "freeMods": [
+    {
+     "where": "汉堡包 · 汉堡包",
+     "name": "酸黄瓜",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "汉堡包 · 汉堡包",
+     "name": "洋葱粒",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "汉堡包 · 汉堡包",
+     "name": "番茄酱",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "汉堡包 · 汉堡包",
+     "name": "芥末酱",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择饮料 · 无糖可口可乐中杯",
+     "name": "标准",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择饮料 · 无糖可口可乐中杯",
+     "name": "去冰",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择饮料 · 无糖可口可乐中杯",
+     "name": "多冰",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择饮料 · 无糖可口可乐中杯",
+     "name": "少冰",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择饮料 · 麦咖啡™热美式中杯",
+     "name": "不加",
+     "price": 0.0,
+     "max": 1
+    }
+   ],
+   "paidMods": [
+    {
+     "where": "选择饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择饮料 · 麦咖啡™冰美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    }
+   ]
+  }
+ },
+ "9900011121": {
+  "name": "“苹”水相“鱼”套餐",
+  "rounds": [
+   {
+    "name": "麦香鱼",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "麦香鱼",
+      "isDefault": true,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "麦香鱼酱",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "吉士",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "小杯玉米杯",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "小杯玉米杯",
+      "isDefault": true,
+      "supportModify": false,
+      "modifications": []
+     }
+    ]
+   },
+   {
+    "name": "苹果片一袋(60g)",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "苹果片一袋(60g)",
+      "isDefault": true,
+      "supportModify": false,
+      "modifications": []
+     }
+    ]
+   },
+   {
+    "name": "选择饮料",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "锡兰红茶",
+      "isDefault": true,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "无糖可口可乐中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "无糖可口可乐小杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "无糖可口可乐大杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "纯悦",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "麦咖啡™热美式中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "麦咖啡™冰美式中杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "不加",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "加",
+        "price": 5.0,
+        "max": 1
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "found": {
+   "defaults": [
+    "麦香鱼：麦香鱼",
+    "小杯玉米杯：小杯玉米杯",
+    "苹果片一袋(60g)：苹果片一袋(60g)",
+    "选择饮料：锡兰红茶"
+   ],
+   "swaps": [
+    "选择饮料：纯悦"
+   ],
+   "freeMods": [
+    {
+     "where": "麦香鱼 · 麦香鱼",
+     "name": "麦香鱼酱",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "麦香鱼 · 麦香鱼",
+     "name": "吉士",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择饮料 · 无糖可口可乐中杯",
+     "name": "标准",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择饮料 · 无糖可口可乐中杯",
+     "name": "去冰",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择饮料 · 无糖可口可乐中杯",
+     "name": "多冰",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择饮料 · 无糖可口可乐中杯",
+     "name": "少冰",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择饮料 · 麦咖啡™热美式中杯",
+     "name": "不加",
+     "price": 0.0,
+     "max": 1
+    }
+   ],
+   "paidMods": [
+    {
+     "where": "选择饮料 · 麦咖啡™热美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    },
+    {
+     "where": "选择饮料 · 麦咖啡™冰美式中杯",
+     "name": "加",
+     "price": 5.0,
+     "max": 1
+    }
+   ]
   }
  },
  "9900011126": {
@@ -28688,6 +33121,185 @@
    ]
   }
  },
+ "9900009242": {
+  "name": "“苹板”支撑Pro套餐",
+  "rounds": [
+   {
+    "name": "新升级板烧鸡腿堡",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "板烧鸡腿堡",
+      "isDefault": true,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "烤味酱",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "切块生菜",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "小杯玉米杯",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "小杯玉米杯",
+      "isDefault": true,
+      "supportModify": false,
+      "modifications": []
+     }
+    ]
+   },
+   {
+    "name": "苹果片一袋(60g)",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "苹果片一袋(60g)",
+      "isDefault": true,
+      "supportModify": false,
+      "modifications": []
+     }
+    ]
+   },
+   {
+    "name": "选择饮料",
+    "min": 1,
+    "max": 1,
+    "choices": [
+     {
+      "name": "无糖可口可乐中杯",
+      "isDefault": true,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "无糖可口可乐小杯",
+      "isDefault": false,
+      "supportModify": true,
+      "modifications": [
+       {
+        "name": "标准",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "去冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "多冰",
+        "price": 0.0,
+        "max": 1
+       },
+       {
+        "name": "少冰",
+        "price": 0.0,
+        "max": 1
+       }
+      ]
+     },
+     {
+      "name": "锡兰红茶",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "纯悦",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     }
+    ]
+   }
+  ],
+  "found": {
+   "defaults": [
+    "新升级板烧鸡腿堡：板烧鸡腿堡",
+    "小杯玉米杯：小杯玉米杯",
+    "苹果片一袋(60g)：苹果片一袋(60g)",
+    "选择饮料：无糖可口可乐中杯"
+   ],
+   "swaps": [
+    "选择饮料：锡兰红茶",
+    "选择饮料：纯悦"
+   ],
+   "freeMods": [
+    {
+     "where": "新升级板烧鸡腿堡 · 板烧鸡腿堡",
+     "name": "烤味酱",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "新升级板烧鸡腿堡 · 板烧鸡腿堡",
+     "name": "切块生菜",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择饮料 · 无糖可口可乐中杯",
+     "name": "标准",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择饮料 · 无糖可口可乐中杯",
+     "name": "去冰",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择饮料 · 无糖可口可乐中杯",
+     "name": "多冰",
+     "price": 0.0,
+     "max": 1
+    },
+    {
+     "where": "选择饮料 · 无糖可口可乐中杯",
+     "name": "少冰",
+     "price": 0.0,
+     "max": 1
+    }
+   ],
+   "paidMods": []
+  }
+ },
  "9900008751": {
   "name": "可乐",
   "rounds": [
@@ -28887,213 +33499,6 @@
     },
     {
      "where": "选择饮料 · 可乐小杯",
-     "name": "少冰",
-     "price": 0.0,
-     "max": 1
-    }
-   ],
-   "paidMods": []
-  }
- },
- "9900003538": {
-  "name": "学生专享饮品随心选",
-  "rounds": [
-   {
-    "name": "选择饮品",
-    "min": 1,
-    "max": 1,
-    "choices": [
-     {
-      "name": "可乐中杯",
-      "isDefault": true,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "雪碧中杯",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "无糖可口可乐中杯",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "阳光柠檬红茶中杯",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "中杯怡泉+C",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     },
-     {
-      "name": "【美汁源】“黄金橙橙”",
-      "isDefault": false,
-      "supportModify": true,
-      "modifications": [
-       {
-        "name": "标准",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "去冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "多冰",
-        "price": 0.0,
-        "max": 1
-       },
-       {
-        "name": "少冰",
-        "price": 0.0,
-        "max": 1
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "found": {
-   "defaults": [
-    "选择饮品：可乐中杯"
-   ],
-   "swaps": [],
-   "freeMods": [
-    {
-     "where": "选择饮品 · 可乐中杯",
-     "name": "标准",
-     "price": 0.0,
-     "max": 1
-    },
-    {
-     "where": "选择饮品 · 可乐中杯",
-     "name": "去冰",
-     "price": 0.0,
-     "max": 1
-    },
-    {
-     "where": "选择饮品 · 可乐中杯",
-     "name": "多冰",
-     "price": 0.0,
-     "max": 1
-    },
-    {
-     "where": "选择饮品 · 可乐中杯",
      "name": "少冰",
      "price": 0.0,
      "max": 1
