@@ -1,117 +1,51 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "isBaseline": false,
  "changes": [
   {
    "type": "new",
-   "code": "6352",
-   "name": "阳光橙麦炫酷",
-   "price": 13.0
-  },
-  {
-   "type": "new",
-   "code": "507394",
-   "name": "牛奶",
-   "price": 19.0
-  },
-  {
-   "type": "new",
-   "code": "514850",
-   "name": "抹茶阿芙佳朵",
-   "price": 15.0
-  },
-  {
-   "type": "gone",
-   "code": "521741",
-   "name": "脆薯饼",
-   "price": 8.5
-  },
-  {
-   "type": "gone",
-   "code": "9900014838",
-   "name": "枫糖风味厚松饼猪柳蛋堡三件套",
-   "price": 27.9
-  },
-  {
-   "type": "gone",
-   "code": "9900014837",
-   "name": "枫糖风味厚松饼猪柳蛋堡三件套",
-   "price": 27.9
-  },
-  {
-   "type": "gone",
-   "code": "521730",
-   "name": "枫糖风味厚松饼猪柳蛋堡",
-   "price": 22.0
-  },
-  {
-   "type": "gone",
-   "code": "521731",
-   "name": "枫糖风味厚松饼猪柳堡",
-   "price": 18.0
-  },
-  {
-   "type": "gone",
-   "code": "9900014974",
-   "name": "枫糖风味厚松饼猪柳堡三件套",
-   "price": 23.9
-  },
-  {
-   "type": "gone",
    "code": "9900017175",
    "name": "开心亲子双人餐",
    "price": 59.5
   },
   {
-   "type": "gone",
-   "code": "9900015151",
-   "name": "麦麦周末双人餐",
-   "price": 49.9
-  },
-  {
-   "type": "gone",
+   "type": "new",
    "code": "9900017174",
    "name": "麦乐鸡开心乐园餐",
    "price": 25.0
   },
   {
-   "type": "gone",
+   "type": "new",
    "code": "9900017172",
    "name": "汉堡开心乐园餐",
    "price": 23.5
   },
   {
-   "type": "gone",
+   "type": "new",
    "code": "9900017170",
    "name": "鱼排堡开心乐园餐",
    "price": 24.0
   },
   {
-   "type": "gone",
+   "type": "new",
    "code": "9900011128",
    "name": "“堡”你欢乐套餐",
    "price": 28.0
   },
   {
-   "type": "gone",
+   "type": "new",
    "code": "9900011121",
    "name": "“苹”水相“鱼”套餐",
    "price": 36.0
   },
   {
-   "type": "gone",
-   "code": "9900016301",
-   "name": "枫糖风味厚松饼猪柳蛋堡四件套",
-   "price": 28.0
-  },
-  {
-   "type": "gone",
+   "type": "new",
    "code": "9900009242",
    "name": "“苹板”支撑Pro套餐",
    "price": 39.5
   },
   {
-   "type": "gone",
+   "type": "new",
    "code": "6102",
    "name": "苹果片",
    "price": 7.0
@@ -131,19 +65,11 @@
    "status": "可领取"
   },
   {
-   "title": "麦辣鸡腿堡两件套 \\",
-   "status": "可领取"
-  },
-  {
    "title": "板烧鸡腿堡两件套 \\",
    "status": "可领取"
   },
   {
    "title": "不素之霸两件套 \\",
-   "status": "可领取"
-  },
-  {
-   "title": "生菜蛋沙拉叠叠卷组合 \\",
    "status": "可领取"
   },
   {
@@ -155,15 +81,9 @@
    "status": "可领取"
   },
   {
-   "title": "人气麦旋风买一送一 \\",
-   "status": "不可领取"
+   "title": "生菜蛋沙拉叠叠卷组合 \\",
+   "status": "可领取"
   }
  ],
- "couponStatus": [
-  {
-   "title": "人气麦旋风买一送一 \\",
-   "from": "可领取",
-   "to": "不可领取"
-  }
- ]
+ "couponStatus": []
 }
