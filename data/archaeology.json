@@ -321,8 +321,20 @@
     "max": 1,
     "choices": [
      {
-      "name": "麦麦脆汁鸡-琵琶腿",
+      "name": "麦辣大四角",
       "isDefault": true,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "麦麦脆汁鸡-琵琶腿",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "蘸蘸脆鸡柳3根",
+      "isDefault": false,
       "supportModify": false,
       "modifications": []
      }
@@ -878,12 +890,14 @@
     "选择麦麦冬日限定穿戴甲：麦麦冬日限定穿戴甲（S码）",
     "选择汉堡：板烧鸡腿堡",
     "选择中薯条：中薯条",
-    "选择小食：麦麦脆汁鸡-琵琶腿",
+    "选择小食：麦辣大四角",
     "选择酱：BBQ蜜芥风味酱",
     "选择套餐饮料：可乐中杯"
    ],
    "swaps": [
     "选择麦麦冬日限定穿戴甲：麦麦冬日限定穿戴甲（L码）",
+    "选择小食：麦麦脆汁鸡-琵琶腿",
+    "选择小食：蘸蘸脆鸡柳3根",
     "选择酱：粉柚胡椒风味酱",
     "选择酱：北美招牌牧场酱",
     "选择套餐饮料：香草奶昔",
@@ -1207,8 +1221,20 @@
     "max": 1,
     "choices": [
      {
-      "name": "麦麦脆汁鸡-琵琶腿",
+      "name": "麦辣大四角",
       "isDefault": true,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "麦麦脆汁鸡-琵琶腿",
+      "isDefault": false,
+      "supportModify": false,
+      "modifications": []
+     },
+     {
+      "name": "蘸蘸脆鸡柳3根",
+      "isDefault": false,
       "supportModify": false,
       "modifications": []
      }
@@ -1258,12 +1284,14 @@
     "选择麦麦EVA联动SLP：麦麦EVA联动猫眼镭射票",
     "选择饮品：可口可乐（中杯）",
     "选择汉堡：麦辣鸡腿汉堡",
-    "选择小食：麦麦脆汁鸡-琵琶腿",
+    "选择小食：麦辣大四角",
     "选择酱：BBQ蜜芥风味酱",
     "选择中薯条：中薯条"
    ],
    "swaps": [
     "选择麦麦EVA联动SLP：麦麦EVA联动镭射徽章",
+    "选择小食：麦麦脆汁鸡-琵琶腿",
+    "选择小食：蘸蘸脆鸡柳3根",
     "选择酱：粉柚胡椒风味酱",
     "选择酱：北美招牌牧场酱"
    ],
