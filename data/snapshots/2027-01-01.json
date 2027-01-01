@@ -1,0 +1,2910 @@
+{
+ "schemaVersion": 1,
+ "storeCode": "1450713",
+ "serverTime": "2027-01-01T17:59:52.221",
+ "capturedAt": "2027-01-01T17:59:52+08:00",
+ "categories": [
+  {
+   "meals": [
+    {
+     "code": "9900017232",
+     "tags": [
+      "重磅金品爆“芝”拉丝"
+     ]
+    },
+    {
+     "code": "9900017282",
+     "tags": [
+      "含真实蓝莓果粒"
+     ]
+    },
+    {
+     "code": "9900017235",
+     "tags": [
+      "足足6件"
+     ]
+    },
+    {
+     "code": "522165",
+     "tags": [
+      "甜！香！奶！糯！"
+     ]
+    },
+    {
+     "code": "522183"
+    },
+    {
+     "code": "9900017242",
+     "tags": [
+      "可加价换新品金牛堡"
+     ]
+    },
+    {
+     "code": "9900017418"
+    },
+    {
+     "code": "9900004064",
+     "tags": [
+      "可升级双层"
+     ]
+    },
+    {
+     "code": "522157",
+     "tags": [
+      "港味加倍"
+     ]
+    },
+    {
+     "code": "522158",
+     "tags": [
+      "100%原叶萃取"
+     ]
+    },
+    {
+     "code": "9900014092",
+     "tags": [
+      "奶昔回归"
+     ]
+    },
+    {
+     "code": "515946"
+    }
+   ],
+   "name": "金品季"
+  },
+  {
+   "meals": [
+    {
+     "code": "9900017235",
+     "tags": [
+      "上新",
+      "足足6件"
+     ]
+    },
+    {
+     "code": "9900017242",
+     "tags": [
+      "上新",
+      "可加价换新品金牛堡"
+     ]
+    },
+    {
+     "code": "9900015730",
+     "tags": [
+      "小食拼盘",
+      "随心拼"
+     ]
+    },
+    {
+     "code": "9900006332",
+     "tags": [
+      "小食拼盘",
+      "超值"
+     ]
+    },
+    {
+     "code": "9900004066",
+     "tags": [
+      "小食拼盘",
+      "万种组合"
+     ]
+    },
+    {
+     "code": "9900017418",
+     "tags": [
+      "麦金卡"
+     ]
+    },
+    {
+     "code": "9900005321",
+     "tags": [
+      "麦金卡"
+     ]
+    }
+   ],
+   "name": "小食拼盘\n/多人餐"
+  },
+  {
+   "meals": [
+    {
+     "code": "9900017232",
+     "tags": [
+      "上新",
+      "重磅金品爆“芝”拉丝"
+     ]
+    },
+    {
+     "code": "9900017417",
+     "tags": [
+      "麦金卡"
+     ]
+    },
+    {
+     "code": "9900017416",
+     "tags": [
+      "麦金卡"
+     ]
+    },
+    {
+     "code": "9900016301",
+     "tags": [
+      "麦金卡"
+     ]
+    },
+    {
+     "code": "9900000888",
+     "tags": [
+      "麦金卡"
+     ]
+    },
+    {
+     "code": "9900000886",
+     "tags": [
+      "麦金卡"
+     ]
+    },
+    {
+     "code": "9900000885",
+     "tags": [
+      "麦金卡"
+     ]
+    },
+    {
+     "code": "9900000893",
+     "tags": [
+      "麦金卡"
+     ]
+    },
+    {
+     "code": "9900005411",
+     "tags": [
+      "套餐",
+      "100%纯牛肉现煎"
+     ]
+    },
+    {
+     "code": "9900005468",
+     "tags": [
+      "套餐",
+      "100%纯牛肉现煎"
+     ]
+    },
+    {
+     "code": "9900005413",
+     "tags": [
+      "套餐",
+      "麦香鱼系列"
+     ]
+    },
+    {
+     "code": "9900005460",
+     "tags": [
+      "套餐",
+      "麦香鱼系列"
+     ]
+    },
+    {
+     "code": "9900005464",
+     "tags": [
+      "套餐",
+      "100%纯牛肉现煎"
+     ]
+    },
+    {
+     "code": "9900005449",
+     "tags": [
+      "套餐",
+      "100%纯牛肉现煎"
+     ]
+    },
+    {
+     "code": "522150",
+     "tags": [
+      "单品",
+      "重磅金品爆“芝”拉丝"
+     ]
+    },
+    {
+     "code": "522168",
+     "tags": [
+      "单品",
+      "含真实蓝莓果粒"
+     ]
+    },
+    {
+     "code": "522169",
+     "tags": [
+      "单品",
+      "含真实蓝莓果粒"
+     ]
+    },
+    {
+     "code": "1100",
+     "tags": [
+      "单品",
+      "100%纯牛肉现煎"
+     ]
+    },
+    {
+     "code": "521730",
+     "tags": [
+      "单品",
+      "全球爆款",
+      "全天供应"
+     ]
+    },
+    {
+     "code": "521731",
+     "tags": [
+      "单品",
+      "全球爆款",
+      "全天供应"
+     ]
+    },
+    {
+     "code": "9900003586",
+     "tags": [
+      "单品",
+      "麦香鱼系列"
+     ]
+    },
+    {
+     "code": "1600",
+     "tags": [
+      "单品",
+      "麦香鱼系列"
+     ]
+    },
+    {
+     "code": "4648",
+     "tags": [
+      "单品",
+      "100%纯牛肉现煎"
+     ]
+    },
+    {
+     "code": "1106",
+     "tags": [
+      "单品",
+      "100%纯牛肉现煎"
+     ]
+    },
+    {
+     "code": "1120",
+     "tags": [
+      "单品",
+      "100%纯牛肉现煎"
+     ]
+    },
+    {
+     "code": "9900008747",
+     "tags": [
+      "单品",
+      "100%纯牛肉现煎"
+     ]
+    }
+   ],
+   "name": "巨无霸\n牛鱼肉堡"
+  },
+  {
+   "meals": [
+    {
+     "code": "9900017254",
+     "tags": [
+      "上新",
+      "含真实蓝莓果粒"
+     ]
+    },
+    {
+     "code": "9900017253",
+     "tags": [
+      "上新",
+      "含真实蓝莓果粒"
+     ]
+    },
+    {
+     "code": "9900014837",
+     "tags": [
+      "经典精选",
+      "全球爆款",
+      "全天供应"
+     ]
+    },
+    {
+     "code": "9900014974",
+     "tags": [
+      "经典精选",
+      "全球爆款",
+      "全天供应"
+     ]
+    },
+    {
+     "code": "9900004064",
+     "tags": [
+      "经典精选",
+      "可升级双层"
+     ]
+    },
+    {
+     "code": "9900010110",
+     "tags": [
+      "麦金卡"
+     ]
+    },
+    {
+     "code": "9900004236",
+     "tags": [
+      "麦金卡"
+     ]
+    },
+    {
+     "code": "9900006957",
+     "tags": [
+      "麦金卡"
+     ]
+    }
+   ],
+   "name": "精选单人餐"
+  },
+  {
+   "meals": [
+    {
+     "code": "9900016938",
+     "tags": [
+      "蘸酱炸鸡",
+      "蘸酱炸鸡上新"
+     ]
+    },
+    {
+     "code": "9900016939",
+     "tags": [
+      "蘸酱炸鸡",
+      "蘸酱炸鸡上新"
+     ]
+    },
+    {
+     "code": "9900016941",
+     "tags": [
+      "蘸酱炸鸡",
+      "蘸酱炸鸡上新"
+     ]
+    },
+    {
+     "code": "9900016940",
+     "tags": [
+      "蘸酱炸鸡",
+      "蘸酱炸鸡上新"
+     ]
+    },
+    {
+     "code": "9900015729",
+     "tags": [
+      "蘸酱炸鸡",
+      "蘸酱炸鸡新吃法"
+     ]
+    },
+    {
+     "code": "522087",
+     "tags": [
+      "蘸酱",
+      "含进口整粒芥末籽"
+     ]
+    },
+    {
+     "code": "522070",
+     "tags": [
+      "蘸酱",
+      "含黄金产地香柚汁"
+     ]
+    },
+    {
+     "code": "522069",
+     "tags": [
+      "蘸酱",
+      "使用动物奶油"
+     ]
+    }
+   ],
+   "name": "蘸酱炸鸡"
+  },
+  {
+   "meals": [
+    {
+     "code": "9900016651",
+     "tags": [
+      "14.9元爽吃3件"
+     ]
+    },
+    {
+     "code": "9900016668",
+     "tags": [
+      "麦麦脆汁鸡来了"
+     ]
+    }
+   ],
+   "name": "随心配\n1+1"
+  },
+  {
+   "meals": [
+    {
+     "code": "9900016670",
+     "tags": [
+      "经典巨无霸重磅加入"
+     ]
+    },
+    {
+     "code": "9900016673",
+     "tags": [
+      "全新海陆双全来袭"
+     ]
+    },
+    {
+     "code": "9900016674",
+     "tags": [
+      "双倍酥脆双倍快乐"
+     ]
+    }
+   ],
+   "name": "大堡口福\n单人餐"
+  },
+  {
+   "meals": [
+    {
+     "code": "1406",
+     "tags": [
+      "上新",
+      "板烧滋滋",
+      "多汁惹味"
+     ]
+    },
+    {
+     "code": "515295",
+     "tags": [
+      "上新",
+      "特惠"
+     ]
+    },
+    {
+     "code": "517044",
+     "tags": [
+      "上新"
+     ]
+    },
+    {
+     "code": "9900000891",
+     "tags": [
+      "麦金卡"
+     ]
+    },
+    {
+     "code": "9900000890",
+     "tags": [
+      "麦金卡"
+     ]
+    },
+    {
+     "code": "9900000884",
+     "tags": [
+      "麦金卡"
+     ]
+    },
+    {
+     "code": "9900005462",
+     "tags": [
+      "套餐",
+      "新升级",
+      "更多汁"
+     ]
+    },
+    {
+     "code": "9900005456",
+     "tags": [
+      "套餐",
+      "立省10.5元起"
+     ]
+    },
+    {
+     "code": "9900005453",
+     "tags": [
+      "套餐",
+      "立省10.5元起"
+     ]
+    },
+    {
+     "code": "9900015008",
+     "tags": [
+      "套餐",
+      "全新升级",
+      "川香风味"
+     ]
+    },
+    {
+     "code": "522016",
+     "tags": [
+      "单品",
+      "全新海陆双全来袭"
+     ]
+    },
+    {
+     "code": "1440",
+     "tags": [
+      "单品",
+      "人气经典",
+      "外酥里嫩"
+     ]
+    },
+    {
+     "code": "1450",
+     "tags": [
+      "单品"
+     ]
+    },
+    {
+     "code": "522032",
+     "tags": [
+      "单品",
+      "全新升级",
+      "川香风味"
+     ]
+    },
+    {
+     "code": "9900008746",
+     "tags": [
+      "单品",
+      "人气"
+     ]
+    }
+   ],
+   "name": "鸡肉汉堡\n/卷"
+  },
+  {
+   "meals": [
+    {
+     "code": "9900000881",
+     "tags": [
+      "麦金卡"
+     ]
+    },
+    {
+     "code": "9900000882",
+     "tags": [
+      "麦金卡"
+     ]
+    },
+    {
+     "code": "9900005428",
+     "tags": [
+      "套餐",
+      "可升级双层"
+     ]
+    },
+    {
+     "code": "9900005430",
+     "tags": [
+      "套餐",
+      "可升级双层"
+     ]
+    },
+    {
+     "code": "511781",
+     "tags": [
+      "单品",
+      "可升级双层"
+     ]
+    },
+    {
+     "code": "511782",
+     "tags": [
+      "单品",
+      "可升级双层"
+     ]
+    }
+   ],
+   "name": "安格斯MAX\n厚牛堡"
+  },
+  {
+   "meals": [
+    {
+     "code": "522087",
+     "tags": [
+      "蘸酱",
+      "含进口整粒芥末籽"
+     ]
+    },
+    {
+     "code": "522070",
+     "tags": [
+      "蘸酱",
+      "含黄金产地香柚汁"
+     ]
+    },
+    {
+     "code": "522069",
+     "tags": [
+      "蘸酱",
+      "使用动物奶油"
+     ]
+    },
+    {
+     "code": "9900005451",
+     "tags": [
+      "套餐",
+      "立省10.5元起"
+     ]
+    },
+    {
+     "code": "9900004835",
+     "tags": [
+      "套餐",
+      "立省10.5元起"
+     ]
+    },
+    {
+     "code": "1700",
+     "tags": [
+      "单品",
+      "黄金酥脆",
+      "鲜嫩多汁"
+     ]
+    },
+    {
+     "code": "520445",
+     "tags": [
+      "单品",
+      "人气"
+     ]
+    },
+    {
+     "code": "1401",
+     "tags": [
+      "单品",
+      "人气"
+     ]
+    },
+    {
+     "code": "521156",
+     "tags": [
+      "单品"
+     ]
+    },
+    {
+     "code": "9900005432",
+     "tags": [
+      "单品"
+     ]
+    }
+   ],
+   "name": "炸鸡"
+  },
+  {
+   "meals": [
+    {
+     "code": "9900017172",
+     "tags": [
+      "开心乐园餐",
+      "童年童款"
+     ]
+    },
+    {
+     "code": "9900017170",
+     "tags": [
+      "开心乐园餐",
+      "童年童款"
+     ]
+    },
+    {
+     "code": "9900017174",
+     "tags": [
+      "开心乐园餐",
+      "童年童款"
+     ]
+    },
+    {
+     "code": "9900017175",
+     "tags": [
+      "开心亲子餐",
+      "童年童款"
+     ]
+    }
+   ],
+   "name": "开心乐园"
+  },
+  {
+   "meals": [
+    {
+     "code": "522165",
+     "tags": [
+      "上新",
+      "甜！香！奶！糯！"
+     ]
+    },
+    {
+     "code": "522151",
+     "tags": [
+      "上新",
+      "酸甜清爽芒柚流心"
+     ]
+    },
+    {
+     "code": "522157",
+     "tags": [
+      "上新",
+      "港味加倍"
+     ]
+    },
+    {
+     "code": "522183",
+     "tags": [
+      "上新"
+     ]
+    },
+    {
+     "code": "522084",
+     "tags": [
+      "上新"
+     ]
+    },
+    {
+     "code": "521741",
+     "tags": [
+      "小食"
+     ]
+    },
+    {
+     "code": "4810",
+     "tags": [
+      "小食"
+     ]
+    },
+    {
+     "code": "514782",
+     "tags": [
+      "小食"
+     ]
+    },
+    {
+     "code": "4437",
+     "tags": [
+      "小食"
+     ]
+    },
+    {
+     "code": "6102",
+     "tags": [
+      "小食"
+     ]
+    },
+    {
+     "code": "9900008754",
+     "tags": [
+      "冰淇淋",
+      "第二份半价"
+     ]
+    },
+    {
+     "code": "9900008745",
+     "tags": [
+      "冰淇淋",
+      "第二份半价"
+     ]
+    },
+    {
+     "code": "515837",
+     "tags": [
+      "冰淇淋",
+      "第二份半价"
+     ]
+    },
+    {
+     "code": "9900008752",
+     "tags": [
+      "派",
+      "第二份优惠"
+     ]
+    }
+   ],
+   "name": "小食甜品\n/其他"
+  },
+  {
+   "meals": [
+    {
+     "code": "515946",
+     "tags": [
+      "限定特惠"
+     ]
+    },
+    {
+     "code": "507368",
+     "tags": [
+      "限定特惠"
+     ]
+    },
+    {
+     "code": "507328",
+     "tags": [
+      "限定特惠",
+      "更奶更浓"
+     ]
+    },
+    {
+     "code": "507387",
+     "tags": [
+      "麦咖啡™咖啡",
+      "第二份半价"
+     ]
+    },
+    {
+     "code": "514851",
+     "tags": [
+      "麦咖啡™咖啡",
+      "第二份半价"
+     ]
+    },
+    {
+     "code": "520689",
+     "tags": [
+      "麦咖啡™咖啡",
+      "鲜萃咖啡"
+     ]
+    },
+    {
+     "code": "507389",
+     "tags": [
+      "麦咖啡™咖啡"
+     ]
+    },
+    {
+     "code": "507394",
+     "tags": [
+      "其他",
+      "第二份半价"
+     ]
+    }
+   ],
+   "name": "麦咖啡™"
+  },
+  {
+   "meals": [
+    {
+     "code": "9900011128",
+     "tags": [
+      "粉丝之选"
+     ]
+    },
+    {
+     "code": "9900011121",
+     "tags": [
+      "粉丝之选"
+     ]
+    },
+    {
+     "code": "9900011126"
+    },
+    {
+     "code": "9900011123"
+    },
+    {
+     "code": "9900009245"
+    },
+    {
+     "code": "9900009242"
+    }
+   ],
+   "name": "500\n大卡套餐"
+  },
+  {
+   "meals": [
+    {
+     "code": "522158",
+     "tags": [
+      "上新",
+      "100%原叶萃取"
+     ]
+    },
+    {
+     "code": "9900014092",
+     "tags": [
+      "上新",
+      "奶昔回归"
+     ]
+    },
+    {
+     "code": "9900008751",
+     "tags": [
+      "冷饮"
+     ]
+    },
+    {
+     "code": "3010",
+     "tags": [
+      "冷饮"
+     ]
+    },
+    {
+     "code": "515520",
+     "tags": [
+      "冷饮"
+     ]
+    },
+    {
+     "code": "521817",
+     "tags": [
+      "冷饮"
+     ]
+    },
+    {
+     "code": "2430",
+     "tags": [
+      "冷饮"
+     ]
+    },
+    {
+     "code": "515280",
+     "tags": [
+      "冷饮"
+     ]
+    },
+    {
+     "code": "6352",
+     "tags": [
+      "冷饮"
+     ]
+    },
+    {
+     "code": "3755",
+     "tags": [
+      "冷饮"
+     ]
+    },
+    {
+     "code": "6362",
+     "tags": [
+      "冷饮"
+     ]
+    },
+    {
+     "code": "3757",
+     "tags": [
+      "冷饮"
+     ]
+    },
+    {
+     "code": "520689",
+     "tags": [
+      "热饮",
+      "鲜萃咖啡"
+     ]
+    },
+    {
+     "code": "3505",
+     "tags": [
+      "热饮"
+     ]
+    }
+   ],
+   "name": "饮品"
+  }
+ ],
+ "meals": {
+  "9900005456": {
+   "canWithOrder": false,
+   "currentPrice": "33.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260824/product/MS_9900005456_320.png",
+   "name": "麦辣鸡腿汉堡三件套",
+   "originalPrice": "46",
+   "productType": 7
+  },
+  "511781": {
+   "canWithOrder": false,
+   "currentPrice": "34.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20261204/product/MS_511781_320.png",
+   "name": "培根安格斯厚牛堡",
+   "originalPrice": "34.5",
+   "productType": 1
+  },
+  "6352": {
+   "canWithOrder": false,
+   "currentPrice": "13",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_6352_320.png",
+   "name": "阳光橙麦炫酷",
+   "originalPrice": "13",
+   "productType": 1
+  },
+  "511782": {
+   "canWithOrder": false,
+   "currentPrice": "31.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20261204/product/MS_511782_320.png",
+   "name": "芝士安格斯厚牛堡",
+   "originalPrice": "31.5",
+   "productType": 1
+  },
+  "521741": {
+   "canWithOrder": false,
+   "currentPrice": "8.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_521741_320.png",
+   "name": "脆薯饼",
+   "originalPrice": "8.5",
+   "productType": 1
+  },
+  "2430": {
+   "canWithOrder": false,
+   "currentPrice": "13",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20240904/product/MS_2430_320.png",
+   "name": "【美汁源】“黄金橙橙”",
+   "originalPrice": "13",
+   "productType": 1
+  },
+  "507328": {
+   "canWithOrder": false,
+   "currentPrice": "13.9",
+   "discountInfos": "促销优惠",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260422/product/MS_G507372_320.gif",
+   "name": "麦咖啡™奶铁",
+   "originalPrice": "21",
+   "productType": 3
+  },
+  "522165": {
+   "canWithOrder": false,
+   "currentPrice": "9.9",
+   "discountInfos": "促销优惠",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_522165_320.png",
+   "name": "甜糯糯奶香小金条",
+   "originalPrice": "15",
+   "productType": 1
+  },
+  "522168": {
+   "canWithOrder": false,
+   "currentPrice": "22",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_522168_320.png",
+   "name": "紫气「金」来厚松饼猪柳蛋堡(蓝莓味)",
+   "originalPrice": "22",
+   "productType": 1
+  },
+  "522169": {
+   "canWithOrder": false,
+   "currentPrice": "18",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_522169_320.gif",
+   "name": "紫气「金」来厚松饼猪柳堡(蓝莓味)",
+   "originalPrice": "18",
+   "productType": 1
+  },
+  "9900017282": {
+   "canWithOrder": false,
+   "currentPrice": "27.9",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900017282_320.gif",
+   "name": "紫气「金」来厚松饼猪柳蛋堡(蓝莓味) 三件套",
+   "originalPrice": "40",
+   "productType": 3
+  },
+  "9900005460": {
+   "canWithOrder": false,
+   "currentPrice": "33.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260824/product/MS_G504968_320.png",
+   "name": "麦香鱼套餐",
+   "originalPrice": "46",
+   "productType": 3
+  },
+  "9900005462": {
+   "canWithOrder": false,
+   "currentPrice": "34.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260824/product/MS_9900005462_320.png",
+   "name": "板烧鸡腿堡三件套",
+   "originalPrice": "47",
+   "productType": 7
+  },
+  "3755": {
+   "canWithOrder": false,
+   "currentPrice": "10.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20240731/product/MS_3755_320.png",
+   "name": "纯牛奶(盒装)",
+   "originalPrice": "10.5",
+   "productType": 1
+  },
+  "9900005464": {
+   "canWithOrder": false,
+   "currentPrice": "34",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20261204/product/MS_G504966_320.png",
+   "name": "双层吉士汉堡套餐",
+   "originalPrice": "46.5",
+   "productType": 3
+  },
+  "9900004236": {
+   "canWithOrder": true,
+   "currentPrice": "28",
+   "discountInfos": "随单购麦金卡优惠",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20270101/product/MS_9900004236_320.gif",
+   "name": "人气超值四件套随心选",
+   "originalPrice": "57",
+   "productType": 7,
+   "withOrder": {
+    "membershipCode": "106",
+    "specId": "880"
+   }
+  },
+  "3757": {
+   "canWithOrder": false,
+   "currentPrice": "7.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20240904/product/MS_3757_320.png",
+   "name": "纯悦",
+   "originalPrice": "7.5",
+   "productType": 1
+  },
+  "6362": {
+   "canWithOrder": false,
+   "currentPrice": "11.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20250430/product/MS_6362_320_1745552987716.png",
+   "name": "100% 苹果汁(盒装)",
+   "originalPrice": "11.5",
+   "productType": 1
+  },
+  "9900005449": {
+   "canWithOrder": false,
+   "currentPrice": "26",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20261204/product/MS_G504971_320.png",
+   "name": "吉士汉堡包套餐",
+   "originalPrice": "38.5",
+   "productType": 3
+  },
+  "9900014837": {
+   "canWithOrder": false,
+   "currentPrice": "27.9",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900017239_320.gif",
+   "name": "枫糖风味厚松饼猪柳蛋堡三件套",
+   "originalPrice": "40",
+   "productType": 3
+  },
+  "515295": {
+   "canWithOrder": false,
+   "currentPrice": "23.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20261130/product/MS_515295_320.png",
+   "name": "双层脆鸡堡",
+   "originalPrice": "23.5",
+   "productType": 1
+  },
+  "9900015008": {
+   "canWithOrder": false,
+   "currentPrice": "31.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260824/product/MS_9900015008_320.png",
+   "name": "酥酥多笋卷三件套",
+   "originalPrice": "44",
+   "productType": 7
+  },
+  "3010": {
+   "canWithOrder": false,
+   "currentPrice": "9.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G3010_320.png",
+   "name": "雪碧",
+   "originalPrice": "9.5",
+   "productType": 3
+  },
+  "9900010110": {
+   "canWithOrder": true,
+   "currentPrice": "32",
+   "discountInfos": "随单购麦金卡优惠",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20270101/product/MS_9900010110_320.gif",
+   "name": "鱼牛汉堡四件套随心选",
+   "originalPrice": "58.5",
+   "productType": 7,
+   "withOrder": {
+    "membershipCode": "106",
+    "specId": "880"
+   }
+  },
+  "1106": {
+   "canWithOrder": false,
+   "currentPrice": "24.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20261204/product/MS_1106_320.png",
+   "name": "培根蔬萃双层牛堡",
+   "originalPrice": "24.5",
+   "productType": 1
+  },
+  "1100": {
+   "canWithOrder": false,
+   "currentPrice": "25.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20261204/product/MS_1100_320.png",
+   "name": "巨无霸",
+   "originalPrice": "25.5",
+   "productType": 1
+  },
+  "9900005451": {
+   "canWithOrder": false,
+   "currentPrice": "36.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260824/product/MS_G504972_320.png",
+   "name": "麦辣鸡翅4块套餐",
+   "originalPrice": "49",
+   "productType": 3
+  },
+  "9900005453": {
+   "canWithOrder": false,
+   "currentPrice": "28",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260824/product/MS_G504967_320.png",
+   "name": "麦香鸡套餐",
+   "originalPrice": "40.5",
+   "productType": 3
+  },
+  "507394": {
+   "canWithOrder": false,
+   "currentPrice": "19",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G5073941_320.png",
+   "name": "牛奶",
+   "originalPrice": "19",
+   "productType": 3
+  },
+  "9900008746": {
+   "canWithOrder": false,
+   "currentPrice": "23.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260624/product/MS_9900008746_320.gif",
+   "name": "鸡肉堡单品精选",
+   "originalPrice": "23.5",
+   "productType": 7
+  },
+  "9900008745": {
+   "canWithOrder": false,
+   "currentPrice": "12",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900008745_320.gif",
+   "name": "新地",
+   "originalPrice": "12",
+   "productType": 3
+  },
+  "9900008747": {
+   "canWithOrder": false,
+   "currentPrice": "14",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20261204/product/MS_9900008747_320.gif",
+   "name": "牛肉堡单品精选",
+   "originalPrice": "14",
+   "productType": 7
+  },
+  "515520": {
+   "canWithOrder": false,
+   "currentPrice": "11.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G515520_320.png",
+   "name": "怡泉+C",
+   "originalPrice": "11.5",
+   "productType": 3
+  },
+  "522016": {
+   "canWithOrder": false,
+   "currentPrice": "24.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_522016_320.png",
+   "name": "海陆双全堡",
+   "originalPrice": "24.5",
+   "productType": 1
+  },
+  "1120": {
+   "canWithOrder": false,
+   "currentPrice": "23",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20261204/product/MS_1120_320.png",
+   "name": "双层吉士汉堡",
+   "originalPrice": "23",
+   "productType": 1
+  },
+  "9900016651": {
+   "canWithOrder": false,
+   "currentPrice": "14.9",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900016651_320.gif",
+   "name": "随心配1+1三件套!!!",
+   "originalPrice": "14.9",
+   "productType": 3
+  },
+  "9900008751": {
+   "canWithOrder": false,
+   "currentPrice": "9.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900008751_320.gif",
+   "name": "可乐",
+   "originalPrice": "9.5",
+   "productType": 7
+  },
+  "9900006332": {
+   "canWithOrder": false,
+   "currentPrice": "49.9",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260610/product/MS_9900006332_320.png",
+   "name": "薄皮V翅双拼十翅",
+   "originalPrice": "77",
+   "productType": 7
+  },
+  "9900008752": {
+   "canWithOrder": false,
+   "currentPrice": "8.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900008752_320.gif",
+   "name": "派",
+   "originalPrice": "8.5",
+   "productType": 3
+  },
+  "9900008754": {
+   "canWithOrder": false,
+   "currentPrice": "15.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900008754_320.gif",
+   "name": "经典麦旋风",
+   "originalPrice": "15.5",
+   "productType": 3
+  },
+  "9900005468": {
+   "canWithOrder": false,
+   "currentPrice": "35.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20261204/product/MS_9900005468_320.png",
+   "name": "培根蔬萃双层牛堡三件套",
+   "originalPrice": "48",
+   "productType": 7
+  },
+  "514782": {
+   "canWithOrder": false,
+   "currentPrice": "16",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20250523/product/MS_514782_320_1747877523158.png",
+   "name": "脆脆薯条",
+   "originalPrice": "16",
+   "productType": 1
+  },
+  "9900006957": {
+   "canWithOrder": true,
+   "currentPrice": "37",
+   "discountInfos": "随单购麦金卡优惠",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20270101/product/MS_9900006957_320.png",
+   "name": "安格斯厚牛堡四件套随心选",
+   "originalPrice": "66",
+   "productType": 7,
+   "withOrder": {
+    "membershipCode": "106",
+    "specId": "880"
+   }
+  },
+  "521730": {
+   "canWithOrder": false,
+   "currentPrice": "22",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20261008/product/MS_521730_320.png",
+   "name": "枫糖风味厚松饼猪柳蛋堡",
+   "originalPrice": "22",
+   "productType": 1
+  },
+  "521731": {
+   "canWithOrder": false,
+   "currentPrice": "18",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20261008/product/MS_521731_320.png",
+   "name": "枫糖风味厚松饼猪柳堡",
+   "originalPrice": "18",
+   "productType": 1
+  },
+  "9900014974": {
+   "canWithOrder": false,
+   "currentPrice": "23.9",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900017238_320.gif",
+   "name": "枫糖风味厚松饼猪柳堡三件套",
+   "originalPrice": "36",
+   "productType": 3
+  },
+  "522151": {
+   "canWithOrder": false,
+   "currentPrice": "9.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_522151_320.png",
+   "name": "杨枝金露小金砖派",
+   "originalPrice": "9.5",
+   "productType": 1
+  },
+  "522032": {
+   "canWithOrder": false,
+   "currentPrice": "20.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_522032_320.png",
+   "name": "酥酥多笋卷",
+   "originalPrice": "20.5",
+   "productType": 1
+  },
+  "1401": {
+   "canWithOrder": false,
+   "currentPrice": "14",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260529/product/MS_G1401_320.png",
+   "name": "麦乐鸡",
+   "originalPrice": "14",
+   "productType": 3
+  },
+  "522157": {
+   "canWithOrder": false,
+   "currentPrice": "16.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G522157_320.gif",
+   "name": "杨枝金露风味麦旋风",
+   "originalPrice": "16.5",
+   "productType": 3
+  },
+  "9900017175": {
+   "canWithOrder": false,
+   "currentPrice": "59.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900017175_320.png",
+   "name": "开心亲子双人餐",
+   "originalPrice": "59.5",
+   "productType": 7
+  },
+  "522158": {
+   "canWithOrder": false,
+   "currentPrice": "12",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_522158_320.png",
+   "name": "金品茉莉淳茶",
+   "originalPrice": "12",
+   "productType": 1
+  },
+  "9900017174": {
+   "canWithOrder": false,
+   "currentPrice": "25",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900017174_320.png",
+   "name": "麦乐鸡开心乐园餐",
+   "originalPrice": "25",
+   "productType": 7
+  },
+  "9900017172": {
+   "canWithOrder": false,
+   "currentPrice": "23.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900017172_320.png",
+   "name": "汉堡开心乐园餐",
+   "originalPrice": "23.5",
+   "productType": 7
+  },
+  "9900017170": {
+   "canWithOrder": false,
+   "currentPrice": "24",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900017170_320.png",
+   "name": "鱼排堡开心乐园餐",
+   "originalPrice": "24",
+   "productType": 7
+  },
+  "1406": {
+   "canWithOrder": false,
+   "currentPrice": "23.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20261211/product/MS_1406_320.png",
+   "name": "板烧鸡腿堡",
+   "originalPrice": "23.5",
+   "productType": 1
+  },
+  "522150": {
+   "canWithOrder": false,
+   "currentPrice": "25.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_522150_320.png",
+   "name": "脆皮芝心金牛堡",
+   "originalPrice": "25.5",
+   "productType": 1
+  },
+  "9900005413": {
+   "canWithOrder": false,
+   "currentPrice": "35",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260824/product/MS_9900005413_320.png",
+   "name": "双层深海鳕鱼堡三件套",
+   "originalPrice": "47.5",
+   "productType": 7
+  },
+  "514851": {
+   "canWithOrder": false,
+   "currentPrice": "15",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20250324/product/MS_514851_320.png",
+   "name": "咖啡阿芙佳朵",
+   "originalPrice": "15",
+   "productType": 1
+  },
+  "517044": {
+   "canWithOrder": true,
+   "currentPrice": "54.9",
+   "discountInfos": "随单购麦金卡优惠",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20261211/product/MS_517044_320.png",
+   "name": "EVA联动套餐",
+   "originalPrice": "59.9",
+   "productType": 2,
+   "withOrder": {
+    "membershipCode": "106",
+    "specId": "880"
+   }
+  },
+  "9900016668": {
+   "canWithOrder": false,
+   "currentPrice": "13.9",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900016668_320.gif",
+   "name": "炸鸡随心配1+1",
+   "originalPrice": "13.9",
+   "productType": 3
+  },
+  "9900015730": {
+   "canWithOrder": false,
+   "currentPrice": "39.8",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20270101/product/MS_9900015730_320.gif",
+   "name": "BFF四宫格小食盘",
+   "originalPrice": "54.5",
+   "productType": 7
+  },
+  "9900016940": {
+   "canWithOrder": false,
+   "currentPrice": "18",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900016940_320.gif",
+   "name": "蘸酱麦麦脆汁鸡",
+   "originalPrice": "18",
+   "productType": 7
+  },
+  "9900016941": {
+   "canWithOrder": false,
+   "currentPrice": "18",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900016941_320.gif",
+   "name": "蘸酱麦辣鸡翅",
+   "originalPrice": "18",
+   "productType": 7
+  },
+  "9900016674": {
+   "canWithOrder": false,
+   "currentPrice": "23.9",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900016674_320.png",
+   "name": "双层脆鸡大堡口福三件套",
+   "originalPrice": "47",
+   "productType": 7
+  },
+  "522087": {
+   "canWithOrder": false,
+   "currentPrice": "3",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_522087_320.png",
+   "name": "BBQ蜜芥风味酱",
+   "originalPrice": "3",
+   "productType": 1
+  },
+  "9900016673": {
+   "canWithOrder": false,
+   "currentPrice": "26.9",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900016673_320.png",
+   "name": "海陆双全大堡口福三件套",
+   "originalPrice": "48",
+   "productType": 7
+  },
+  "9900016670": {
+   "canWithOrder": false,
+   "currentPrice": "29.9",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900016670_320.png",
+   "name": "巨无霸大堡口福三件套",
+   "originalPrice": "49",
+   "productType": 7
+  },
+  "9900017242": {
+   "canWithOrder": false,
+   "currentPrice": "49.9",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900017242_320.png",
+   "name": "麦麦周末金品双人餐",
+   "originalPrice": "86.5",
+   "productType": 7
+  },
+  "521156": {
+   "canWithOrder": false,
+   "currentPrice": "14",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20261102/product/MS_521156_320.png",
+   "name": "那么大鸡排（椒盐风味）",
+   "originalPrice": "14",
+   "productType": 1
+  },
+  "507368": {
+   "canWithOrder": false,
+   "currentPrice": "11.9",
+   "discountInfos": "促销优惠",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260422/product/MS_G507374_320.gif",
+   "name": "麦咖啡™美式",
+   "originalPrice": "19",
+   "productType": 3
+  },
+  "9900004835": {
+   "canWithOrder": false,
+   "currentPrice": "25",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260824/product/MS_G504969_320.png",
+   "name": "麦乐鸡套餐",
+   "originalPrice": "37.5",
+   "productType": 3
+  },
+  "9900014092": {
+   "canWithOrder": false,
+   "currentPrice": "15",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900014092_320.gif",
+   "name": "麦当劳奶昔",
+   "originalPrice": "22",
+   "productType": 7
+  },
+  "4648": {
+   "canWithOrder": false,
+   "currentPrice": "26.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20261204/product/MS_4648_320.png",
+   "name": "不素之霸双层牛堡",
+   "originalPrice": "26.5",
+   "productType": 1
+  },
+  "9900003586": {
+   "canWithOrder": false,
+   "currentPrice": "24",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900003586_320.png",
+   "name": "双层深海鳕鱼堡",
+   "originalPrice": "24",
+   "productType": 7
+  },
+  "522084": {
+   "canWithOrder": true,
+   "currentPrice": "61",
+   "discountInfos": "随单购麦金卡优惠",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G522084_320.png",
+   "name": "EVA联动变形玩具",
+   "originalPrice": "66",
+   "productType": 3,
+   "withOrder": {
+    "membershipCode": "106",
+    "specId": "880"
+   }
+  },
+  "9900000890": {
+   "canWithOrder": true,
+   "currentPrice": "28",
+   "discountInfos": "随单购麦金卡优惠",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20270101/product/MS_9900000890_320.png",
+   "name": "板烧鸡腿堡四件套",
+   "originalPrice": "57",
+   "productType": 7,
+   "withOrder": {
+    "membershipCode": "106",
+    "specId": "880"
+   }
+  },
+  "9900016939": {
+   "canWithOrder": false,
+   "currentPrice": "19",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900016939_320.gif",
+   "name": "蘸酱麦辣大四角",
+   "originalPrice": "19",
+   "productType": 7
+  },
+  "9900015729": {
+   "canWithOrder": false,
+   "currentPrice": "42.8",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20270101/product/MS_9900015729_320.gif",
+   "name": "蘸酱BFF四宫格小食盘",
+   "originalPrice": "57.5",
+   "productType": 7
+  },
+  "9900016938": {
+   "canWithOrder": false,
+   "currentPrice": "17.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900016938_320.gif",
+   "name": "蘸蘸脆鸡柳3重奏",
+   "originalPrice": "17.5",
+   "productType": 7
+  },
+  "9900011126": {
+   "canWithOrder": false,
+   "currentPrice": "20",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260701/product/MS_9900011126_320.png",
+   "name": "酥脆无双套餐",
+   "originalPrice": "20",
+   "productType": 7
+  },
+  "9900011128": {
+   "canWithOrder": false,
+   "currentPrice": "28",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900011128_320.png",
+   "name": "“堡”你欢乐套餐",
+   "originalPrice": "42.5",
+   "productType": 7
+  },
+  "9900011121": {
+   "canWithOrder": false,
+   "currentPrice": "36",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900011121_320.png",
+   "name": "“苹”水相“鱼”套餐",
+   "originalPrice": "54",
+   "productType": 7
+  },
+  "9900011123": {
+   "canWithOrder": false,
+   "currentPrice": "24",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900011123_320.png",
+   "name": "“辣”么快乐套餐",
+   "originalPrice": "36.5",
+   "productType": 7
+  },
+  "9900017235": {
+   "canWithOrder": false,
+   "currentPrice": "39.9",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900017234_320.gif",
+   "name": "买金桶送金派6件套",
+   "originalPrice": "63.5",
+   "productType": 3
+  },
+  "9900016301": {
+   "canWithOrder": true,
+   "currentPrice": "28",
+   "discountInfos": "随单购麦金卡优惠",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20270101/product/MS_9900016301_320.png",
+   "name": "枫糖风味厚松饼猪柳蛋堡四件套",
+   "originalPrice": "52",
+   "productType": 7,
+   "withOrder": {
+    "membershipCode": "106",
+    "specId": "880"
+   }
+  },
+  "1700": {
+   "canWithOrder": false,
+   "currentPrice": "15",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260325/product/MS_G1700_320.png",
+   "name": "麦辣鸡翅",
+   "originalPrice": "15",
+   "productType": 3
+  },
+  "9900017232": {
+   "canWithOrder": false,
+   "currentPrice": "29.9",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900017231_320.gif",
+   "name": "脆皮芝心金牛堡三件套",
+   "originalPrice": "49",
+   "productType": 3
+  },
+  "9900000888": {
+   "canWithOrder": true,
+   "currentPrice": "32",
+   "discountInfos": "随单购麦金卡优惠",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20270101/product/MS_9900000888_320.png",
+   "name": "巨无霸四件套",
+   "originalPrice": "58.5",
+   "productType": 7,
+   "withOrder": {
+    "membershipCode": "106",
+    "specId": "880"
+   }
+  },
+  "9900000886": {
+   "canWithOrder": true,
+   "currentPrice": "32",
+   "discountInfos": "随单购麦金卡优惠",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20270101/product/MS_9900000886_320.png",
+   "name": "不素之霸双层牛堡四件套",
+   "originalPrice": "58.5",
+   "productType": 7,
+   "withOrder": {
+    "membershipCode": "106",
+    "specId": "880"
+   }
+  },
+  "9900000884": {
+   "canWithOrder": true,
+   "currentPrice": "28",
+   "discountInfos": "随单购麦金卡优惠",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20270101/product/MS_9900000884_320.png",
+   "name": "酥酥多笋卷四件套",
+   "originalPrice": "55",
+   "productType": 7,
+   "withOrder": {
+    "membershipCode": "106",
+    "specId": "880"
+   }
+  },
+  "9900000885": {
+   "canWithOrder": true,
+   "currentPrice": "32",
+   "discountInfos": "随单购麦金卡优惠",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20270101/product/MS_9900000885_320.png",
+   "name": "培根蔬萃双层牛堡四件套",
+   "originalPrice": "58.5",
+   "productType": 7,
+   "withOrder": {
+    "membershipCode": "106",
+    "specId": "880"
+   }
+  },
+  "4810": {
+   "canWithOrder": false,
+   "currentPrice": "13.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20250523/product/MS_G4810_320_1747877491921.png",
+   "name": "薯条",
+   "originalPrice": "13.5",
+   "productType": 3
+  },
+  "9900000882": {
+   "canWithOrder": true,
+   "currentPrice": "37",
+   "discountInfos": "随单购麦金卡优惠",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20270101/product/MS_9900000882_320.png",
+   "name": "芝士安格斯厚牛堡四件套",
+   "originalPrice": "66",
+   "productType": 7,
+   "withOrder": {
+    "membershipCode": "106",
+    "specId": "880"
+   }
+  },
+  "9900005411": {
+   "canWithOrder": false,
+   "currentPrice": "37.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20261204/product/MS_9900005411_320.png",
+   "name": "不素之霸双层牛堡三件套",
+   "originalPrice": "50",
+   "productType": 7
+  },
+  "9900000881": {
+   "canWithOrder": true,
+   "currentPrice": "37",
+   "discountInfos": "随单购麦金卡优惠",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20270101/product/MS_9900000881_320.png",
+   "name": "培根安格斯厚牛堡四件套",
+   "originalPrice": "66",
+   "productType": 7,
+   "withOrder": {
+    "membershipCode": "106",
+    "specId": "880"
+   }
+  },
+  "9900004066": {
+   "canWithOrder": false,
+   "currentPrice": "72.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260624/product/MS_9900004066_320.gif",
+   "name": "堡堡随心拼（7件任选）",
+   "originalPrice": "101.5",
+   "productType": 7
+  },
+  "9900004064": {
+   "canWithOrder": false,
+   "currentPrice": "34.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260824/product/MS_9900004064_320.gif",
+   "name": "精选单人餐三件套",
+   "originalPrice": "46",
+   "productType": 7
+  },
+  "1440": {
+   "canWithOrder": false,
+   "currentPrice": "22.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260325/product/MS_1440_320.png",
+   "name": "麦辣鸡腿汉堡",
+   "originalPrice": "22.5",
+   "productType": 1
+  },
+  "9900017418": {
+   "canWithOrder": true,
+   "currentPrice": "49.9",
+   "discountInfos": "随单购麦金卡优惠",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900017418_320.gif",
+   "name": "全明星双人分享餐八件套",
+   "originalPrice": "114.5",
+   "productType": 3,
+   "withOrder": {
+    "membershipCode": "106",
+    "specId": "880"
+   }
+  },
+  "9900017417": {
+   "canWithOrder": true,
+   "currentPrice": "32",
+   "discountInfos": "随单购麦金卡优惠",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900017417_320.gif",
+   "name": "脆皮芝心金牛堡四件套",
+   "originalPrice": "58.5",
+   "productType": 3,
+   "withOrder": {
+    "membershipCode": "106",
+    "specId": "880"
+   }
+  },
+  "9900017416": {
+   "canWithOrder": true,
+   "currentPrice": "28",
+   "discountInfos": "随单购麦金卡优惠",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900017416_320.png",
+   "name": "紫气「金」来厚松饼猪柳蛋堡(蓝莓味)四件套",
+   "originalPrice": "52",
+   "productType": 7,
+   "withOrder": {
+    "membershipCode": "106",
+    "specId": "880"
+   }
+  },
+  "515280": {
+   "canWithOrder": false,
+   "currentPrice": "9.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G515280_320.png",
+   "name": "阳光柠檬红茶",
+   "originalPrice": "9.5",
+   "productType": 3
+  },
+  "9900009242": {
+   "canWithOrder": false,
+   "currentPrice": "39.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900009242_320.png",
+   "name": "“苹板”支撑Pro套餐",
+   "originalPrice": "53.5",
+   "productType": 7
+  },
+  "522069": {
+   "canWithOrder": false,
+   "currentPrice": "3",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_522069_320.png",
+   "name": "北美招牌牧场酱",
+   "originalPrice": "3",
+   "productType": 1
+  },
+  "507389": {
+   "canWithOrder": false,
+   "currentPrice": "15",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20250324/product/MS_507389_320.png",
+   "name": "浓缩咖啡",
+   "originalPrice": "15",
+   "productType": 1
+  },
+  "9900009245": {
+   "canWithOrder": false,
+   "currentPrice": "35",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900009245_320.png",
+   "name": "牛气满满套餐",
+   "originalPrice": "47.5",
+   "productType": 7
+  },
+  "507387": {
+   "canWithOrder": false,
+   "currentPrice": "21",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20250324/product/MS_G507388_320.png",
+   "name": "卡布奇诺",
+   "originalPrice": "21",
+   "productType": 3
+  },
+  "9900000893": {
+   "canWithOrder": true,
+   "currentPrice": "32",
+   "discountInfos": "随单购麦金卡优惠",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20270101/product/MS_9900000893_320.png",
+   "name": "双层深海鳕鱼堡四件套",
+   "originalPrice": "58.5",
+   "productType": 7,
+   "withOrder": {
+    "membershipCode": "106",
+    "specId": "880"
+   }
+  },
+  "9900005321": {
+   "canWithOrder": true,
+   "currentPrice": "62.9",
+   "discountInfos": "随单购麦金卡优惠",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260304/product/MS_9900005321_320.png",
+   "name": "BFF四宫格小食盘双人餐",
+   "originalPrice": "122.5",
+   "productType": 7,
+   "withOrder": {
+    "membershipCode": "106",
+    "specId": "880"
+   }
+  },
+  "9900000891": {
+   "canWithOrder": true,
+   "currentPrice": "28",
+   "discountInfos": "随单购麦金卡优惠",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20270101/product/MS_9900000891_320.png",
+   "name": "麦辣鸡腿堡四件套",
+   "originalPrice": "57",
+   "productType": 7,
+   "withOrder": {
+    "membershipCode": "106",
+    "specId": "880"
+   }
+  },
+  "522183": {
+   "canWithOrder": true,
+   "currentPrice": "29.9",
+   "discountInfos": "随单购麦金卡优惠",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G522183_320.gif",
+   "name": "麦麦周末笔记本",
+   "originalPrice": "34.9",
+   "productType": 3,
+   "withOrder": {
+    "membershipCode": "106",
+    "specId": "880"
+   }
+  },
+  "515837": {
+   "canWithOrder": false,
+   "currentPrice": "5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G515837_320.png",
+   "name": "圆筒冰淇淋",
+   "originalPrice": "5",
+   "productType": 3
+  },
+  "521817": {
+   "canWithOrder": false,
+   "currentPrice": "12",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260807/product/MS_521817_320.png",
+   "name": "【美汁源】“多汁柠柠”",
+   "originalPrice": "12",
+   "productType": 1
+  },
+  "6102": {
+   "canWithOrder": false,
+   "currentPrice": "7",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_6102_320.png",
+   "name": "苹果片",
+   "originalPrice": "7",
+   "productType": 1
+  },
+  "9900005428": {
+   "canWithOrder": false,
+   "currentPrice": "45.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20261204/product/MS_9900005428_320.png",
+   "name": "培根安格斯厚牛堡三件套",
+   "originalPrice": "58",
+   "productType": 7
+  },
+  "1450": {
+   "canWithOrder": false,
+   "currentPrice": "17",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20261102/product/MS_1450_320.png",
+   "name": "麦香鸡",
+   "originalPrice": "17",
+   "productType": 1
+  },
+  "520445": {
+   "canWithOrder": false,
+   "currentPrice": "16",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20241202/product/MS_520445_320.png",
+   "name": "薄皮焦香V翅",
+   "originalPrice": "16",
+   "productType": 1
+  },
+  "520689": {
+   "canWithOrder": false,
+   "currentPrice": "9.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20250324/product/MS_G520688_320.gif",
+   "name": "鲜萃咖啡",
+   "originalPrice": "9.5",
+   "productType": 3
+  },
+  "3505": {
+   "canWithOrder": false,
+   "currentPrice": "11.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_3505_320.png",
+   "name": "锡兰红茶",
+   "originalPrice": "11.5",
+   "productType": 1
+  },
+  "1600": {
+   "canWithOrder": false,
+   "currentPrice": "22.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260101/product/MS_1600_320.png",
+   "name": "麦香鱼",
+   "originalPrice": "22.5",
+   "productType": 1
+  },
+  "9900017254": {
+   "canWithOrder": false,
+   "currentPrice": "27.9",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900017256_320.gif",
+   "name": "紫气「金」来厚松饼猪柳蛋堡(蓝莓味) 三件套",
+   "originalPrice": "40",
+   "productType": 3
+  },
+  "9900017253": {
+   "canWithOrder": false,
+   "currentPrice": "23.9",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900017255_320.gif",
+   "name": "紫气「金」来厚松饼猪柳堡(蓝莓味) 三件套",
+   "originalPrice": "36",
+   "productType": 3
+  },
+  "522070": {
+   "canWithOrder": false,
+   "currentPrice": "3",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_522070_320.png",
+   "name": "粉柚胡椒风味酱",
+   "originalPrice": "3",
+   "productType": 1
+  },
+  "9900005430": {
+   "canWithOrder": false,
+   "currentPrice": "42.5",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20261204/product/MS_9900005430_320.png",
+   "name": "芝士安格斯厚牛堡三件套",
+   "originalPrice": "55",
+   "productType": 7
+  },
+  "4437": {
+   "canWithOrder": false,
+   "currentPrice": "13",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G4437_320.png",
+   "name": "玉米杯",
+   "originalPrice": "13",
+   "productType": 3
+  },
+  "515946": {
+   "canWithOrder": false,
+   "currentPrice": "13.9",
+   "discountInfos": "促销优惠",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/20261008/product/MS_G515945_320.gif",
+   "name": "浓浓黑巧（冰/热）",
+   "originalPrice": "21",
+   "productType": 3
+  },
+  "9900005432": {
+   "canWithOrder": false,
+   "currentPrice": "15",
+   "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900005432_320.png",
+   "name": "麦麦脆汁鸡1块",
+   "originalPrice": "15",
+   "productType": 7
+  }
+ },
+ "couponPool": [
+  {
+   "title": "10.9元麦辣鸡翅 \\",
+   "status": "可领取"
+  },
+  {
+   "title": "13.5元中薯条买一送一 \\",
+   "status": "可领取"
+  },
+  {
+   "title": "免费脆薯饼 \\",
+   "status": "可领取"
+  }
+ ],
+ "campaignCalendar": [
+  {
+   "date": "2026年12月31日 往期回顾",
+   "title": "今日开刮！足金元宝等你来！",
+   "intro": "✨来麦麦接住新年好彩头，金刮刮活动正式上线啦！\n🎁到店购买指定套餐，即可获赠麦麦金刮刮～\n张张都有奖🤩最高刮出重磅头奖30克足金元宝！\n还有金品季金饰、麦金卡年卡、0元美食..等你来刮\n✨2027一起吃金品美味，闪耀度过新一年！\n📅1月1日起，全国限量100万张！先到先得！"
+  },
+  {
+   "date": "2027年1月1日 今日",
+   "title": "今日开刮！足金元宝等你来！",
+   "intro": "✨来麦麦接住新年好彩头，金刮刮活动正式上线啦！\n🎁到店购买指定套餐，即可获赠麦麦金刮刮～\n张张都有奖🤩最高刮出重磅头奖30克足金元宝！\n还有金品季金饰、麦金卡年卡、0元美食..等你来刮\n✨2027一起吃金品美味，闪耀度过新一年！\n📅1月1日起，全国限量100万张！先到先得！"
+  },
+  {
+   "date": "2027年1月1日 今日",
+   "title": "脆皮芝心金牛堡，新年重磅新品来啦",
+   "intro": "📢新年重磅金牛堡来啦！\n🥩金黄脆皮搭配厚肉饼，肉感爆棚\n🧀趁热咬开拉丝超长，芝香浓郁\n🥰肉香、奶香与菌菇鲜香交融，每一口都超满足\n🍔全新脆皮芝心金牛堡三件套仅29.9元\n吃金牛堡，接新年金运！"
+  },
+  {
+   "date": "2027年1月1日 今日",
+   "title": "紫气「金」来，蓝莓味厚松饼猪柳蛋堡重磅登场",
+   "intro": "✨新年解锁新美味，喜迎紫气「金」来！\n🫐蓝莓味厚松饼猪柳蛋堡重磅上新！\n厚松饼蓬松柔软🤩蓝莓果粒爆开酸甜果香，\n滑嫩蒸蛋配咸香猪柳、醇厚芝士，咸甜碰撞。\n🎉1月1日起，购买三件套仅需27.9元～"
+  },
+  {
+   "date": "2027年1月1日 今日",
+   "title": "新年“开”金运！开麦金年卡🉐金运手链",
+   "intro": "麦金年卡新年开卡礼🎁金运开年编织手链0元得！\n经典元素搭配汉堡吊坠，一眼对上腕间麦麦暗号！\n高质感黑金配色，既是时髦单品又承载美好愿景⭐\n一卡解锁365天吃麦权益，享5折起吃四件套等✨\n新年“开”金运，全年尽享超值美味✌"
+  },
+  {
+   "date": "2027年1月1日 今日",
+   "title": "麦麦周末笔记本来袭！两款任选💜💛",
+   "intro": "⏰麦麦周末周边上新啦！\n1月1日起，任意消费+￥34.9即可入手其中一款✨\n毛绒绒的奶昔大哥或大鸟姐姐☁️\n随附贴纸、便利贴、书签夹页等，超强DIY属性🔧\n亲肤材质 | 细腻手感 | 丰富内容 🤩\n一起记录新的一年！🎉"
+  },
+  {
+   "date": "2027年1月1日 今日",
+   "title": "甜糯糯奶香小金条已上线！",
+   "intro": "✨甜！香！奶！糯！开启新年好心情！\n😋金黄脆皮咬开咔擦酥脆，麻薯Q糯香甜！\n🧀内里浓郁马苏里拉芝士，咸香拉丝！\n🥛甜糯糯奶香小金条3根9.9元\n📅新年第一口甜，马上安排！"
+  },
+  {
+   "date": "2027年1月1日 今日",
+   "title": "📣新年欢聚开吃！39.9元实现炸鸡自由",
+   "intro": "🥳新年一起吃金桶，欢聚一起接好运！\n🍗满满六件套量大实惠！仅需39.9元！\n金黄酥脆的炸鸡咬下咔滋咔滋😋美味满足\n买金桶还送小金砖派✨超值福利别错过！\n🎉1月1日起约上好友新年聚餐，爽吃炸鸡！"
+  },
+  {
+   "date": "2027年1月1日 今日",
+   "title": "麦麦金品季开抢！速来解锁闪耀✨",
+   "intro": "✨麦麦金品季，新年闪耀开场！\n🎁来麦麦商城解锁麦麦2027金品季系列饰品\n🉐精美项链/戒指/手链\n把金色氛围感焊在身上\n活动时间：1月1日 14:00开抢⏰"
+  },
+  {
+   "date": "2027年1月1日 今日",
+   "title": "重磅上新！开麦金卡尝脆皮芝心金牛堡四件套",
+   "intro": "开年卡尝全新金牛堡四件套，接住新年金运！\n脆皮肉饼裹马苏里拉芝士，一口爆“芝”超满足~\n持卡享5折起吃超值四件套和6折早餐☀\n天天都有9.9元麦咖啡、满额免配🛵\n开麦金卡吃金牛堡，美味和金运都归你✨"
+  },
+  {
+   "date": "2027年1月1日 今日",
+   "title": "港式甜蜜!🥭杨枝金露风味麦旋风限时回归",
+   "intro": "人气回归!✨杨枝金露风味麦旋风\n浓郁芒果与醇香椰浆舌尖碰撞🥥\n清爽西柚粒点缀，果香解腻更提味🍊\n饱满芒果丁搭配绵密奶香冰淇淋🥭\n软糯麻薯融入其中，越嚼越香🍡\n👉马上安排，尽享港式甜蜜"
+  },
+  {
+   "date": "2027年1月1日 今日",
+   "title": "新的一年麦麦省继续陪伴你🥰",
+   "intro": "💖工作日加餐优惠上线！\n🌶️10.9元金黄麦辣鸡翅\n🍟13.5元两份现炸中薯\n👫叫上好友分享更美味！\n👇领券下单，开启吃麦新地图～"
+  },
+  {
+   "date": "2027年1月1日 今日",
+   "title": "麦当劳奇先生妙小姐漂移来袭✨",
+   "intro": "🪄奇先生妙小姐在麦当劳开心集结\n🏎️不同角色装配独特卡丁车设计\n🎁12月16日起购开心乐园餐得随机联名玩具\n🫧把开心乐园带回家，享受奇妙旅途！"
+  },
+  {
+   "date": "2027年1月1日 今日",
+   "title": "乐享90分钟高质量亲子时间",
+   "intro": "打造高质量陪伴时光🎊\n9本热门书籍且每月更新！\n更有开心乐园餐+随机玩具一份🎁\n好吃又好玩！快报名参加吧~"
+  },
+  {
+   "date": "2027年1月1日 今日",
+   "title": "快来一起参加麦麦派对吧！",
+   "intro": "遛娃好去处🎉麦当劳趣读派对！\n6大环节，趣味互动✨\n好吃又好玩，快乐持续加倍！\n👇一起领取“读书小达人“证书吧~"
+  },
+  {
+   "date": "2027年1月2日",
+   "title": "麦麦金品季开抢！速来解锁闪耀✨",
+   "intro": "✨麦麦金品季，新年闪耀开场！\n🎁来麦麦商城解锁麦麦2027金品季系列饰品\n🉐精美项链/戒指/手链\n把金色氛围感焊在身上\n活动时间：1月1日 14:00开抢⏰"
+  },
+  {
+   "date": "2027年1月3日",
+   "title": "📣新年欢聚开吃！39.9元实现炸鸡自由",
+   "intro": "🥳新年一起吃金桶，欢聚一起接好运！\n🍗满满六件套量大实惠！仅需39.9元！\n金黄酥脆的炸鸡咬下咔滋咔滋😋美味满足\n买金桶还送小金砖派✨超值福利别错过！\n🎉1月1日起约上好友新年聚餐，爽吃炸鸡！"
+  },
+  {
+   "date": "2027年1月4日",
+   "title": "新的一年麦麦省继续陪伴你🥰",
+   "intro": "💖工作日加餐优惠上线！\n🌶️10.9元金黄麦辣鸡翅\n🍟13.5元两份现炸中薯\n👫叫上好友分享更美味！\n👇领券下单，开启吃麦新地图～"
+  },
+  {
+   "date": "2027年1月6日",
+   "title": "甜糯糯奶香小金条已上线！",
+   "intro": "✨甜！香！奶！糯！开启新年好心情！\n😋金黄脆皮咬开咔擦酥脆，麻薯Q糯香甜！\n🧀内里浓郁马苏里拉芝士，咸香拉丝！\n🥛甜糯糯奶香小金条3根9.9元\n📅新年第一口甜，马上安排！"
+  },
+  {
+   "date": "2027年1月6日",
+   "title": "快来一起参加麦麦派对吧！",
+   "intro": "遛娃好去处🎉麦当劳趣读派对！\n6大环节，趣味互动✨\n好吃又好玩，快乐持续加倍！\n👇一起领取“读书小达人“证书吧~"
+  },
+  {
+   "date": "2027年1月7日",
+   "title": "麦麦周末笔记本来袭！两款任选💜💛",
+   "intro": "⏰麦麦周末周边上新啦！\n1月1日起，任意消费+￥34.9即可入手其中一款✨\n毛绒绒的奶昔大哥或大鸟姐姐☁️\n随附贴纸、便利贴、书签夹页等，超强DIY属性🔧\n亲肤材质 | 细腻手感 | 丰富内容 🤩\n一起记录新的一年！🎉"
+  },
+  {
+   "date": "2027年1月9日",
+   "title": "乐享90分钟高质量亲子时间",
+   "intro": "打造高质量陪伴时光🎊\n9本热门书籍且每月更新！\n更有开心乐园餐+随机玩具一份🎁\n好吃又好玩！快报名参加吧~"
+  },
+  {
+   "date": "2027年1月11日",
+   "title": "新年“开”金运！开麦金年卡🉐金运手链",
+   "intro": "麦金年卡新年开卡礼🎁金运开年编织手链0元得！\n经典元素搭配汉堡吊坠，一眼对上腕间麦麦暗号！\n高质感黑金配色，既是时髦单品又承载美好愿景⭐\n一卡解锁365天吃麦权益，享5折起吃四件套等✨\n新年“开”金运，全年尽享超值美味✌"
+  },
+  {
+   "date": "2027年1月12日",
+   "title": "麦当劳奇先生妙小姐漂移来袭✨",
+   "intro": "🪄奇先生妙小姐在麦当劳开心集结\n🏎️不同角色装配独特卡丁车设计\n🎁12月16日起购开心乐园餐得随机联名玩具\n🫧把开心乐园带回家，享受奇妙旅途！"
+  },
+  {
+   "date": "2027年1月15日",
+   "title": "港式甜蜜!🥭杨枝金露风味麦旋风限时回归",
+   "intro": "人气回归!✨杨枝金露风味麦旋风\n浓郁芒果与醇香椰浆舌尖碰撞🥥\n清爽西柚粒点缀，果香解腻更提味🍊\n饱满芒果丁搭配绵密奶香冰淇淋🥭\n软糯麻薯融入其中，越嚼越香🍡\n👉马上安排，尽享港式甜蜜"
+  },
+  {
+   "date": "2027年1月16日",
+   "title": "重磅上新！开麦金卡尝脆皮芝心金牛堡四件套",
+   "intro": "开年卡尝全新金牛堡四件套，接住新年金运！\n脆皮肉饼裹马苏里拉芝士，一口爆“芝”超满足~\n持卡享5折起吃超值四件套和6折早餐☀\n天天都有9.9元麦咖啡、满额免配🛵\n开麦金卡吃金牛堡，美味和金运都归你✨"
+  }
+ ],
+ "pointsProducts": [
+  {
+   "catName": "读书会",
+   "downTime": "2027-01-20 23:49:59",
+   "point": "0",
+   "price": "45",
+   "selling": "快来一起打造属于你们的亲子阅读时间",
+   "shopId": 5,
+   "spuId": 1830,
+   "spuImage": "https://img.mcd.cn/ecs/b1884e5085f549d7.png",
+   "spuName": "麦当劳亲子读书会",
+   "status": 2,
+   "upTime": "2023-03-29 00:00:00"
+  },
+  {
+   "catName": "主题类派对",
+   "downTime": "2027-12-31 23:49:59",
+   "point": "0",
+   "price": "198",
+   "selling": "全体集合 准备下潜 探索深海奥秘",
+   "shopId": 5,
+   "spuId": 6971,
+   "spuImage": "https://img.mcd.cn/ecs/ce7d0cd610277689.png",
+   "spuName": "开心特工派对 之 深海探秘",
+   "status": 2,
+   "upTime": "2024-07-05 00:00:00"
+  },
+  {
+   "catName": "主题类派对",
+   "downTime": "2028-10-04 23:49:59",
+   "point": "0",
+   "price": "128",
+   "selling": "以“捣蛋”的童趣、调皮、欢乐为核心，打造创意热烈的儿童派对，还有多种互动体验和精美礼品",
+   "shopId": 5,
+   "spuId": 13495,
+   "spuImage": "https://img.mcd.cn/ecs/3725bd56a5d824ef.jpg",
+   "spuName": "麦麦奇妙夜捣蛋派对尊享版",
+   "status": 2,
+   "upTime": "2025-10-04 00:00:00"
+  },
+  {
+   "catName": "主题类派对",
+   "downTime": "2027-12-31 23:49:59",
+   "point": "0",
+   "price": "55",
+   "selling": "有趣生动的麦当劳过家家派对，小朋友的第一场职人初体验，还有超多礼品周边，都在麦当劳等你哟！",
+   "shopId": 5,
+   "spuId": 6370,
+   "spuImage": "https://img.mcd.cn/ecs/0122856ca730724e.png",
+   "spuName": "麦当劳过家家派对",
+   "status": 2,
+   "upTime": "2024-05-22 00:00:00"
+  },
+  {
+   "catName": "主题类派对",
+   "downTime": "2027-12-31 23:49:59",
+   "point": "0",
+   "price": "58",
+   "selling": "唱歌跳舞、分享美食、做游戏、咔嚓合影！四小福和好朋友们一起创造独一无二的欢乐回忆！",
+   "shopId": 5,
+   "spuId": 3089,
+   "spuImage": "https://img.mcd.cn/ecs/275944c2eaae4525.jpg",
+   "spuName": "四小福永远好朋友派对常规版",
+   "status": 2,
+   "upTime": "2023-09-27 00:00:00"
+  },
+  {
+   "catName": "主题类派对",
+   "downTime": "2027-06-30 23:49:59",
+   "point": "0",
+   "price": "138",
+   "selling": "以“友谊魔法”为核心的故事内核，具有跨越文化和年龄的普世性能够与消费者建立深厚的情感共鸣。打造跨世代社群。",
+   "shopId": 5,
+   "spuId": 15279,
+   "spuImage": "https://img.mcd.cn/ecs/f459c95189976b94.jpg",
+   "spuName": "万马奔腾开心派对尊享版",
+   "status": 2,
+   "upTime": "2026-02-04 00:00:00"
+  },
+  {
+   "catName": "主题类派对",
+   "downTime": "2027-07-15 23:49:59",
+   "point": "0",
+   "price": "88",
+   "selling": "以“海洋保护”为核心的故事内核，具有跨越文化和年龄的普世性能够与消费者建立深厚的价值共鸣和环保意识。",
+   "shopId": 5,
+   "spuId": 17357,
+   "spuImage": "https://img.mcd.cn/ecs/4a5362ac61da4ba9.jpg",
+   "spuName": "麦当劳海底小纵队欢乐派对（尊享版）",
+   "status": 2,
+   "upTime": "2026-07-21 00:00:00"
+  },
+  {
+   "catName": "主题类派对",
+   "downTime": "2028-10-04 23:49:59",
+   "point": "0",
+   "price": "58",
+   "selling": "以“捣蛋”的童趣、调皮、欢乐为核心，打造创意热烈的儿童派对，还有多种互动体验和精美礼品",
+   "shopId": 5,
+   "spuId": 13496,
+   "spuImage": "https://img.mcd.cn/ecs/f6b8c62a88821d10.jpg",
+   "spuName": "麦麦奇妙夜捣蛋派对常规版",
+   "status": 2,
+   "upTime": "2025-10-04 00:00:00"
+  },
+  {
+   "catName": "主题类派对",
+   "downTime": "2027-06-30 23:49:59",
+   "point": "0",
+   "price": "45",
+   "selling": "欢迎小朋友与家长踏上90分钟生动精彩的阅读之旅，解锁开心的亲子时光，探索鲜活有趣的故事，一同体验绘声绘色的阅读乐趣！",
+   "shopId": 5,
+   "spuId": 5643,
+   "spuImage": "https://img.mcd.cn/ecs/bdedcfb69e6524cd.jpg",
+   "spuName": "麦当劳趣读派对",
+   "status": 2,
+   "upTime": "2024-04-23 00:00:00"
+  },
+  {
+   "catName": "品鉴会",
+   "downTime": "2028-12-31 23:59:59",
+   "point": "0",
+   "price": "72",
+   "selling": "变身小小牙医，体验职场趣味游戏，寓教于乐，尽享快乐时光！",
+   "shopId": 5,
+   "spuId": 16158,
+   "spuImage": "https://img.mcd.cn/ecs/0fd5923125974760.jpg",
+   "spuName": "小小牙医体验营",
+   "status": 2,
+   "upTime": "2026-04-15 14:30:00"
+  },
+  {
+   "catName": "品鉴会",
+   "downTime": "2028-12-31 23:49:59",
+   "point": "0",
+   "price": "72",
+   "selling": "变身消防员，体验消防设备，寓教于乐，尽享快乐时光！",
+   "shopId": 5,
+   "spuId": 12907,
+   "spuImage": "https://img.mcd.cn/ecs/d8163e938b851eeb.jpg",
+   "spuName": "消防体验营",
+   "status": 2,
+   "upTime": "2025-09-01 10:30:00"
+  },
+  {
+   "catName": "品鉴会",
+   "downTime": "2028-12-31 23:49:59",
+   "point": "0",
+   "price": "72",
+   "selling": "变身职业达人，体验职场趣味游戏，寓教于乐，尽享快乐时光！",
+   "shopId": 5,
+   "spuId": 12897,
+   "spuImage": "https://img.mcd.cn/ecs/6a246c0a834937c5.jpg",
+   "spuName": "职业体验营",
+   "status": 2,
+   "upTime": "2025-09-01 10:30:00"
+  },
+  {
+   "catName": "主题类派对",
+   "downTime": "2027-12-31 23:59:59",
+   "point": "0",
+   "price": "118",
+   "selling": "有趣生动的麦当劳过家家派对，小朋友的第一场职人初体验，还有超多礼品周边，都在麦当劳等你哟！",
+   "shopId": 5,
+   "spuId": 11308,
+   "spuImage": "https://img.mcd.cn/ecs/ff93ddcf7762e847.jpg",
+   "spuName": "麦当劳过家家派对尊享版",
+   "status": 2,
+   "upTime": "2025-05-28 00:00:00"
+  },
+  {
+   "catName": "主题类派对",
+   "downTime": "2027-12-31 23:49:59",
+   "point": "0",
+   "price": "88",
+   "selling": "折纸手工、花车巡游唱歌跳舞、分享美食、做游戏、咔嚓合影！和四小福一起创造独一无二的好朋友回忆！",
+   "shopId": 5,
+   "spuId": 3087,
+   "spuImage": "https://img.mcd.cn/ecs/f2b4ec4dbaf03760.png",
+   "spuName": "四小福永远好朋友派对豪华版",
+   "status": 2,
+   "upTime": "2023-09-27 00:00:00"
+  },
+  {
+   "catName": "主题类派对",
+   "downTime": "2027-06-30 23:49:59",
+   "point": "0",
+   "price": "58",
+   "selling": "以“友谊魔法”为核心的故事内核，具有跨越文化和年龄的普世性能够与消费者建立深厚的情感共鸣。打造跨世代社群。",
+   "shopId": 5,
+   "spuId": 15276,
+   "spuImage": "https://img.mcd.cn/ecs/ad559dc807124409.jpg",
+   "spuName": "万马奔腾开心派对常规版",
+   "status": 2,
+   "upTime": "2026-02-04 00:00:00"
+  },
+  {
+   "catName": "主题类派对",
+   "downTime": "2030-12-31 23:49:59",
+   "point": "0",
+   "price": "45",
+   "selling": "麦当劳趣读派对更新啦！让小朋友在派对里找到阅读的无限乐趣！",
+   "shopId": 5,
+   "spuId": 10675,
+   "spuImage": "https://img.mcd.cn/ecs/263084c4a94e4c08.jpg",
+   "spuName": "麦当劳趣读派对2025",
+   "status": 2,
+   "upTime": "2025-04-23 00:00:00"
+  },
+  {
+   "catName": "主题类派对",
+   "downTime": "2027-07-15 23:49:59",
+   "point": "0",
+   "price": "58",
+   "selling": "以“海洋保护”为核心的故事内核，具有跨越文化和年龄的普世性能够与消费者建立深厚的价值共鸣和环保意识。",
+   "shopId": 5,
+   "spuId": 17356,
+   "spuImage": "https://img.mcd.cn/ecs/2270b522c9414ae7.jpg",
+   "spuName": "麦当劳海底小纵队欢乐派对（常规版）",
+   "status": 2,
+   "upTime": "2026-07-21 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2026-03-31 23:59:59",
+   "point": "10",
+   "price": "0",
+   "selling": "本商品为专享优惠券，领券后以38.5元购原价78元的优酷VIP会员季卡（不支持电视端），券码有效期至2026年3月31日。",
+   "shopId": 2,
+   "spuId": 3778,
+   "spuImage": "https://img.mcd.cn/ecs/65111d0727e05601.jpg",
+   "spuName": "优酷VIP季卡立减39.5元优惠券",
+   "status": 2,
+   "upTime": "2023-12-01 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2026-03-31 23:59:59",
+   "point": "5",
+   "price": "0",
+   "selling": "本商品为专享优惠券，领券后以6元购原价14元的优酷VIP会员周卡（不支持电视端和投屏），券码有效期至2026年3月31日止。",
+   "shopId": 2,
+   "spuId": 5475,
+   "spuImage": "https://img.mcd.cn/ecs/f41b934318ee9153.jpg",
+   "spuName": "优酷VIP周卡立减8元优惠券",
+   "status": 2,
+   "upTime": "2024-04-05 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2026-06-05 23:59:59",
+   "point": "10",
+   "price": "0",
+   "selling": "本商品为【中信童书】精选书单4.5折优惠券。券码有限期至2026年6月5日。",
+   "shopId": 2,
+   "spuId": 15374,
+   "spuImage": "https://img.mcd.cn/ecs/5336c8933593a0c9.jpg",
+   "spuName": "《彼得兔的故事全集》（典藏版）",
+   "status": 2,
+   "upTime": "2026-02-06 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2026-08-05 23:59:59",
+   "point": "10",
+   "price": "0",
+   "selling": "本商品为【中信童书】精选书单4.5折优惠券。券码有限期至2026年8月5日。",
+   "shopId": 2,
+   "spuId": 16413,
+   "spuImage": "https://img.mcd.cn/ecs/583cc7f588ba8369.jpg",
+   "spuName": "《DK重返历史现场系列》（全2册）",
+   "status": 2,
+   "upTime": "2026-07-06 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2027-03-31 23:59:59",
+   "point": "10",
+   "price": "0",
+   "selling": "本商品为专享优惠券，领券后以21元购原价50元的优酷SVIP会员月卡（支持电视端观看），券码有效期至2027年3月31日止。",
+   "shopId": 2,
+   "spuId": 16091,
+   "spuImage": "https://img.mcd.cn/ecs/1f0dd2c76a5238cc.jpg",
+   "spuName": "优酷SVIP月卡立减29元优惠券",
+   "status": 2,
+   "upTime": "2026-04-16 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2027-01-05 23:59:59",
+   "point": "10",
+   "price": "0",
+   "selling": "本商品为【中信童书】精选书单4.5折优惠券。券码有效期至2027年1月5日。",
+   "shopId": 2,
+   "spuId": 18806,
+   "spuImage": "https://img.mcd.cn/ecs/16d3f0ef743f373d.jpg",
+   "spuName": "小学生举一反三数学漫画（全4册）",
+   "status": 2,
+   "upTime": "2026-12-06 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2027-01-05 23:59:59",
+   "point": "10",
+   "price": "0",
+   "selling": "本商品为【中信童书】精选书单4.5折优惠券。券码有效期至2027年1月5日。",
+   "shopId": 2,
+   "spuId": 18803,
+   "spuImage": "https://img.mcd.cn/ecs/b22d672aff6268c1.jpg",
+   "spuName": "小熊很忙·认知探索轨道书（第一辑）全3册",
+   "status": 2,
+   "upTime": "2026-12-06 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2027-10-05 23:59:59",
+   "point": "10",
+   "price": "0",
+   "selling": "本商品为【圣农】汁汁烤翅4包套餐20元优惠券。券码有效期至2027年10月5日。",
+   "shopId": 2,
+   "spuId": 11566,
+   "spuImage": "https://img.mcd.cn/ecs/471ad1750be5ba5b.jpg",
+   "spuName": "【圣农汁汁烤翅套餐】汁汁烤翅*4包",
+   "status": 2,
+   "upTime": "2026-10-09 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2027-03-31 23:59:59",
+   "point": "20",
+   "price": "0",
+   "selling": "本商品为专享优惠券，领券后以129元购原价258元的优酷VIP会员年卡（不支持电视端），券码有效期至2027年3月31日。",
+   "shopId": 2,
+   "spuId": 16093,
+   "spuImage": "https://img.mcd.cn/ecs/c98a1e2492d8e801.jpg",
+   "spuName": "【优酷】VIP年卡立减129元优惠券",
+   "status": 2,
+   "upTime": "2026-04-16 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2027-03-15 23:59:59",
+   "point": "5",
+   "price": "0",
+   "selling": "抽王者荣耀豪礼，限量英雄皮肤。",
+   "shopId": 2,
+   "spuId": 2250,
+   "spuImage": "https://img.mcd.cn/ecs/16ccdab3e9577ac6.jpg",
+   "spuName": "抽王者荣耀豪礼",
+   "status": 2,
+   "upTime": "2026-12-18 17:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2025-12-31 23:59:59",
+   "point": "20",
+   "price": "0",
+   "selling": "本商品为【SnowPeak】50元优惠券。券码有效期至2025年12月31日。",
+   "shopId": 2,
+   "spuId": 12468,
+   "spuImage": "https://img.mcd.cn/ecs/9c6dc1af83974c30.jpg",
+   "spuName": "Snow Peak 全品类商品满减优惠券",
+   "status": 2,
+   "upTime": "2025-08-01 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2026-01-05 23:59:59",
+   "point": "10",
+   "price": "0",
+   "selling": "本商品为【中信童书】精选书单4.5折优惠券。券码有限期至2026年1月5日。",
+   "shopId": 2,
+   "spuId": 13567,
+   "spuImage": "https://img.mcd.cn/ecs/af929bb148b9e797.jpg",
+   "spuName": "《彼得兔的故事全集》（典藏版）",
+   "status": 2,
+   "upTime": "2025-10-06 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2026-02-05 23:59:59",
+   "point": "10",
+   "price": "0",
+   "selling": "本商品为【中信童书】精选书单4.5折优惠券。券码有限期至2026年2月5日。",
+   "shopId": 2,
+   "spuId": 14984,
+   "spuImage": "https://img.mcd.cn/ecs/6af020be1690e962.jpg",
+   "spuName": "《跟着绘本学古文（1-6辑）礼盒装》十周年纪念版",
+   "status": 2,
+   "upTime": "2026-01-06 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2026-02-28 23:59:59",
+   "point": "5",
+   "price": "0",
+   "selling": "本商品为【可口可乐】定制手机壳9折券。券码有效期至2026年2月28日。",
+   "shopId": 2,
+   "spuId": 14346,
+   "spuImage": "https://img.mcd.cn/ecs/92bd828e6d1434b4.jpg",
+   "spuName": "【可口可乐】定制手机壳9折",
+   "status": 2,
+   "upTime": "2025-12-06 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2026-03-31 23:59:59",
+   "point": "20",
+   "price": "0",
+   "selling": "本商品为专享优惠券，领券后以129元购原价258元的优酷VIP会员年卡（不支持电视端），券码有效期至2026年3月31日。",
+   "shopId": 2,
+   "spuId": 904,
+   "spuImage": "https://img.mcd.cn/ecs/e2fbb722c744b22c.jpg",
+   "spuName": "优酷VIP年卡立减129元优惠券",
+   "status": 2,
+   "upTime": "2022-11-15 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2026-03-31 23:59:59",
+   "point": "5",
+   "price": "0",
+   "selling": "本商品为专享优惠券，领券后以15元购原价30元的优酷VIP会员月卡（不支持电视端），券码有效期至2026年3月31日。",
+   "shopId": 2,
+   "spuId": 3355,
+   "spuImage": "https://img.mcd.cn/ecs/39ae4a0f0a366420.jpg",
+   "spuName": "优酷VIP月卡立减15元优惠券",
+   "status": 2,
+   "upTime": "2023-11-02 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2027-09-30 23:59:59",
+   "point": "5",
+   "price": "0",
+   "selling": "200余本中信书院正版电子书、好书快听任选，覆盖科普新知、经济管理、投资金融、个人成长、文学社科等多个品类。",
+   "shopId": 2,
+   "spuId": 18221,
+   "spuImage": "https://img.mcd.cn/ecs/48a367babcfc6163.jpg",
+   "spuName": "【中信财富广场】电子书\\好书快听任选券",
+   "status": 2,
+   "upTime": "2026-09-30 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2027-03-31 23:59:59",
+   "point": "10",
+   "price": "0",
+   "selling": "本商品为专享优惠券，领券后以38.5元购原价78元的优酷VIP会员季卡（不支持电视端），券码有效期至2027年3月31日。",
+   "shopId": 2,
+   "spuId": 16092,
+   "spuImage": "https://img.mcd.cn/ecs/a4a08b98d43e1b6b.jpg",
+   "spuName": "【优酷】VIP季卡立减39.5元优惠券",
+   "status": 2,
+   "upTime": "2026-04-16 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2027-01-05 23:59:59",
+   "point": "10",
+   "price": "0",
+   "selling": "本商品为【中信童书】精选书单4.5折优惠券。券码有效期至2027年1月5日。",
+   "shopId": 2,
+   "spuId": 18804,
+   "spuImage": "https://img.mcd.cn/ecs/3df5cfb3a02934b1.jpg",
+   "spuName": "思考世界的孩子：科普篇（全4册）",
+   "status": 2,
+   "upTime": "2026-12-06 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2027-01-05 23:59:59",
+   "point": "10",
+   "price": "0",
+   "selling": "本商品为【中信童书】精选书单4.5折优惠券。券码有效期至2027年1月5日。",
+   "shopId": 2,
+   "spuId": 18805,
+   "spuImage": "https://img.mcd.cn/ecs/da1f7c68ffce1a1f.jpg",
+   "spuName": "DK地球运转的秘密（多巴胺版）",
+   "status": 2,
+   "upTime": "2026-12-06 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2027-01-31 23:59:59",
+   "point": "5",
+   "price": "0",
+   "selling": "本商品为【可口可乐】星运保温杯立减5元券。券码有效期至2027年1月31日。",
+   "shopId": 2,
+   "spuId": 18779,
+   "spuImage": "https://img.mcd.cn/ecs/ca72b08b7ffc0b09.jpg",
+   "spuName": "【可口可乐】星运保温杯立减5元",
+   "status": 2,
+   "upTime": "2026-12-06 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2025-12-31 23:59:59",
+   "point": "30",
+   "price": "0",
+   "selling": "【奥利奥玩心小宇宙商城】指定云朵蛋糕商品立减15元券。券码有效期至2025年12月31日",
+   "shopId": 2,
+   "spuId": 2260,
+   "spuImage": "https://img.mcd.cn/ecs/9c248be2c2035464.jpg",
+   "spuName": "15元指定云朵蛋糕商品优惠券",
+   "status": 2,
+   "upTime": "2023-06-12 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2026-02-05 23:59:59",
+   "point": "10",
+   "price": "0",
+   "selling": "本商品为【中信童书】精选书单4.5折优惠券。券码有限期至2026年2月5日。",
+   "shopId": 2,
+   "spuId": 14347,
+   "spuImage": "https://img.mcd.cn/ecs/b1a13f9d542d66c5.jpg",
+   "spuName": "《DK365天：一天一页世界史》精装",
+   "status": 2,
+   "upTime": "2025-12-06 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2026-03-31 23:59:59",
+   "point": "10",
+   "price": "0",
+   "selling": "本商品为专享优惠券，领券后以21元购原价50元的优酷SVIP会员月卡（支持电视端观看），券码有效期至2026年3月31日止。",
+   "shopId": 2,
+   "spuId": 4274,
+   "spuImage": "https://img.mcd.cn/ecs/6d14a07eeed4a016.jpg",
+   "spuName": "优酷SVIP月卡立减29元优惠券",
+   "status": 2,
+   "upTime": "2024-01-03 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2026-03-31 23:59:59",
+   "point": "5",
+   "price": "0",
+   "selling": "本商品为【可口可乐家族】畅爽耳机立减5元券。券码有效期至2026年3月31日。",
+   "shopId": 2,
+   "spuId": 14703,
+   "spuImage": "https://img.mcd.cn/ecs/54a15f969a02395b.jpg",
+   "spuName": "【可口可乐家族】畅爽耳机立减5元券",
+   "status": 2,
+   "upTime": "2025-12-21 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2026-05-05 23:59:59",
+   "point": "10",
+   "price": "0",
+   "selling": "本商品为【中信童书】精选书单4.5折优惠券。券码有限期至2026年5月5日。",
+   "shopId": 2,
+   "spuId": 16087,
+   "spuImage": "https://img.mcd.cn/ecs/753fd78c7f3b7c88.jpg",
+   "spuName": "《BUSY宝宝好忙早教认知机关书（第一辑）》",
+   "status": 2,
+   "upTime": "2026-04-06 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2026-05-31 23:59:59",
+   "point": "5",
+   "price": "0",
+   "selling": "本商品为【可口可乐家族】经典润唇膏套装立减5元券。券码有效期至2026年5月31日。",
+   "shopId": 2,
+   "spuId": 15655,
+   "spuImage": "https://img.mcd.cn/ecs/47e3c52121afa426.jpg",
+   "spuName": "【可口可乐家族】经典润唇膏套装立减5元",
+   "status": 2,
+   "upTime": "2026-03-06 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2026-06-30 23:59:59",
+   "point": "5",
+   "price": "0",
+   "selling": "本商品为【可口可乐】陶瓷釉碗盘套装立减5元券。券码有效期至2026年6月30日。",
+   "shopId": 2,
+   "spuId": 16107,
+   "spuImage": "https://img.mcd.cn/ecs/8bb171905424259a.jpg",
+   "spuName": "【可口可乐】陶瓷釉碗盘套装立减5元",
+   "status": 2,
+   "upTime": "2026-04-06 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2026-08-05 23:59:59",
+   "point": "10",
+   "price": "0",
+   "selling": "本商品为【中信童书】精选书单4.5折优惠券。券码有限期至2026年8月5日。",
+   "shopId": 2,
+   "spuId": 13949,
+   "spuImage": "https://img.mcd.cn/ecs/0cd5ec1767280592.jpg",
+   "spuName": "《DK珍奇博物馆》（矿物+真菌）",
+   "status": 2,
+   "upTime": "2026-07-06 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2027-03-31 23:59:59",
+   "point": "5",
+   "price": "0",
+   "selling": "本商品为专享优惠券，领券后以15元购原价30元的优酷VIP会员月卡（不支持电视端），券码有效期至2027年3月31日。",
+   "shopId": 2,
+   "spuId": 16094,
+   "spuImage": "https://img.mcd.cn/ecs/7130592b17a89412.jpg",
+   "spuName": "【优酷】VIP月卡15元优惠券",
+   "status": 2,
+   "upTime": "2026-04-16 00:00:00"
+  },
+  {
+   "catName": "第三方兑换码",
+   "downTime": "2027-01-05 23:59:59",
+   "point": "20",
+   "price": "0",
+   "selling": "本商品为【中信童书】精选书单4.5折优惠券。券码有效期至2027年1月5日。",
+   "shopId": 2,
+   "spuId": 545,
+   "spuImage": "https://img.mcd.cn/ecs/03de335a68415c39.jpg",
+   "spuName": "中信童书，年度甄选（精选书单）",
+   "status": 2,
+   "upTime": "2026-12-04 16:00:00"
+  }
+ ]
+}
